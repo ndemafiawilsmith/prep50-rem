@@ -1,91 +1,94 @@
 {
- "text": "Ara finishes on time and gets paid. By the time Agbara arrives, the consultant has already left.",
- "duration": 5.48,
+ "key": [
+  "Ara finishes on time and gets paid. By the time Agbara arrives, the consultant has already left.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 6.084,
  "words": [
   {
    "word": "Ara",
    "start": 0.0,
-   "end": 0.325
+   "end": 0.29
   },
   {
    "word": "finishes",
-   "start": 0.383,
-   "end": 0.859
+   "start": 0.337,
+   "end": 0.731
   },
   {
    "word": "on",
-   "start": 0.975,
-   "end": 1.138
+   "start": 0.789,
+   "end": 0.882
   },
   {
    "word": "time",
-   "start": 1.207,
-   "end": 1.486
+   "start": 0.952,
+   "end": 1.219
   },
   {
    "word": "and",
-   "start": 1.533,
-   "end": 1.66
+   "start": 1.254,
+   "end": 1.335
   },
   {
    "word": "gets",
-   "start": 1.753,
-   "end": 1.962
+   "start": 1.382,
+   "end": 1.591
   },
   {
    "word": "paid.",
-   "start": 2.043,
-   "end": 2.287
+   "start": 1.649,
+   "end": 2.043
   },
   {
    "word": "By",
-   "start": 2.357,
-   "end": 2.485
+   "start": 2.368,
+   "end": 2.519
   },
   {
    "word": "the",
-   "start": 2.531,
-   "end": 2.601
+   "start": 2.566,
+   "end": 2.635
   },
   {
    "word": "time",
-   "start": 2.647,
-   "end": 2.879
+   "start": 2.682,
+   "end": 2.902
   },
   {
    "word": "Agbara",
-   "start": 2.926,
-   "end": 3.344
+   "start": 2.937,
+   "end": 3.309
   },
   {
    "word": "arrives,",
-   "start": 3.39,
-   "end": 3.82
+   "start": 3.367,
+   "end": 3.901
   },
   {
    "word": "the",
-   "start": 3.855,
-   "end": 3.959
+   "start": 4.075,
+   "end": 4.18
   },
   {
    "word": "consultant",
-   "start": 4.017,
-   "end": 4.563
+   "start": 4.238,
+   "end": 4.737
   },
   {
    "word": "has",
-   "start": 4.609,
-   "end": 4.725
+   "start": 4.772,
+   "end": 4.888
   },
   {
    "word": "already",
-   "start": 4.783,
-   "end": 5.132
+   "start": 4.946,
+   "end": 5.283
   },
   {
    "word": "left.",
-   "start": 5.178,
-   "end": 5.48
+   "start": 5.341,
+   "end": 6.084
   }
  ]
 }

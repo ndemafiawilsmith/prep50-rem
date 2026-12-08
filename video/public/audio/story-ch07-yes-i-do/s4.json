@@ -1,0 +1,74 @@
+{
+ "key": [
+  "Then Ahdeh springs up. Yes, I do! Every head turns. Who is he?",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 4.412,
+ "words": [
+  {
+   "word": "Then",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "word": "Ade",
+   "start": 0.372,
+   "end": 0.65
+  },
+  {
+   "word": "springs",
+   "start": 0.673,
+   "end": 1.022
+  },
+  {
+   "word": "up.",
+   "start": 1.08,
+   "end": 1.382
+  },
+  {
+   "word": "Yes,",
+   "start": 1.416,
+   "end": 1.683
+  },
+  {
+   "word": "I",
+   "start": 1.73,
+   "end": 1.776
+  },
+  {
+   "word": "do!",
+   "start": 1.892,
+   "end": 2.218
+  },
+  {
+   "word": "Every",
+   "start": 2.426,
+   "end": 2.717
+  },
+  {
+   "word": "head",
+   "start": 2.763,
+   "end": 2.926
+  },
+  {
+   "word": "turns.",
+   "start": 2.972,
+   "end": 3.367
+  },
+  {
+   "word": "Who",
+   "start": 3.39,
+   "end": 3.541
+  },
+  {
+   "word": "is",
+   "start": 3.622,
+   "end": 3.715
+  },
+  {
+   "word": "he?",
+   "start": 3.785,
+   "end": 4.412
+  }
+ ]
+}

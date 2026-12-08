@@ -1,6 +1,7 @@
 import React from 'react';
-import {AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, fontFamily} from './brand';
+import {Scene} from './types';
 import {Chip, Cover, Headline, LogoOutro, Pop, SlideIn, usePop} from './components';
 
 const LEKKI = 'img/lekki-headmaster.jpg';
@@ -28,7 +29,8 @@ const Stamp: React.FC<{text: string; color?: string; delay?: number; rotate?: nu
 				color,
 				fontFamily,
 				fontWeight: 900,
-				fontSize: 110,
+				fontSize: text.length > 12 ? 80 : text.length > 8 ? 96 : 110,
+				whiteSpace: 'nowrap',
 				padding: '10px 40px',
 				borderRadius: 24,
 				background: 'rgba(255,255,255,0.92)',
@@ -441,17 +443,19 @@ const Lesson: React.FC = () => (
 	</Stage>
 );
 
-const OPTIONS: [string, string][] = [
-	['A', 'Agbara'],
-	['B', 'Jerry'],
-	['C', 'Ara'],
-	['D', 'Uncle Deji'],
-];
+const AGBARA_QUIZ = {
+	question: "In the story told by Ade's father, who moved one block each day?",
+	options: {A: 'Agbara', B: 'Jerry', C: 'Ara', D: 'Uncle Deji'},
+	answer: 'C',
+};
 
-const QuizCard: React.FC<{reveal: boolean; countdownFrom?: number}> = ({reveal, countdownFrom}) => {
+type Quiz = NonNullable<Scene['quiz']>;
+
+const QuizCard: React.FC<{quiz: Quiz; reveal: boolean; countdownFrom?: number}> = ({quiz, reveal, countdownFrom}) => {
 	const f = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const secsLeft = countdownFrom !== undefined ? Math.ceil((countdownFrom - f) / fps) : null;
+	const long = quiz.question.length > 80 || Object.values(quiz.options).some((o) => o.length > 22);
 	return (
 		<Stage top={220}>
 			<Chip bg={C.red} size={46}>
@@ -463,17 +467,17 @@ const QuizCard: React.FC<{reveal: boolean; countdownFrom?: number}> = ({reveal, 
 					background: C.white,
 					borderRadius: 36,
 					padding: '46px 50px',
-					width: 940,
+					width: 960,
 					boxShadow: '0 20px 60px rgba(0,0,0,0.35)',
 				}}
 			>
-				<div style={{fontFamily, fontWeight: 800, fontSize: 54, color: C.tealDeep, lineHeight: 1.2}}>
-					In the story told by Ade's father, who moved one block each day?
+				<div style={{fontFamily, fontWeight: 800, fontSize: long ? 46 : 54, color: C.tealDeep, lineHeight: 1.2}}>
+					{quiz.question}
 				</div>
 				<div style={{marginTop: 36}}>
-					{OPTIONS.map(([k, v], i) => {
-						const correct = reveal && k === 'C';
-						const wrong = reveal && k !== 'C';
+					{Object.entries(quiz.options).map(([k, v], i) => {
+						const correct = reveal && k === quiz.answer;
+						const wrong = reveal && k !== quiz.answer;
 						return (
 							<SlideIn key={k} delay={reveal ? 0 : 10 + i * 8} style={{marginBottom: 20}}>
 								<div
@@ -490,6 +494,7 @@ const QuizCard: React.FC<{reveal: boolean; countdownFrom?: number}> = ({reveal, 
 								>
 									<div
 										style={{
+											flexShrink: 0,
 											width: 74,
 											height: 74,
 											borderRadius: '50%',
@@ -505,7 +510,9 @@ const QuizCard: React.FC<{reveal: boolean; countdownFrom?: number}> = ({reveal, 
 									>
 										{k}
 									</div>
-									<div style={{fontFamily, fontWeight: 800, fontSize: 52, color: correct ? C.white : C.tealDeep}}>{v}</div>
+									<div style={{fontFamily, fontWeight: 800, fontSize: long ? 42 : 52, lineHeight: 1.15, color: correct ? C.white : C.tealDeep}}>
+										{v}
+									</div>
 								</div>
 							</SlideIn>
 						);
@@ -545,9 +552,171 @@ const QuizCard: React.FC<{reveal: boolean; countdownFrom?: number}> = ({reveal, 
 	);
 };
 
+/* ======================= story-time template ======================= */
+
+export const ChapterBadge: React.FC<{n: number; title: string}> = ({n}) => (
+	<div
+		style={{
+			position: 'absolute',
+			top: 92,
+			left: 50,
+			display: 'flex',
+			alignItems: 'center',
+			gap: 16,
+			background: 'rgba(0,0,0,0.28)',
+			borderRadius: 40,
+			padding: '12px 26px 12px 14px',
+		}}
+	>
+		<Img src={staticFile(WINGS)} style={{width: 44, borderRadius: 6}} />
+		<div style={{fontFamily, fontWeight: 800, fontSize: 30, color: C.white}}>
+			Wounds to Wings · Ch {n}
+		</div>
+	</div>
+);
+
+const StoryHook: React.FC<{scene: Scene}> = ({scene}) => {
+	const f = useCurrentFrame();
+	return (
+		<Stage top={250}>
+			<Pop>
+				<Chip bg={C.orange} size={56}>
+					Story Time
+				</Chip>
+			</Pop>
+			<div style={{marginTop: 50, transform: `translateY(${Math.sin(f / 15) * 10}px) rotate(-3deg)`}}>
+				<Pop delay={6} from={0}>
+					<Cover src={WINGS} width={400} glow="rgba(250,194,45,0.5)" />
+				</Pop>
+			</div>
+			<Pop delay={16} style={{marginTop: 50, padding: '0 70px'}}>
+				<Headline size={72} color={C.yellow}>
+					{scene.card}
+				</Headline>
+			</Pop>
+		</Stage>
+	);
+};
+
+const ACCENTS = [C.red, C.orange, C.yellow, C.lightBlue, C.red];
+
+const Beat: React.FC<{scene: Scene}> = ({scene}) => {
+	const f = useCurrentFrame();
+	const accent = ACCENTS[(scene.beat ?? 0) % ACCENTS.length];
+	const card = scene.card ?? '';
+	const step = (
+		<Pop>
+			<div
+				style={{
+					width: 110,
+					height: 110,
+					borderRadius: '50%',
+					border: `6px solid ${accent}`,
+					color: C.white,
+					fontFamily,
+					fontWeight: 900,
+					fontSize: 56,
+					display: 'flex',
+					alignItems: 'center',
+					justifyContent: 'center',
+					marginBottom: 50,
+				}}
+			>
+				{(scene.beat ?? 0) + 1}
+			</div>
+		</Pop>
+	);
+	if (scene.style === 'stamp') {
+		return (
+			<Stage top={400}>
+				{step}
+				<Shake at={6}>
+					<div style={{marginTop: 80}}>
+						<Stamp text={card} delay={6} color={C.red} rotate={-8} />
+					</div>
+				</Shake>
+			</Stage>
+		);
+	}
+	if (scene.style === 'big') {
+		return (
+			<Stage top={400}>
+				{step}
+				<Pop delay={4} style={{padding: '0 60px'}}>
+					<Headline size={card.length > 14 ? 110 : 170} style={{transform: `scale(${1 + f / 1500})`}}>
+						{card}
+					</Headline>
+				</Pop>
+				<div style={{width: 260, height: 16, borderRadius: 8, background: accent, marginTop: 40}} />
+			</Stage>
+		);
+	}
+	if (scene.style === 'quote') {
+		return (
+			<Stage top={400}>
+				{step}
+				<Pop delay={4}>
+					<div
+						style={{
+							position: 'relative',
+							background: C.white,
+							borderRadius: 40,
+							padding: '70px 64px 50px',
+							width: 900,
+							boxShadow: '0 20px 60px rgba(0,0,0,0.35)',
+						}}
+					>
+						<div
+							style={{
+								position: 'absolute',
+								top: -70,
+								left: 40,
+								fontFamily: 'Georgia, serif',
+								fontSize: 220,
+								color: accent === C.yellow || accent === C.lightBlue ? C.orange : accent,
+								lineHeight: 1,
+							}}
+						>
+							“
+						</div>
+						<div style={{fontFamily, fontWeight: 900, fontSize: card.length > 50 ? 56 : 72, color: C.tealDeep, lineHeight: 1.15}}>
+							{card}
+						</div>
+						{scene.speaker ? (
+							<div style={{fontFamily, fontWeight: 700, fontSize: 40, color: C.teal, marginTop: 30}}>— {scene.speaker}</div>
+						) : null}
+					</div>
+				</Pop>
+			</Stage>
+		);
+	}
+	// 'card'
+	return (
+		<Stage top={400}>
+			{step}
+			<SlideIn delay={4} dir={(scene.beat ?? 0) % 2 ? -1 : 1}>
+				<div
+					style={{
+						background: C.white,
+						borderRadius: 36,
+						padding: '56px 60px',
+						width: 880,
+						borderLeft: `26px solid ${accent}`,
+						boxShadow: '0 20px 60px rgba(0,0,0,0.35)',
+					}}
+				>
+					<div style={{fontFamily, fontWeight: 900, fontSize: 78, color: C.tealDeep, lineHeight: 1.1}}>{card}</div>
+				</div>
+			</SlideIn>
+		</Stage>
+	);
+};
+
 /* ======================= registry ======================= */
 
-export const SCENES: Record<string, React.FC<{durationInFrames: number; video: string}>> = {
+type SceneProps = {durationInFrames: number; video: string; scene: Scene};
+
+export const SCENES: Record<string, React.FC<SceneProps>> = {
 	lekki: Lekki,
 	'lekki-x': LekkiX,
 	wings: Wings,
@@ -562,15 +731,19 @@ export const SCENES: Record<string, React.FC<{durationInFrames: number; video: s
 	reward: Reward,
 	twist: Twist,
 	lesson: Lesson,
-	question: ({durationInFrames}) => <QuizCard reveal={false} countdownFrom={durationInFrames - 6} />,
-	answer: () => <QuizCard reveal />,
-	cta: ({video}) =>
+	question: ({durationInFrames}) => <QuizCard quiz={AGBARA_QUIZ} reveal={false} countdownFrom={durationInFrames - 6} />,
+	answer: () => <QuizCard quiz={AGBARA_QUIZ} reveal />,
+	'story-hook': StoryHook,
+	beat: Beat,
+	'quiz-q': ({durationInFrames, scene}) => <QuizCard quiz={scene.quiz!} reveal={false} countdownFrom={durationInFrames - 6} />,
+	'quiz-a': ({scene}) => <QuizCard quiz={scene.quiz!} reveal />,
+	cta: ({video, scene}) =>
 		video === 'novel-switch' ? (
 			<LogoOutro line1="Download Prep50 today" line2="Link in bio" />
 		) : (
-			<LogoOutro line1="25 questions per chapter" line2="Download Prep50" />
+			<LogoOutro line1={scene.line1 ?? '25 questions per chapter'} line2={scene.line2 ?? 'Download Prep50'} />
 		),
 };
 
 // Scenes whose on-screen text already carries the words — no captions.
-export const NO_CAPTIONS = new Set(['question', 'answer', 'cta']);
+export const NO_CAPTIONS = new Set(['question', 'answer', 'quiz-q', 'quiz-a', 'cta']);

@@ -1,0 +1,99 @@
+{
+ "key": [
+  "Then she drops it. So, those foodstuffs, they are yours. I added to your pay and purchased them.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 6.502,
+ "words": [
+  {
+   "word": "Then",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "word": "she",
+   "start": 0.244,
+   "end": 0.337
+  },
+  {
+   "word": "drops",
+   "start": 0.383,
+   "end": 0.662
+  },
+  {
+   "word": "it.",
+   "start": 0.72,
+   "end": 0.975
+  },
+  {
+   "word": "So,",
+   "start": 1.358,
+   "end": 1.579
+  },
+  {
+   "word": "those",
+   "start": 1.602,
+   "end": 1.811
+  },
+  {
+   "word": "foodstuffs,",
+   "start": 1.846,
+   "end": 2.426
+  },
+  {
+   "word": "they",
+   "start": 2.485,
+   "end": 2.635
+  },
+  {
+   "word": "are",
+   "start": 2.694,
+   "end": 2.786
+  },
+  {
+   "word": "yours.",
+   "start": 2.844,
+   "end": 3.262
+  },
+  {
+   "word": "I",
+   "start": 3.704,
+   "end": 3.762
+  },
+  {
+   "word": "added",
+   "start": 3.878,
+   "end": 4.087
+  },
+  {
+   "word": "to",
+   "start": 4.11,
+   "end": 4.168
+  },
+  {
+   "word": "your",
+   "start": 4.238,
+   "end": 4.365
+  },
+  {
+   "word": "pay",
+   "start": 4.435,
+   "end": 4.621
+  },
+  {
+   "word": "and",
+   "start": 4.865,
+   "end": 5.062
+  },
+  {
+   "word": "purchased",
+   "start": 5.132,
+   "end": 5.55
+  },
+  {
+   "word": "them.",
+   "start": 5.584,
+   "end": 6.502
+  }
+ ]
+}

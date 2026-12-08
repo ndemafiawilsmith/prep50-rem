@@ -1,0 +1,963 @@
+[
+ {
+  "id": "s1",
+  "visual": "story-hook",
+  "card": "Payday… or not?",
+  "text": "Two months of hard work. Payday came. She handed him a receipt. Story time, from JAMB's new novel, Wounds to Wings.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "audio": "audio/story-ch03-receipt/s1.mp3",
+  "duration": 8.684,
+  "words": [
+   {
+    "word": "Two",
+    "start": 0.0,
+    "end": 0.221
+   },
+   {
+    "word": "months",
+    "start": 0.279,
+    "end": 0.499
+   },
+   {
+    "word": "of",
+    "start": 0.522,
+    "end": 0.58
+   },
+   {
+    "word": "hard",
+    "start": 0.662,
+    "end": 0.813
+   },
+   {
+    "word": "work.",
+    "start": 0.859,
+    "end": 1.312
+   },
+   {
+    "word": "Payday",
+    "start": 1.556,
+    "end": 1.881
+   },
+   {
+    "word": "came.",
+    "start": 1.939,
+    "end": 2.38
+   },
+   {
+    "word": "She",
+    "start": 2.984,
+    "end": 3.135
+   },
+   {
+    "word": "handed",
+    "start": 3.193,
+    "end": 3.448
+   },
+   {
+    "word": "him",
+    "start": 3.495,
+    "end": 3.587
+   },
+   {
+    "word": "a",
+    "start": 3.669,
+    "end": 3.692
+   },
+   {
+    "word": "receipt.",
+    "start": 3.773,
+    "end": 4.331
+   },
+   {
+    "word": "Story",
+    "start": 4.656,
+    "end": 5.027
+   },
+   {
+    "word": "time,",
+    "start": 5.097,
+    "end": 5.503
+   },
+   {
+    "word": "from",
+    "start": 5.782,
+    "end": 5.991
+   },
+   {
+    "word": "JAMB's",
+    "start": 6.072,
+    "end": 6.374
+   },
+   {
+    "word": "new",
+    "start": 6.455,
+    "end": 6.571
+   },
+   {
+    "word": "novel,",
+    "start": 6.629,
+    "end": 7.14
+   },
+   {
+    "word": "Wounds",
+    "start": 7.349,
+    "end": 7.674
+   },
+   {
+    "word": "to",
+    "start": 7.721,
+    "end": 7.825
+   },
+   {
+    "word": "Wings.",
+    "start": 7.883,
+    "end": 8.684
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "visual": "beat",
+  "beat": 0,
+  "style": "card",
+  "card": "2 months of hard work",
+  "text": "For two months, Ade works in his aunt's drinks shop, and sells drinks on the street at night. All to buy a laptop for his graphic design training.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "audio": "audio/story-ch03-receipt/s2.mp3",
+  "duration": 8.777,
+  "words": [
+   {
+    "word": "For",
+    "start": 0.0,
+    "end": 0.209
+   },
+   {
+    "word": "two",
+    "start": 0.267,
+    "end": 0.43
+   },
+   {
+    "word": "months,",
+    "start": 0.511,
+    "end": 0.848
+   },
+   {
+    "word": "Ade",
+    "start": 0.882,
+    "end": 1.173
+   },
+   {
+    "word": "works",
+    "start": 1.196,
+    "end": 1.451
+   },
+   {
+    "word": "in",
+    "start": 1.498,
+    "end": 1.567
+   },
+   {
+    "word": "his",
+    "start": 1.625,
+    "end": 1.753
+   },
+   {
+    "word": "aunt's",
+    "start": 1.823,
+    "end": 2.078
+   },
+   {
+    "word": "drinks",
+    "start": 2.125,
+    "end": 2.392
+   },
+   {
+    "word": "shop,",
+    "start": 2.415,
+    "end": 2.902
+   },
+   {
+    "word": "and",
+    "start": 3.181,
+    "end": 3.332
+   },
+   {
+    "word": "sells",
+    "start": 3.39,
+    "end": 3.657
+   },
+   {
+    "word": "drinks",
+    "start": 3.704,
+    "end": 3.994
+   },
+   {
+    "word": "on",
+    "start": 4.04,
+    "end": 4.122
+   },
+   {
+    "word": "the",
+    "start": 4.168,
+    "end": 4.238
+   },
+   {
+    "word": "street",
+    "start": 4.296,
+    "end": 4.563
+   },
+   {
+    "word": "at",
+    "start": 4.609,
+    "end": 4.702
+   },
+   {
+    "word": "night.",
+    "start": 4.783,
+    "end": 5.248
+   },
+   {
+    "word": "All",
+    "start": 5.573,
+    "end": 5.735
+   },
+   {
+    "word": "to",
+    "start": 5.805,
+    "end": 5.886
+   },
+   {
+    "word": "buy",
+    "start": 5.956,
+    "end": 6.118
+   },
+   {
+    "word": "a",
+    "start": 6.177,
+    "end": 6.2
+   },
+   {
+    "word": "laptop",
+    "start": 6.258,
+    "end": 6.653
+   },
+   {
+    "word": "for",
+    "start": 6.722,
+    "end": 6.85
+   },
+   {
+    "word": "his",
+    "start": 6.908,
+    "end": 7.001
+   },
+   {
+    "word": "graphic",
+    "start": 7.07,
+    "end": 7.419
+   },
+   {
+    "word": "design",
+    "start": 7.465,
+    "end": 7.802
+   },
+   {
+    "word": "training.",
+    "start": 7.848,
+    "end": 8.777
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "visual": "beat",
+  "beat": 1,
+  "style": "card",
+  "card": "Payday!",
+  "text": "Payday finally comes. He and his cousin Simi walk into Mrs Deji's office.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "audio": "audio/story-ch03-receipt/s3.mp3",
+  "duration": 4.876,
+  "words": [
+   {
+    "word": "Payday",
+    "start": 0.0,
+    "end": 0.337
+   },
+   {
+    "word": "finally",
+    "start": 0.395,
+    "end": 0.778
+   },
+   {
+    "word": "comes.",
+    "start": 0.836,
+    "end": 1.312
+   },
+   {
+    "word": "He",
+    "start": 1.637,
+    "end": 1.776
+   },
+   {
+    "word": "and",
+    "start": 1.834,
+    "end": 1.927
+   },
+   {
+    "word": "his",
+    "start": 1.985,
+    "end": 2.078
+   },
+   {
+    "word": "cousin",
+    "start": 2.136,
+    "end": 2.403
+   },
+   {
+    "word": "Simi",
+    "start": 2.461,
+    "end": 2.728
+   },
+   {
+    "word": "walk",
+    "start": 2.775,
+    "end": 2.914
+   },
+   {
+    "word": "into",
+    "start": 2.984,
+    "end": 3.17
+   },
+   {
+    "word": "Mrs",
+    "start": 3.239,
+    "end": 3.483
+   },
+   {
+    "word": "Deji's",
+    "start": 3.553,
+    "end": 3.889
+   },
+   {
+    "word": "office.",
+    "start": 3.947,
+    "end": 4.876
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "visual": "beat",
+  "beat": 2,
+  "style": "big",
+  "card": "N46,000",
+  "text": "She sends them to fetch a paper from her car boot, then asks Ade to read it out. Forty-six thousand naira, ma.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "audio": "audio/story-ch03-receipt/s4.mp3",
+  "duration": 7.941,
+  "words": [
+   {
+    "word": "She",
+    "start": 0.0,
+    "end": 0.197
+   },
+   {
+    "word": "sends",
+    "start": 0.255,
+    "end": 0.522
+   },
+   {
+    "word": "them",
+    "start": 0.557,
+    "end": 0.685
+   },
+   {
+    "word": "to",
+    "start": 0.743,
+    "end": 0.813
+   },
+   {
+    "word": "fetch",
+    "start": 0.882,
+    "end": 1.08
+   },
+   {
+    "word": "a",
+    "start": 1.126,
+    "end": 1.161
+   },
+   {
+    "word": "paper",
+    "start": 1.242,
+    "end": 1.544
+   },
+   {
+    "word": "from",
+    "start": 1.591,
+    "end": 1.741
+   },
+   {
+    "word": "her",
+    "start": 1.823,
+    "end": 1.904
+   },
+   {
+    "word": "car",
+    "start": 1.985,
+    "end": 2.194
+   },
+   {
+    "word": "boot,",
+    "start": 2.264,
+    "end": 2.717
+   },
+   {
+    "word": "then",
+    "start": 2.961,
+    "end": 3.158
+   },
+   {
+    "word": "asks",
+    "start": 3.251,
+    "end": 3.646
+   },
+   {
+    "word": "Ade",
+    "start": 3.762,
+    "end": 4.168
+   },
+   {
+    "word": "to",
+    "start": 4.214,
+    "end": 4.307
+   },
+   {
+    "word": "read",
+    "start": 4.389,
+    "end": 4.54
+   },
+   {
+    "word": "it",
+    "start": 4.586,
+    "end": 4.656
+   },
+   {
+    "word": "out.",
+    "start": 4.725,
+    "end": 5.097
+   },
+   {
+    "word": "Forty-six",
+    "start": 5.608,
+    "end": 6.165
+   },
+   {
+    "word": "thousand",
+    "start": 6.235,
+    "end": 6.618
+   },
+   {
+    "word": "naira,",
+    "start": 6.734,
+    "end": 7.129
+   },
+   {
+    "word": "ma.",
+    "start": 7.163,
+    "end": 7.941
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "visual": "beat",
+  "beat": 3,
+  "style": "quote",
+  "card": "So, those foodstuffs, they are yours. I added to your pay and purchased them.",
+  "speaker": "Mrs Deji",
+  "text": "Then she drops it. So, those foodstuffs, they are yours. I added to your pay and purchased them.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "audio": "audio/story-ch03-receipt/s5.mp3",
+  "duration": 6.502,
+  "words": [
+   {
+    "word": "Then",
+    "start": 0.0,
+    "end": 0.186
+   },
+   {
+    "word": "she",
+    "start": 0.244,
+    "end": 0.337
+   },
+   {
+    "word": "drops",
+    "start": 0.383,
+    "end": 0.662
+   },
+   {
+    "word": "it.",
+    "start": 0.72,
+    "end": 0.975
+   },
+   {
+    "word": "So,",
+    "start": 1.358,
+    "end": 1.579
+   },
+   {
+    "word": "those",
+    "start": 1.602,
+    "end": 1.811
+   },
+   {
+    "word": "foodstuffs,",
+    "start": 1.846,
+    "end": 2.426
+   },
+   {
+    "word": "they",
+    "start": 2.485,
+    "end": 2.635
+   },
+   {
+    "word": "are",
+    "start": 2.694,
+    "end": 2.786
+   },
+   {
+    "word": "yours.",
+    "start": 2.844,
+    "end": 3.262
+   },
+   {
+    "word": "I",
+    "start": 3.704,
+    "end": 3.762
+   },
+   {
+    "word": "added",
+    "start": 3.878,
+    "end": 4.087
+   },
+   {
+    "word": "to",
+    "start": 4.11,
+    "end": 4.168
+   },
+   {
+    "word": "your",
+    "start": 4.238,
+    "end": 4.365
+   },
+   {
+    "word": "pay",
+    "start": 4.435,
+    "end": 4.621
+   },
+   {
+    "word": "and",
+    "start": 4.865,
+    "end": 5.062
+   },
+   {
+    "word": "purchased",
+    "start": 5.132,
+    "end": 5.55
+   },
+   {
+    "word": "them.",
+    "start": 5.584,
+    "end": 6.502
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "visual": "beat",
+  "beat": 4,
+  "style": "stamp",
+  "card": "DREAM CRUSHED",
+  "text": "Simi gasps. What? Mummy! Ade's eyes fill with tears. He doesn't say a word. His laptop dream, crushed by cartons of noodles.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "audio": "audio/story-ch03-receipt/s6.mp3",
+  "duration": 10.96,
+  "words": [
+   {
+    "word": "Simi",
+    "start": 0.0,
+    "end": 0.337
+   },
+   {
+    "word": "gasps.",
+    "start": 0.395,
+    "end": 0.964
+   },
+   {
+    "word": "What?",
+    "start": 1.405,
+    "end": 1.869
+   },
+   {
+    "word": "Mummy!",
+    "start": 2.38,
+    "end": 2.949
+   },
+   {
+    "word": "Ade's",
+    "start": 3.553,
+    "end": 3.924
+   },
+   {
+    "word": "eyes",
+    "start": 3.994,
+    "end": 4.226
+   },
+   {
+    "word": "fill",
+    "start": 4.272,
+    "end": 4.458
+   },
+   {
+    "word": "with",
+    "start": 4.516,
+    "end": 4.667
+   },
+   {
+    "word": "tears.",
+    "start": 4.702,
+    "end": 5.178
+   },
+   {
+    "word": "He",
+    "start": 5.561,
+    "end": 5.666
+   },
+   {
+    "word": "doesn't",
+    "start": 5.712,
+    "end": 5.979
+   },
+   {
+    "word": "say",
+    "start": 6.014,
+    "end": 6.177
+   },
+   {
+    "word": "a",
+    "start": 6.235,
+    "end": 6.258
+   },
+   {
+    "word": "word.",
+    "start": 6.316,
+    "end": 6.745
+   },
+   {
+    "word": "His",
+    "start": 7.187,
+    "end": 7.372
+   },
+   {
+    "word": "laptop",
+    "start": 7.442,
+    "end": 7.848
+   },
+   {
+    "word": "dream,",
+    "start": 7.93,
+    "end": 8.359
+   },
+   {
+    "word": "crushed",
+    "start": 8.638,
+    "end": 9.021
+   },
+   {
+    "word": "by",
+    "start": 9.067,
+    "end": 9.195
+   },
+   {
+    "word": "cartons",
+    "start": 9.276,
+    "end": 9.694
+   },
+   {
+    "word": "of",
+    "start": 9.752,
+    "end": 9.845
+   },
+   {
+    "word": "noodles.",
+    "start": 9.938,
+    "end": 10.96
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "visual": "quiz-q",
+  "quiz": {
+   "question": "What amount was written on the receipt Ade read in Mrs Deji's office?",
+   "options": {
+    "A": "Thirty thousand naira",
+    "B": "Thirty-nine thousand naira",
+    "C": "Fifty thousand naira",
+    "D": "Forty-six thousand naira"
+   },
+   "answer": "D"
+  },
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "Now, JAMB could ask you this. What amount was written on the receipt Ade read in Mrs Deji's office?",
+  "audio": "audio/story-ch03-receipt/s7.mp3",
+  "duration": 5.944,
+  "words": [
+   {
+    "word": "Now,",
+    "start": 0.0,
+    "end": 0.244
+   },
+   {
+    "word": "JAMB",
+    "start": 0.267,
+    "end": 0.476
+   },
+   {
+    "word": "could",
+    "start": 0.546,
+    "end": 0.72
+   },
+   {
+    "word": "ask",
+    "start": 0.766,
+    "end": 0.964
+   },
+   {
+    "word": "you",
+    "start": 0.998,
+    "end": 1.08
+   },
+   {
+    "word": "this.",
+    "start": 1.126,
+    "end": 1.498
+   },
+   {
+    "word": "What",
+    "start": 1.823,
+    "end": 2.055
+   },
+   {
+    "word": "amount",
+    "start": 2.101,
+    "end": 2.438
+   },
+   {
+    "word": "was",
+    "start": 2.485,
+    "end": 2.601
+   },
+   {
+    "word": "written",
+    "start": 2.659,
+    "end": 2.972
+   },
+   {
+    "word": "on",
+    "start": 3.03,
+    "end": 3.1
+   },
+   {
+    "word": "the",
+    "start": 3.135,
+    "end": 3.204
+   },
+   {
+    "word": "receipt",
+    "start": 3.274,
+    "end": 3.634
+   },
+   {
+    "word": "Ade",
+    "start": 3.715,
+    "end": 4.04
+   },
+   {
+    "word": "read",
+    "start": 4.087,
+    "end": 4.307
+   },
+   {
+    "word": "in",
+    "start": 4.377,
+    "end": 4.447
+   },
+   {
+    "word": "Mrs",
+    "start": 4.505,
+    "end": 4.748
+   },
+   {
+    "word": "Deji's",
+    "start": 4.807,
+    "end": 5.178
+   },
+   {
+    "word": "office?",
+    "start": 5.236,
+    "end": 5.944
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "visual": "quiz-a",
+  "quiz": {
+   "question": "What amount was written on the receipt Ade read in Mrs Deji's office?",
+   "options": {
+    "A": "Thirty thousand naira",
+    "B": "Thirty-nine thousand naira",
+    "C": "Fifty thousand naira",
+    "D": "Forty-six thousand naira"
+   },
+   "answer": "D"
+  },
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "The answer is D. Forty-six thousand naira.",
+  "audio": "audio/story-ch03-receipt/s8.mp3",
+  "duration": 2.461,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.128
+   },
+   {
+    "word": "answer",
+    "start": 0.186,
+    "end": 0.488
+   },
+   {
+    "word": "is",
+    "start": 0.546,
+    "end": 0.627
+   },
+   {
+    "word": "D.",
+    "start": 0.697,
+    "end": 0.824
+   },
+   {
+    "word": "Forty-six",
+    "start": 0.871,
+    "end": 1.324
+   },
+   {
+    "word": "thousand",
+    "start": 1.37,
+    "end": 1.73
+   },
+   {
+    "word": "naira.",
+    "start": 1.8,
+    "end": 2.461
+   }
+  ]
+ },
+ {
+  "id": "s9",
+  "visual": "cta",
+  "line1": "25 questions per chapter",
+  "line2": "Download Prep50",
+  "text": "Get twenty-five practice questions for every chapter on the Prep50 app. Prep50. Leading you through!",
+  "audio": "audio/story-ch03-receipt/s9.mp3",
+  "duration": 6.177,
+  "words": [
+   {
+    "word": "Get",
+    "start": 0.0,
+    "end": 0.209
+   },
+   {
+    "word": "twenty-five",
+    "start": 0.244,
+    "end": 0.789
+   },
+   {
+    "word": "practice",
+    "start": 0.836,
+    "end": 1.219
+   },
+   {
+    "word": "questions",
+    "start": 1.242,
+    "end": 1.66
+   },
+   {
+    "word": "for",
+    "start": 1.73,
+    "end": 1.858
+   },
+   {
+    "word": "every",
+    "start": 1.916,
+    "end": 2.125
+   },
+   {
+    "word": "chapter",
+    "start": 2.171,
+    "end": 2.519
+   },
+   {
+    "word": "on",
+    "start": 2.589,
+    "end": 2.682
+   },
+   {
+    "word": "the",
+    "start": 2.717,
+    "end": 2.786
+   },
+   {
+    "word": "Prep50",
+    "start": 2.844,
+    "end": 3.355
+   },
+   {
+    "word": "app.",
+    "start": 3.471,
+    "end": 3.855
+   },
+   {
+    "word": "Prep50.",
+    "start": 4.133,
+    "end": 4.841
+   },
+   {
+    "word": "Leading",
+    "start": 5.166,
+    "end": 5.48
+   },
+   {
+    "word": "you",
+    "start": 5.526,
+    "end": 5.596
+   },
+   {
+    "word": "through!",
+    "start": 5.654,
+    "end": 6.177
+   }
+  ]
+ }
+]

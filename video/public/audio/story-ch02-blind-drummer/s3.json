@@ -1,0 +1,99 @@
+{
+ "key": [
+  "His assistant says, He knows not just how to beat the drum, but also when exactly to stop.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 5.898,
+ "words": [
+  {
+   "word": "His",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "word": "assistant",
+   "start": 0.221,
+   "end": 0.685
+  },
+  {
+   "word": "says,",
+   "start": 0.72,
+   "end": 1.103
+  },
+  {
+   "word": "He",
+   "start": 1.428,
+   "end": 1.556
+  },
+  {
+   "word": "knows",
+   "start": 1.614,
+   "end": 1.8
+  },
+  {
+   "word": "not",
+   "start": 1.858,
+   "end": 1.997
+  },
+  {
+   "word": "just",
+   "start": 2.043,
+   "end": 2.229
+  },
+  {
+   "word": "how",
+   "start": 2.276,
+   "end": 2.403
+  },
+  {
+   "word": "to",
+   "start": 2.473,
+   "end": 2.531
+  },
+  {
+   "word": "beat",
+   "start": 2.612,
+   "end": 2.775
+  },
+  {
+   "word": "the",
+   "start": 2.821,
+   "end": 2.891
+  },
+  {
+   "word": "drum,",
+   "start": 2.949,
+   "end": 3.355
+  },
+  {
+   "word": "but",
+   "start": 3.599,
+   "end": 3.773
+  },
+  {
+   "word": "also",
+   "start": 3.831,
+   "end": 4.098
+  },
+  {
+   "word": "when",
+   "start": 4.18,
+   "end": 4.377
+  },
+  {
+   "word": "exactly",
+   "start": 4.458,
+   "end": 4.946
+  },
+  {
+   "word": "to",
+   "start": 5.004,
+   "end": 5.074
+  },
+  {
+   "word": "stop.",
+   "start": 5.143,
+   "end": 5.898
+  }
+ ]
+}

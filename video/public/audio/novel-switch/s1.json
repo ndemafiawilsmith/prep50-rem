@@ -1,41 +1,44 @@
 {
- "text": "Still reading The Lekki Headmaster for JAMB?",
- "duration": 2.694,
+ "key": [
+  "Still reading The Lekki Headmaster for JAMB?",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 2.833,
  "words": [
   {
    "word": "Still",
    "start": 0.0,
-   "end": 0.302
+   "end": 0.29
   },
   {
    "word": "reading",
    "start": 0.372,
-   "end": 0.685
+   "end": 0.673
   },
   {
    "word": "The",
-   "start": 0.755,
-   "end": 0.882
+   "start": 0.72,
+   "end": 0.789
   },
   {
    "word": "Lekki",
-   "start": 0.952,
-   "end": 1.242
+   "start": 0.859,
+   "end": 1.149
   },
   {
    "word": "Headmaster",
-   "start": 1.289,
-   "end": 1.892
+   "start": 1.207,
+   "end": 1.741
   },
   {
    "word": "for",
-   "start": 1.95,
-   "end": 2.09
+   "start": 1.788,
+   "end": 1.904
   },
   {
    "word": "JAMB?",
-   "start": 2.171,
-   "end": 2.694
+   "start": 1.962,
+   "end": 2.833
   }
  ]
 }

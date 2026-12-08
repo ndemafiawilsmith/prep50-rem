@@ -1,6 +1,9 @@
 {
- "text": "Download Prep50 today. Prep50. Leading you through!",
- "duration": 3.622,
+ "key": [
+  "Download Prep50 today. Prep50. Leading you through!",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 4.226,
  "words": [
   {
    "word": "Download",
@@ -9,33 +12,33 @@
   },
   {
    "word": "Prep50",
-   "start": 0.534,
-   "end": 1.219
+   "start": 0.522,
+   "end": 1.057
   },
   {
    "word": "today.",
-   "start": 1.37,
-   "end": 1.788
+   "start": 1.173,
+   "end": 1.625
   },
   {
    "word": "Prep50.",
-   "start": 1.834,
-   "end": 2.601
+   "start": 1.904,
+   "end": 2.705
   },
   {
    "word": "Leading",
-   "start": 2.647,
-   "end": 2.995
+   "start": 3.216,
+   "end": 3.506
   },
   {
    "word": "you",
-   "start": 3.042,
-   "end": 3.111
+   "start": 3.576,
+   "end": 3.657
   },
   {
    "word": "through!",
-   "start": 3.158,
-   "end": 3.622
+   "start": 3.692,
+   "end": 4.226
   }
  ]
 }

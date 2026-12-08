@@ -7,7 +7,7 @@ const serveUrl = await bundle({entryPoint: 'src/index.ts'});
 for (const id of ids) {
   const comp = await selectComposition({serveUrl, id});
   const scenes = comp.props.scenes; const fps = comp.fps;
-  const HOLD = {question: 4, cta: 1.2};
+  const HOLD = {question: 4, 'quiz-q': 4, cta: 1.2};
   let from = 0; const frames = [];
   for (const s of scenes) {
     const d = Math.ceil((s.duration + 0.35 + (HOLD[s.visual] ?? 0)) * fps);

@@ -7,11 +7,22 @@ export type Scene = {
 	audio: string;
 	duration: number;
 	words: Word[];
+	// optional story-template props
+	card?: string;
+	style?: 'big' | 'card' | 'quote' | 'stamp';
+	speaker?: string;
+	beat?: number;
+	chapter?: number;
+	chapterTitle?: string;
+	line1?: string;
+	line2?: string;
+	quiz?: {question: string; options: Record<string, string>; answer: string};
 };
 
 // Extra seconds held after a scene's voiceover ends (e.g. quiz countdown).
 export const HOLD: Record<string, number> = {
 	question: 4,
+	'quiz-q': 4,
 	cta: 1.2,
 };
 

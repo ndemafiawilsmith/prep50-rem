@@ -1,86 +1,89 @@
 {
- "text": "JAMB has a new novel for the twenty twenty-seven UTME. Wounds to Wings, by Samuel Adekoya.",
- "duration": 5.851,
+ "key": [
+  "JAMB has a new novel for the twenty twenty-seven U. T. M. E.. Wounds to Wings, by Samuel Adekoya.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 7.105,
  "words": [
   {
    "word": "JAMB",
    "start": 0.0,
-   "end": 0.267
+   "end": 0.279
   },
   {
    "word": "has",
    "start": 0.348,
-   "end": 0.476
+   "end": 0.499
   },
   {
    "word": "a",
-   "start": 0.534,
-   "end": 0.557
+   "start": 0.546,
+   "end": 0.569
   },
   {
    "word": "new",
-   "start": 0.627,
-   "end": 0.755
+   "start": 0.639,
+   "end": 0.789
   },
   {
    "word": "novel",
-   "start": 0.824,
-   "end": 1.115
+   "start": 0.848,
+   "end": 1.149
   },
   {
    "word": "for",
-   "start": 1.184,
-   "end": 1.324
+   "start": 1.231,
+   "end": 1.393
   },
   {
    "word": "the",
-   "start": 1.382,
-   "end": 1.451
+   "start": 1.44,
+   "end": 1.521
   },
   {
    "word": "twenty",
-   "start": 1.509,
-   "end": 1.858
+   "start": 1.556,
+   "end": 1.869
   },
   {
    "word": "twenty-seven",
-   "start": 1.904,
-   "end": 2.647
+   "start": 1.916,
+   "end": 2.624
   },
   {
    "word": "UTME.",
-   "start": 2.763,
-   "end": 3.239
+   "start": 2.717,
+   "end": 4.098
   },
   {
    "word": "Wounds",
-   "start": 3.355,
-   "end": 3.669
+   "start": 4.145,
+   "end": 4.4
   },
   {
    "word": "to",
-   "start": 3.727,
-   "end": 3.808
+   "start": 4.447,
+   "end": 4.551
   },
   {
    "word": "Wings,",
-   "start": 3.889,
-   "end": 4.249
+   "start": 4.621,
+   "end": 5.062
   },
   {
    "word": "by",
-   "start": 4.307,
-   "end": 4.47
+   "start": 5.236,
+   "end": 5.387
   },
   {
    "word": "Samuel",
-   "start": 4.516,
-   "end": 4.876
+   "start": 5.433,
+   "end": 5.793
   },
   {
    "word": "Adekoya.",
-   "start": 4.992,
-   "end": 5.851
+   "start": 5.875,
+   "end": 7.105
   }
  ]
 }

@@ -18,8 +18,8 @@ Every video ends on the animated Prep50 logo with a call to action, and the app 
 
 | Day | Post |
 |---|---|
-| 1 | Hook: Still reading Lekki Headmaster? (`video/out/01-novel-switch.mp4`) |
-| 2 | Story Time, Ch 1: Ten Blocks, Ten Days (`video/out/02-story-ch01-agbara-ara.mp4`) |
+| 1 | Hook: Still reading Lekki Headmaster? (`video/out/novel-switch.mp4`) |
+| 2 | Story Time, Ch 1: Ten Blocks, Ten Days (`video/out/story-ch01-agbara-ara.mp4`) |
 | 3 | Story Time, Ch 1: The Zoo Trip That Went Wrong |
 | 4 | Story Time, Ch 2: Three Left, Only Two Returned |
 | 5 | Story Time, Ch 2: The Drummer Who Couldn't See |
@@ -57,3 +57,66 @@ Story time from Chapter 1 of JAMB's new novel, Wounds to Wings. Comment your ans
 - Confirm the **2027 UTME** claim against JAMB's official channels. It is spoken in video 01, and one news site reported it.
 - Get a higher-resolution cover of Wounds to Wings. The current one is 185×273px.
 - Add licensed background music in a video editor, or via the platform's own music library. TikTok and Reels sounds also help reach.
+## Story Time batch 1: post copy
+
+Voice: **Lumina**, a young Nigerian female voice from the ElevenLabs library. Files are in `video/out/`.
+
+**story-ch01-zoo-trip.mp4**: Ch 1, Reality Check
+
+```
+He got eight A's in WAEC. The reward trip changed his life forever.
+Story time from Chapter 1 of JAMB's new novel, Wounds to Wings 📖
+Can you answer the JAMB question at the end? Comment A, B, C or D 👇
+Get 25 practice questions for every chapter on Prep50. 📲 Link in bio.
+#JAMB #UTME #WoundsToWings #JAMBNovel #StoryTime #Prep50 #UseOfEnglish #NaijaStudents
+```
+
+**story-ch02-blind-drummer.mp4**: Ch 2, Fragility
+
+```
+He reached out to shake the drummer's hand. Then his dad whispered the truth.
+Story time from Chapter 2 of JAMB's new novel, Wounds to Wings 📖
+Can you answer the JAMB question at the end? Comment A, B, C or D 👇
+Get 25 practice questions for every chapter on Prep50. 📲 Link in bio.
+#JAMB #UTME #WoundsToWings #JAMBNovel #StoryTime #Prep50 #UseOfEnglish #NaijaStudents
+```
+
+**story-ch03-receipt.mp4**: Ch 3, The Tides
+
+```
+Two months of hard work. Payday came. She handed him a receipt.
+Story time from Chapter 3 of JAMB's new novel, Wounds to Wings 📖
+Can you answer the JAMB question at the end? Comment A, B, C or D 👇
+Get 25 practice questions for every chapter on Prep50. 📲 Link in bio.
+#JAMB #UTME #WoundsToWings #JAMBNovel #StoryTime #Prep50 #UseOfEnglish #NaijaStudents
+```
+
+**story-ch04-powder-in-bag.mp4**: Ch 4, Reasons and Reality
+
+```
+His aunt lost her necklace. Somehow, cocaine turned up in his bag.
+Story time from Chapter 4 of JAMB's new novel, Wounds to Wings 📖
+Can you answer the JAMB question at the end? Comment A, B, C or D 👇
+Get 25 practice questions for every chapter on Prep50. 📲 Link in bio.
+#JAMB #UTME #WoundsToWings #JAMBNovel #StoryTime #Prep50 #UseOfEnglish #NaijaStudents
+```
+
+**story-ch05-dinner-with-a-gun.mp4**: Ch 5, Through the Milestone
+
+```
+His best friend saved him from the street. Then he put a gun to his head.
+Story time from Chapter 5 of JAMB's new novel, Wounds to Wings 📖
+Can you answer the JAMB question at the end? Comment A, B, C or D 👇
+Get 25 practice questions for every chapter on Prep50. 📲 Link in bio.
+#JAMB #UTME #WoundsToWings #JAMBNovel #StoryTime #Prep50 #UseOfEnglish #NaijaStudents
+```
+
+**story-ch07-yes-i-do.mp4**: Ch 7, The Verdict
+
+```
+A homeless boy stood up in a courtroom and changed everything.
+Story time from Chapter 7 of JAMB's new novel, Wounds to Wings 📖
+Can you answer the JAMB question at the end? Comment A, B, C or D 👇
+Get 25 practice questions for every chapter on Prep50. 📲 Link in bio.
+#JAMB #UTME #WoundsToWings #JAMBNovel #StoryTime #Prep50 #UseOfEnglish #NaijaStudents
+```

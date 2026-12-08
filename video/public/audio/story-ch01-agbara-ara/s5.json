@@ -1,6 +1,9 @@
 {
- "text": "On day nine, Agbara finally starts, carrying five blocks at once. On day ten, he grabs the last five, but halfway there, his strength fails him.",
- "duration": 8.731,
+ "key": [
+  "On day nine, Agbara finally starts, carrying five blocks at once. On day ten, he grabs the last five, but halfway there, his strength fails him.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 10.31,
  "words": [
   {
    "word": "On",
@@ -9,128 +12,128 @@
   },
   {
    "word": "day",
-   "start": 0.255,
-   "end": 0.418
+   "start": 0.244,
+   "end": 0.372
   },
   {
    "word": "nine,",
-   "start": 0.511,
-   "end": 0.778
+   "start": 0.441,
+   "end": 0.789
   },
   {
    "word": "Agbara",
-   "start": 0.813,
-   "end": 1.312
+   "start": 0.998,
+   "end": 1.44
   },
   {
    "word": "finally",
-   "start": 1.405,
-   "end": 1.834
+   "start": 1.521,
+   "end": 1.904
   },
   {
    "word": "starts,",
-   "start": 1.892,
-   "end": 2.252
+   "start": 1.962,
+   "end": 2.612
   },
   {
    "word": "carrying",
-   "start": 2.299,
-   "end": 2.694
+   "start": 2.821,
+   "end": 3.158
   },
   {
    "word": "five",
-   "start": 2.775,
-   "end": 3.065
+   "start": 3.228,
+   "end": 3.448
   },
   {
    "word": "blocks",
-   "start": 3.1,
-   "end": 3.402
+   "start": 3.471,
+   "end": 3.762
   },
   {
    "word": "at",
-   "start": 3.448,
-   "end": 3.576
+   "start": 3.808,
+   "end": 3.924
   },
   {
    "word": "once.",
-   "start": 3.692,
-   "end": 4.052
+   "start": 4.005,
+   "end": 4.458
   },
   {
    "word": "On",
-   "start": 4.122,
-   "end": 4.296
+   "start": 4.841,
+   "end": 4.992
   },
   {
    "word": "day",
-   "start": 4.354,
-   "end": 4.493
+   "start": 5.05,
+   "end": 5.178
   },
   {
    "word": "ten,",
-   "start": 4.609,
-   "end": 4.899
+   "start": 5.248,
+   "end": 5.666
   },
   {
    "word": "he",
-   "start": 4.934,
-   "end": 5.016
+   "start": 5.782,
+   "end": 5.863
   },
   {
    "word": "grabs",
-   "start": 5.085,
-   "end": 5.41
+   "start": 5.933,
+   "end": 6.211
   },
   {
    "word": "the",
-   "start": 5.457,
-   "end": 5.55
+   "start": 6.246,
+   "end": 6.316
   },
   {
    "word": "last",
-   "start": 5.608,
-   "end": 5.84
+   "start": 6.374,
+   "end": 6.56
   },
   {
    "word": "five,",
-   "start": 5.921,
-   "end": 6.246
+   "start": 6.629,
+   "end": 7.163
   },
   {
    "word": "but",
-   "start": 6.281,
-   "end": 6.49
+   "start": 7.407,
+   "end": 7.593
   },
   {
    "word": "halfway",
-   "start": 6.56,
-   "end": 7.012
+   "start": 7.651,
+   "end": 8.034
   },
   {
    "word": "there,",
-   "start": 7.07,
-   "end": 7.303
+   "start": 8.092,
+   "end": 8.499
   },
   {
    "word": "his",
-   "start": 7.349,
-   "end": 7.488
+   "start": 8.673,
+   "end": 8.835
   },
   {
    "word": "strength",
-   "start": 7.546,
-   "end": 8.022
+   "start": 8.87,
+   "end": 9.265
   },
   {
    "word": "fails",
-   "start": 8.092,
-   "end": 8.406
+   "start": 9.334,
+   "end": 9.625
   },
   {
    "word": "him.",
-   "start": 8.475,
-   "end": 8.731
+   "start": 9.683,
+   "end": 10.31
   }
  ]
 }

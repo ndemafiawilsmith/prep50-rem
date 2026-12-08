@@ -1,0 +1,44 @@
+{
+ "key": [
+  "The answer is D. Her golden necklace.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 2.694,
+ "words": [
+  {
+   "word": "The",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "word": "answer",
+   "start": 0.186,
+   "end": 0.476
+  },
+  {
+   "word": "is",
+   "start": 0.569,
+   "end": 0.685
+  },
+  {
+   "word": "D.",
+   "start": 0.801,
+   "end": 1.149
+  },
+  {
+   "word": "Her",
+   "start": 1.3,
+   "end": 1.474
+  },
+  {
+   "word": "golden",
+   "start": 1.544,
+   "end": 1.823
+  },
+  {
+   "word": "necklace.",
+   "start": 1.881,
+   "end": 2.694
+  }
+ ]
+}

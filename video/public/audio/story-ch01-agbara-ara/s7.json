@@ -1,136 +1,139 @@
 {
- "text": "Then another contractor offers double pay to move just two blocks. Kind Ara lets Agbara take it, but Agbara is too tired. So Ara does it.",
- "duration": 8.731,
+ "key": [
+  "Then another contractor offers double pay to move just two blocks. Kind Ara lets Agbara take it, but Agbara is too tired. So Ara does it.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 9.659,
  "words": [
   {
    "word": "Then",
    "start": 0.0,
-   "end": 0.244
+   "end": 0.209
   },
   {
    "word": "another",
-   "start": 0.313,
-   "end": 0.65
+   "start": 0.267,
+   "end": 0.557
   },
   {
    "word": "contractor",
-   "start": 0.708,
-   "end": 1.289
+   "start": 0.615,
+   "end": 1.091
   },
   {
    "word": "offers",
-   "start": 1.405,
-   "end": 1.8
+   "start": 1.149,
+   "end": 1.486
   },
   {
    "word": "double",
-   "start": 1.892,
-   "end": 2.218
+   "start": 1.544,
+   "end": 1.8
   },
   {
    "word": "pay",
-   "start": 2.276,
-   "end": 2.519
+   "start": 1.846,
+   "end": 2.067
   },
   {
    "word": "to",
-   "start": 2.635,
-   "end": 2.763
+   "start": 2.45,
+   "end": 2.577
   },
   {
    "word": "move",
-   "start": 2.856,
-   "end": 3.181
+   "start": 2.659,
+   "end": 2.844
   },
   {
    "word": "just",
-   "start": 3.251,
-   "end": 3.518
+   "start": 2.879,
+   "end": 3.088
   },
   {
    "word": "two",
-   "start": 3.576,
-   "end": 3.773
+   "start": 3.111,
+   "end": 3.262
   },
   {
    "word": "blocks.",
-   "start": 3.843,
-   "end": 4.331
+   "start": 3.309,
+   "end": 3.808
   },
   {
    "word": "Kind",
-   "start": 4.365,
-   "end": 4.644
+   "start": 4.191,
+   "end": 4.412
   },
   {
    "word": "Ara",
-   "start": 4.714,
-   "end": 4.865
+   "start": 4.493,
+   "end": 4.679
   },
   {
    "word": "lets",
-   "start": 4.957,
-   "end": 5.155
+   "start": 4.737,
+   "end": 4.911
   },
   {
    "word": "Agbara",
-   "start": 5.213,
-   "end": 5.619
+   "start": 4.969,
+   "end": 5.317
   },
   {
    "word": "take",
-   "start": 5.689,
-   "end": 5.944
+   "start": 5.375,
+   "end": 5.619
   },
   {
    "word": "it,",
-   "start": 5.991,
-   "end": 6.153
+   "start": 5.654,
+   "end": 5.979
   },
   {
    "word": "but",
-   "start": 6.2,
-   "end": 6.385
+   "start": 6.188,
+   "end": 6.362
   },
   {
    "word": "Agbara",
-   "start": 6.455,
-   "end": 6.803
+   "start": 6.432,
+   "end": 6.792
   },
   {
    "word": "is",
-   "start": 6.838,
-   "end": 6.943
+   "start": 6.85,
+   "end": 6.931
   },
   {
    "word": "too",
-   "start": 7.012,
-   "end": 7.175
+   "start": 6.989,
+   "end": 7.129
   },
   {
    "word": "tired.",
-   "start": 7.245,
-   "end": 7.663
+   "start": 7.21,
+   "end": 7.732
   },
   {
    "word": "So",
-   "start": 7.709,
-   "end": 7.906
+   "start": 8.173,
+   "end": 8.348
   },
   {
    "word": "Ara",
-   "start": 7.988,
-   "end": 8.208
+   "start": 8.417,
+   "end": 8.603
   },
   {
    "word": "does",
-   "start": 8.278,
-   "end": 8.44
+   "start": 8.661,
+   "end": 8.858
   },
   {
    "word": "it.",
-   "start": 8.499,
-   "end": 8.731
+   "start": 8.928,
+   "end": 9.659
   }
  ]
 }

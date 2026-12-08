@@ -1,6 +1,9 @@
 {
- "text": "Your Use of English novel questions will come from this book. Not Lekki Headmaster.",
- "duration": 4.876,
+ "key": [
+  "Your Use of English novel questions will come from this book. Not Lekki Headmaster.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 4.69,
  "words": [
   {
    "word": "Your",
@@ -9,68 +12,68 @@
   },
   {
    "word": "Use",
-   "start": 0.279,
-   "end": 0.522
+   "start": 0.244,
+   "end": 0.418
   },
   {
    "word": "of",
-   "start": 0.546,
-   "end": 0.627
+   "start": 0.441,
+   "end": 0.511
   },
   {
    "word": "English",
-   "start": 0.743,
-   "end": 1.057
+   "start": 0.569,
+   "end": 0.813
   },
   {
    "word": "novel",
-   "start": 1.126,
-   "end": 1.382
+   "start": 0.871,
+   "end": 1.091
   },
   {
    "word": "questions",
-   "start": 1.463,
-   "end": 1.962
+   "start": 1.149,
+   "end": 1.614
   },
   {
    "word": "will",
-   "start": 2.043,
-   "end": 2.229
+   "start": 1.649,
+   "end": 1.788
   },
   {
    "word": "come",
-   "start": 2.287,
-   "end": 2.485
+   "start": 1.834,
+   "end": 1.974
   },
   {
    "word": "from",
-   "start": 2.519,
-   "end": 2.717
+   "start": 1.997,
+   "end": 2.136
   },
   {
    "word": "this",
-   "start": 2.786,
-   "end": 2.972
+   "start": 2.183,
+   "end": 2.31
   },
   {
    "word": "book.",
-   "start": 3.042,
-   "end": 3.32
+   "start": 2.38,
+   "end": 2.682
   },
   {
    "word": "Not",
-   "start": 3.367,
-   "end": 3.599
+   "start": 3.065,
+   "end": 3.262
   },
   {
    "word": "Lekki",
-   "start": 3.692,
-   "end": 4.029
+   "start": 3.332,
+   "end": 3.587
   },
   {
    "word": "Headmaster.",
-   "start": 4.075,
-   "end": 4.876
+   "start": 3.634,
+   "end": 4.69
   }
  ]
 }
