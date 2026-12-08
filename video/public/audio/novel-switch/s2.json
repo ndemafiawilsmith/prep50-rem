@@ -1,0 +1,51 @@
+{
+ "text": "Stop. You might be preparing with the wrong book.",
+ "duration": 2.415,
+ "words": [
+  {
+   "word": "Stop.",
+   "start": 0.0,
+   "end": 0.464
+  },
+  {
+   "word": "You",
+   "start": 0.499,
+   "end": 0.615
+  },
+  {
+   "word": "might",
+   "start": 0.662,
+   "end": 0.824
+  },
+  {
+   "word": "be",
+   "start": 0.871,
+   "end": 0.975
+  },
+  {
+   "word": "preparing",
+   "start": 1.033,
+   "end": 1.474
+  },
+  {
+   "word": "with",
+   "start": 1.509,
+   "end": 1.649
+  },
+  {
+   "word": "the",
+   "start": 1.683,
+   "end": 1.765
+  },
+  {
+   "word": "wrong",
+   "start": 1.823,
+   "end": 2.067
+  },
+  {
+   "word": "book.",
+   "start": 2.136,
+   "end": 2.415
+  }
+ ]
+}

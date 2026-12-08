@@ -1,0 +1,525 @@
+{
+  "chapter": 2,
+  "title": "Fragility",
+  "summary_short": "The doctors could not save Ade's father. Three men left home that morning, but only two came back. Now an orphan with a big dream of becoming an eye doctor, Ade must start a new life with his uncle's family.",
+  "summary": "Uncle Deji walked slowly into the hospital reception, placed an arm on Ade's shoulder and told him that the doctors had tried but could not save his father. Ade froze, unable to speak. Uncle Deji hugged him, and Ade hugged him back, knowing his uncle had just lost his only brother. Other relatives of patients in the reception comforted them. When Uncle Deji reached for his phone to call his wife, Ade stopped him, crying that calling would make everything true. Ade watched his father's covered body being wheeled to the morgue and blamed himself, wondering if he had stressed his father by asking for an excursion. He struggled with grief but slowly accepted that death is inevitable. Ade and his uncle went home; three men had left, but only two returned. The body was kept in the mortuary for burial the next day. By evening, the house was full of visitors. Seeing them at the dining table, Ade remembered a playful Saturday morning when his father, who often called him 'Doctor', pretended to be his patient and asked for his licence. Ade explained that his dream was to become an ophthalmologist. This dream grew after a talent hunt organised by his father's company, where his father worked as a secretary. There, Ade admired a talented drummer, only to learn from his father that the drummer was blind. The drummer had not been born blind; his eye illness had not been diagnosed early. Ade's father had always promised to sell his car and trek if necessary to pay for Ade's education. That night, his father's friends and Uncle Deji decided that Ade would live with Uncle Deji's family, since Ade's mother had been an orphan and Ade had no other relatives. Ade feared his dream might suffer, as it had for classmates who lost their parents. Uncle Deji had two children, David and Simi. A note at the end stated that the autopsy showed his father died of asphyxia due to laryngospasm-induced airway obstruction.",
+  "key_events": [
+    "Uncle Deji tells Ade at the hospital reception that the doctors could not save his father.",
+    "Ade and Uncle Deji console each other, and other relatives in the reception comfort them.",
+    "Ade stops Uncle Deji from calling his wife, believing the call would make the death real.",
+    "Ade sees his father's covered body wheeled to the morgue and blames himself for asking for the excursion.",
+    "Ade and his uncle return home: 'three men left home, but only two returned'.",
+    "Visitors fill the house that evening, and Ade recalls the 'Doctor and patient' game he played with his father.",
+    "Ade recalls the talent hunt at his father's company where he met a talented blind drummer.",
+    "The drummer's blindness, caused by an eye illness not diagnosed early, deepens Ade's passion for ophthalmology.",
+    "Ade remembers his father's promise to sell his car and trek to fund his education.",
+    "Dad's friends and Uncle Deji decide that Ade will live with Uncle Deji's family.",
+    "An autopsy reveals that Ade's father died of asphyxia due to laryngospasm-induced airway obstruction."
+  ],
+  "characters": [
+    {
+      "name": "Ade",
+      "role_in_chapter": "The narrator; grieves his father, blames himself, and holds on to his dream of becoming an ophthalmologist."
+    },
+    {
+      "name": "Uncle Deji",
+      "role_in_chapter": "Breaks the news of the death, mourns his only brother, and takes Ade into his family."
+    },
+    {
+      "name": "Ade's father (Mr Mike)",
+      "role_in_chapter": "Dies in the hospital; remembered as a loving, playful father who called Ade 'Doctor' and promised to fund his education."
+    },
+    {
+      "name": "The blind drummer",
+      "role_in_chapter": "A talented performer at the company talent hunt whose blindness inspires Ade's ambition."
+    },
+    {
+      "name": "The drummer's assistant",
+      "role_in_chapter": "Explains the drummer's skill and tells Ade, 'He can't see that.'"
+    },
+    {
+      "name": "David",
+      "role_in_chapter": "Uncle Deji's son, about fifteen years old (mentioned)."
+    },
+    {
+      "name": "Simi",
+      "role_in_chapter": "Uncle Deji's eleven-year-old daughter, described as nice and accommodating (mentioned)."
+    },
+    {
+      "name": "Dad's friends and other visitors",
+      "role_in_chapter": "Fill the house in the evening; the friends meet with Uncle Deji and decide where Ade will live."
+    }
+  ],
+  "settings": [
+    "The hospital reception",
+    "The hospital corridor leading to the morgue",
+    "Ade's father's house",
+    "The dining room (in Ade's memory)",
+    "The talent hunt hosted by his father's company (in Ade's memory)"
+  ],
+  "themes": [
+    "Grief and loss",
+    "The fragility and mortality of life",
+    "Guilt",
+    "Dreams and ambition",
+    "Family love and support",
+    "Empathy from strangers"
+  ],
+  "notable_quotes": [
+    {
+      "quote": "The doctors tried. They could not save him",
+      "speaker": "Uncle Deji",
+      "context": "Uncle Deji breaks the news of Ade's father's death at the hospital reception."
+    },
+    {
+      "quote": "If you do, then everything becomes true",
+      "speaker": "Ade",
+      "context": "Ade stops Uncle Deji from calling his wife to tell her about the death."
+    },
+    {
+      "quote": "I could not help but note that three men left home, but only two returned.",
+      "speaker": "Ade (narrator)",
+      "context": "Ade and Uncle Deji return home from the hospital without his father."
+    },
+    {
+      "quote": "He knows not just how to beat the drum, but also when exactly to stop even without being told",
+      "speaker": "The drummer's assistant",
+      "context": "The assistant explains the blind drummer's skill to Ade and his father."
+    },
+    {
+      "quote": "Instead, I will sell my car and trek for you to drive safely on the path to achieving your dreams",
+      "speaker": "Ade's father",
+      "context": "Ade recalls his father's promise to fund his education at any cost."
+    }
+  ],
+  "figures_of_speech": [
+    {
+      "text": "The statement hit me like a wave",
+      "device": "simile",
+      "meaning": "The news of the death struck Ade suddenly and with great force."
+    },
+    {
+      "text": "my legs refused to budge",
+      "device": "personification",
+      "meaning": "Ade's legs are described as refusing an order, showing he was frozen by shock."
+    },
+    {
+      "text": "stimulating my tear glands to release their waters",
+      "device": "personification / periphrasis",
+      "meaning": "A roundabout way of saying Uncle Deji's tears made Ade start crying."
+    },
+    {
+      "text": "three men left home, but only two returned",
+      "device": "euphemism",
+      "meaning": "A gentle way of saying that Ade's father died and did not return."
+    },
+    {
+      "text": "Best dancers know when to leave the stage",
+      "device": "metaphor (proverbial saying)",
+      "meaning": "Skilled people know the right moment to stop, as the drummer did."
+    }
+  ],
+  "story_moments": [
+    {
+      "title": "Three Left, Only Two Returned",
+      "hook": "Three men left home that morning. Only two came back.",
+      "story_script": "Ade is sitting in the hospital reception, waiting. Then Uncle Deji walks in. Slow steps. Clouded eyes. He puts an arm on Ade's shoulder and whispers, 'The doctors tried. They could not save him.' Ade freezes. No words. Just a cold shiver down his spine. Uncle Deji pulls him into a tight hug, and his tears drop on Ade's shoulder, so Ade hugs him back, because Uncle Deji just lost his only brother. When Uncle Deji reaches for his phone to call his wife, Ade stops him. 'If you do, then everything becomes true.' Then he watches his father's covered body wheeled past to the morgue. He knows that shape. He wants to scream, but no sound comes out. One question keeps hitting him: what if he never asked for that trip? Hours later, they go home. Three men left home that morning. Only two returned.",
+      "why_it_matters": "The scene captures the chapter's title, 'Fragility': life can end suddenly, and grief often comes with guilt and denial.",
+      "likely_questions": [
+        "WTW-CH02-Q01",
+        "WTW-CH02-Q02",
+        "WTW-CH02-Q16"
+      ],
+      "source_excerpt": "He walked up to me and placed one of his arms on my shoulder. Staring into my eyes through clouded eyes, he whispered in a trembling voice, 'The doctors tried. They could not save him'. I froze. I had no words to utter. My ears itched from what they heard and a cold shiver ran down my spine. The statement hit me like a wave jolting me out of my reverie."
+    },
+    {
+      "title": "The Drummer Who Couldn't See",
+      "hook": "He reached out to shake the drummer's hand. Then Dad whispered the truth.",
+      "story_script": "Before everything fell apart, Ade's dad took him to a talent hunt at his company. One act stole the show: a drummer. Not just good. Smooth. Calm. Stylish. His assistant tells them, 'He knows not just how to beat the drum, but also when exactly to stop.' Ade is a fan now. He even gets to hug him. Then, as they're leaving, Ade stretches out his hand for a handshake. The assistant smiles, shakes his head and says, 'He can't see that.' Ade is confused. Is the man refusing his handshake? Then Dad whispers in his ear: 'He is blind.' Ade nearly shouts. Behind those dark goggles, the drummer couldn't see a thing. The assistant gently lifts the drummer's hand to meet Ade's. Later, Ade learns something that hits him hard. The man wasn't born blind. His eye illness just wasn't diagnosed early. That day, Ade's dream of becoming an eye doctor catches fire.",
+      "why_it_matters": "This memory explains Ade's ambition to become an ophthalmologist, a dream that drives him through all his later hardships.",
+      "likely_questions": [
+        "WTW-CH02-Q03",
+        "WTW-CH02-Q05",
+        "WTW-CH02-Q09"
+      ],
+      "source_excerpt": "Just when we were about to leave his side, I stretched my hand to shake hands with him, his assistant noticed me and smiled before shaking his head slowly and saying, 'He can't see that'. I was confused and thought he meant that he wouldn't accept to shake hands with me. Then, daddy whispered to my ears, 'He is blind'. I almost exclaimed. I was surprised and I couldn't believe that. His composure didn't make it obvious and his eyes were hidden behind the dark goggles."
+    }
+  ],
+  "questions": [
+    {
+      "id": "WTW-CH02-Q01",
+      "type": "who_said",
+      "difficulty": "easy",
+      "question": "Who said: 'The doctors tried. They could not save him'?",
+      "options": {
+        "A": "Uncle Deji",
+        "B": "A nurse",
+        "C": "The doctor",
+        "D": "Ade"
+      },
+      "answer": "A",
+      "explanation": "Uncle Deji whispered these words to Ade in the reception.",
+      "evidence": "he whispered in a trembling voice, 'The doctors tried. They could not save him'"
+    },
+    {
+      "id": "WTW-CH02-Q02",
+      "type": "who_said",
+      "difficulty": "medium",
+      "question": "'If you do, then everything becomes true.' Who said this?",
+      "options": {
+        "A": "Uncle Deji",
+        "B": "Uncle Deji's wife",
+        "C": "Ade",
+        "D": "A visitor in the reception"
+      },
+      "answer": "C",
+      "explanation": "Ade said it while stopping Uncle Deji from calling his wife.",
+      "evidence": "'If you do, then everything becomes true'. I wept."
+    },
+    {
+      "id": "WTW-CH02-Q03",
+      "type": "who_said",
+      "difficulty": "hard",
+      "question": "Who said: 'He knows not just how to beat the drum, but also when exactly to stop even without being told'?",
+      "options": {
+        "A": "Ade's father",
+        "B": "The drummer's assistant",
+        "C": "Ade",
+        "D": "The drummer himself"
+      },
+      "answer": "B",
+      "explanation": "At the talent hunt, the drummer's assistant shared this with Ade and his father.",
+      "evidence": "His assistant who was with him shared a lot with us. 'He knows not just how to beat the drum"
+    },
+    {
+      "id": "WTW-CH02-Q04",
+      "type": "who_said",
+      "difficulty": "easy",
+      "question": "Who said: 'Best dancers know when to leave the stage'?",
+      "options": {
+        "A": "The drummer's assistant",
+        "B": "Ade's father",
+        "C": "Uncle Deji",
+        "D": "Ade"
+      },
+      "answer": "D",
+      "explanation": "Ade said this while applauding the drummer.",
+      "evidence": "'Best dancers know when to leave the stage'. I said"
+    },
+    {
+      "id": "WTW-CH02-Q05",
+      "type": "who_said",
+      "difficulty": "easy",
+      "question": "Who whispered to Ade, 'He is blind'?",
+      "options": {
+        "A": "Ade's father",
+        "B": "The drummer's assistant",
+        "C": "Uncle Deji",
+        "D": "A security man"
+      },
+      "answer": "A",
+      "explanation": "Ade's father whispered it after the assistant said the drummer could not see Ade's hand.",
+      "evidence": "Then, daddy whispered to my ears, 'He is blind'."
+    },
+    {
+      "id": "WTW-CH02-Q06",
+      "type": "recall",
+      "difficulty": "easy",
+      "question": "What did Ade's father often call him, especially when he wanted his attention?",
+      "options": {
+        "A": "Professor",
+        "B": "Champion",
+        "C": "Doctor",
+        "D": "Engineer"
+      },
+      "answer": "C",
+      "explanation": "Dad called Ade 'Doctor' most of the time.",
+      "evidence": "He called me Doctor most of the time"
+    },
+    {
+      "id": "WTW-CH02-Q07",
+      "type": "recall",
+      "difficulty": "easy",
+      "question": "Ade's dream was to become a/an ...",
+      "options": {
+        "A": "lawyer",
+        "B": "ophthalmologist",
+        "C": "nurse",
+        "D": "graphic designer"
+      },
+      "answer": "B",
+      "explanation": "Ade states clearly that his dream was ophthalmology.",
+      "evidence": "Becoming an ophthalmologist was my dream."
+    },
+    {
+      "id": "WTW-CH02-Q08",
+      "type": "recall",
+      "difficulty": "easy",
+      "question": "At the company that hosted the talent hunt, Ade's father worked as a ...",
+      "options": {
+        "A": "manager",
+        "B": "driver",
+        "C": "accountant",
+        "D": "secretary"
+      },
+      "answer": "D",
+      "explanation": "The talent hunt was hosted by the company where Dad worked as a secretary.",
+      "evidence": "hosted by the company where he worked as a secretary"
+    },
+    {
+      "id": "WTW-CH02-Q09",
+      "type": "recall",
+      "difficulty": "medium",
+      "question": "According to the chapter, the drummer became blind because ...",
+      "options": {
+        "A": "an eye illness he had was not diagnosed early",
+        "B": "he was born blind",
+        "C": "he had an accident on stage",
+        "D": "he was attacked by robbers"
+      },
+      "answer": "A",
+      "explanation": "Ade later learned the drummer was not born blind.",
+      "evidence": "he was not born blind but suffered from an eye illness which was not diagnosed early"
+    },
+    {
+      "id": "WTW-CH02-Q10",
+      "type": "recall",
+      "difficulty": "easy",
+      "question": "After his father's death, it was decided that Ade would live with ...",
+      "options": {
+        "A": "his mother's relatives",
+        "B": "his father's friends",
+        "C": "Uncle Deji's family",
+        "D": "an orphanage"
+      },
+      "answer": "C",
+      "explanation": "Dad's friends met with Uncle Deji and concluded that Ade would live with his family.",
+      "evidence": "they concluded that I would live with his family"
+    },
+    {
+      "id": "WTW-CH02-Q11",
+      "type": "recall",
+      "difficulty": "medium",
+      "question": "Why did Ade have no relatives other than Uncle Deji?",
+      "options": {
+        "A": "His relatives had all travelled abroad",
+        "B": "His mother was an orphan and Uncle Deji was his father's only sibling",
+        "C": "His relatives had disowned his father",
+        "D": "His mother's family lived in another country"
+      },
+      "answer": "B",
+      "explanation": "Uncle Deji was Dad's only sibling and Ade's mother came from an orphanage.",
+      "evidence": "My mother was an orphan from an orphanage home"
+    },
+    {
+      "id": "WTW-CH02-Q12",
+      "type": "setting",
+      "difficulty": "easy",
+      "question": "Uncle Deji broke the news of the father's death to Ade in the ...",
+      "options": {
+        "A": "hospital car park",
+        "B": "mortuary",
+        "C": "family dining room",
+        "D": "hospital reception"
+      },
+      "answer": "D",
+      "explanation": "Uncle Deji walked into the reception where Ade was waiting.",
+      "evidence": "Uncle Deji walked into the reception"
+    },
+    {
+      "id": "WTW-CH02-Q13",
+      "type": "recall",
+      "difficulty": "medium",
+      "question": "Simi, Uncle Deji's daughter, had just completed ...",
+      "options": {
+        "A": "Junior Secondary School Two (JSS2)",
+        "B": "Senior Secondary School Three (SSS3)",
+        "C": "Primary Six",
+        "D": "Junior Secondary School Three (JSS3)"
+      },
+      "answer": "A",
+      "explanation": "Ade notes Simi had just completed JSS2 and was eleven.",
+      "evidence": "She had just completed Junior Secondary School Two (JSS2)"
+    },
+    {
+      "id": "WTW-CH02-Q14",
+      "type": "theme",
+      "difficulty": "medium",
+      "question": "Ade's encounter with the blind drummer mainly highlights the theme of ...",
+      "options": {
+        "A": "the dangers of music",
+        "B": "the importance of wealth",
+        "C": "how an experience can inspire one's ambition",
+        "D": "betrayal by friends"
+      },
+      "answer": "C",
+      "explanation": "After the encounter, Ade's passion to become an ophthalmologist increased.",
+      "evidence": "Since then, my passion to become an ophthalmologist increased."
+    },
+    {
+      "id": "WTW-CH02-Q15",
+      "type": "recall",
+      "difficulty": "hard",
+      "question": "According to the autopsy, Ade's father died of ...",
+      "options": {
+        "A": "a heart attack",
+        "B": "asphyxia due to laryngospasm-induced airway obstruction",
+        "C": "food poisoning",
+        "D": "a stroke caused by high blood pressure"
+      },
+      "answer": "B",
+      "explanation": "The note at the end of the chapter gives the autopsy result.",
+      "evidence": "he died as a result of Asphyxia due to laryngospasm-induced airway obstruction"
+    },
+    {
+      "id": "WTW-CH02-Q16",
+      "type": "inference",
+      "difficulty": "medium",
+      "question": "Why did Ade blame himself for his father's death?",
+      "options": {
+        "A": "He felt he had stressed his father by demanding an excursion",
+        "B": "He had argued with his father that morning",
+        "C": "He refused to call a doctor",
+        "D": "He was driving the car"
+      },
+      "answer": "A",
+      "explanation": "Of all his 'what ifs', the loudest was about demanding the trip.",
+      "evidence": "What if I had not demanded much by stressing him for an excursion?"
+    },
+    {
+      "id": "WTW-CH02-Q17",
+      "type": "inference",
+      "difficulty": "hard",
+      "question": "'Three men left home, but only two returned.' This statement suggests that ...",
+      "options": {
+        "A": "Uncle Deji stayed back at the hospital",
+        "B": "one of them got lost on the way",
+        "C": "Ade's father was still on admission",
+        "D": "Ade's father did not return home alive"
+      },
+      "answer": "D",
+      "explanation": "Ade, his uncle and his father left home; the father's body was kept in the mortuary.",
+      "evidence": "My father's body was kept in the mortuary and he was to be buried the next day"
+    },
+    {
+      "id": "WTW-CH02-Q18",
+      "type": "recall",
+      "difficulty": "medium",
+      "question": "Ade's father promised that if things became very bad, he would ... to fund Ade's education.",
+      "options": {
+        "A": "sell his house",
+        "B": "borrow from Uncle Deji",
+        "C": "sell his car and trek",
+        "D": "take a second job"
+      },
+      "answer": "C",
+      "explanation": "Dad often said he would sell his car and trek for Ade.",
+      "evidence": "I will sell my car and trek for you to drive safely"
+    },
+    {
+      "id": "WTW-CH02-Q19",
+      "type": "character",
+      "difficulty": "easy",
+      "question": "Simi is described in this chapter as ...",
+      "options": {
+        "A": "rude and proud",
+        "B": "very nice and accommodating",
+        "C": "lazy and careless",
+        "D": "quiet and secretive"
+      },
+      "answer": "B",
+      "explanation": "Ade introduces Simi as a nice, accommodating girl.",
+      "evidence": "Simi who was very nice and accommodating"
+    },
+    {
+      "id": "WTW-CH02-Q20",
+      "type": "character",
+      "difficulty": "medium",
+      "question": "Which of the following best describes the financial status of Ade's father?",
+      "options": {
+        "A": "He was neither poor nor rich",
+        "B": "He was very wealthy",
+        "C": "He was extremely poor",
+        "D": "He was heavily in debt"
+      },
+      "answer": "A",
+      "explanation": "He lived in a rented house but owned a car.",
+      "evidence": "He was not a poor man, but he was equally not rich."
+    },
+    {
+      "id": "WTW-CH02-Q21",
+      "type": "figure_of_speech",
+      "difficulty": "medium",
+      "question": "'The statement hit me like a wave ...' is an example of ...",
+      "options": {
+        "A": "metaphor",
+        "B": "alliteration",
+        "C": "irony",
+        "D": "simile"
+      },
+      "answer": "D",
+      "explanation": "The comparison uses 'like' to show how the news struck Ade.",
+      "evidence": "The statement hit me like a wave"
+    },
+    {
+      "id": "WTW-CH02-Q22",
+      "type": "figure_of_speech",
+      "difficulty": "hard",
+      "question": "'I wanted to move but my legs refused to budge' contains an example of ...",
+      "options": {
+        "A": "simile",
+        "B": "hyperbole",
+        "C": "personification",
+        "D": "onomatopoeia"
+      },
+      "answer": "C",
+      "explanation": "The legs are given the human ability to refuse.",
+      "evidence": "I wanted to move but my legs refused to budge."
+    },
+    {
+      "id": "WTW-CH02-Q23",
+      "type": "vocabulary",
+      "difficulty": "hard",
+      "question": "'The statement hit me like a wave jolting me out of my reverie.' The word 'reverie' as used here means ...",
+      "options": {
+        "A": "deep sleep",
+        "B": "a dreamy state of mind",
+        "C": "a loud noise",
+        "D": "a painful memory"
+      },
+      "answer": "B",
+      "explanation": "Ade was lost in his thoughts in the reception when the news jolted him back.",
+      "evidence": "jolting me out of my reverie"
+    },
+    {
+      "id": "WTW-CH02-Q24",
+      "type": "vocabulary",
+      "difficulty": "medium",
+      "question": "'I was forced to accept the inevitability of death ...' 'Inevitability' as used here means ...",
+      "options": {
+        "A": "the fact that something cannot be avoided",
+        "B": "the pain of something",
+        "C": "the suddenness of something",
+        "D": "the mystery of something"
+      },
+      "answer": "A",
+      "explanation": "Ade accepts that everyone will one day die.",
+      "evidence": "I was forced to accept the inevitability of death"
+    },
+    {
+      "id": "WTW-CH02-Q25",
+      "type": "theme",
+      "difficulty": "easy",
+      "question": "The major theme in this chapter is ...",
+      "options": {
+        "A": "the struggle for wealth",
+        "B": "betrayal by friends",
+        "C": "grief over the death of a loved one",
+        "D": "the joy of education"
+      },
+      "answer": "C",
+      "explanation": "The chapter focuses on Ade's pain after his father's death.",
+      "evidence": "The death of a loved one is rather too painful"
+    }
+  ]
+}

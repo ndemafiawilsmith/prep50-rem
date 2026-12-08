@@ -1,0 +1,4952 @@
+[
+ {
+  "id": "WTW-CH01-Q01",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "How many A's did Ade get in his WAEC examination?",
+  "options": {
+   "A": "Nine",
+   "B": "Seven",
+   "C": "Eight",
+   "D": "Six"
+  },
+  "answer": "C",
+  "explanation": "Ade says he got eight A's out of nine subjects, with a B in the last one.",
+  "evidence": "eight 'A's out of nine subjects",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q02",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Where were Ade, his father and Uncle Deji going when the father fell ill?",
+  "options": {
+   "A": "The beach",
+   "B": "The zoo",
+   "C": "The museum",
+   "D": "The airport"
+  },
+  "answer": "B",
+  "explanation": "The trip to the zoo was meant to celebrate Ade's WAEC result.",
+  "evidence": "we embarked on a trip to the zoo",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q03",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'HE'S CHOKING, PLEASE!'?",
+  "options": {
+   "A": "Ade",
+   "B": "A nurse",
+   "C": "Jerry",
+   "D": "Uncle Deji"
+  },
+  "answer": "D",
+  "explanation": "Ade says Uncle Deji shouted those words when they reached the hospital.",
+  "evidence": "when my uncle, Uncle Deji, shouted those words",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q04",
+  "type": "setting",
+  "difficulty": "easy",
+  "question": "The opening scene of the chapter takes place at the ...",
+  "options": {
+   "A": "Accident and Emergency Unit of the hospital",
+   "B": "mortuary of the hospital",
+   "C": "reception of the zoo",
+   "D": "gate of Ade's school"
+  },
+  "answer": "A",
+  "explanation": "The story opens as they arrive at the hospital's emergency unit.",
+  "evidence": "We had just gotten to the Accident and Emergency Unit of the hospital",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q05",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Who took control of the car when Ade's father had a seizure?",
+  "options": {
+   "A": "Ade",
+   "B": "Uncle Deji",
+   "C": "Jerry",
+   "D": "A passer-by"
+  },
+  "answer": "B",
+  "explanation": "Uncle Deji was sitting beside Dad and grabbed the steering wheel.",
+  "evidence": "My uncle who was sitting beside him noticed early enough and quickly grabbed the steering wheel",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q06",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'Daddy, you are not dying!'?",
+  "options": {
+   "A": "Uncle Deji",
+   "B": "A nurse",
+   "C": "Ade",
+   "D": "Jerry"
+  },
+  "answer": "C",
+  "explanation": "Ade shouted these words as his father lay on the stretcher.",
+  "evidence": "'Daddy, you are not dying!' I shouted",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q07",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Apart from the upthrust, what else was done to save Ade's father at the hospital?",
+  "options": {
+   "A": "Cardiopulmonary resuscitation (CPR) was performed",
+   "B": "He was given an injection",
+   "C": "He was taken for surgery",
+   "D": "He was given oxygen through a mask"
+  },
+  "answer": "A",
+  "explanation": "Ade says another nurse performed CPR, though her face showed it was almost hopeless.",
+  "evidence": "Another nurse performed cardiopulmonary resuscitation",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q08",
+  "type": "theme",
+  "difficulty": "medium",
+  "question": "The father's sudden seizure on a happy trip mainly reminds Ade of the ...",
+  "options": {
+   "A": "value of hard work",
+   "B": "danger of fast driving",
+   "C": "importance of education",
+   "D": "mortality of life"
+  },
+  "answer": "D",
+  "explanation": "Ade says the moment constantly reminds him that life can end at any time.",
+  "evidence": "reminds me of the mortality of life",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q09",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Jerry came to see Ade about ...",
+  "options": {
+   "A": "his WAEC result",
+   "B": "the talent hunt",
+   "C": "a trip to the zoo",
+   "D": "a job at a supermarket"
+  },
+  "answer": "B",
+  "explanation": "Jerry changes the topic to the competition he is afraid of.",
+  "evidence": "It's about the competition. The talent hunt",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q10",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who asked: 'Would you want to disappoint them?'",
+  "options": {
+   "A": "Ade",
+   "B": "Ade's father",
+   "C": "Uncle Deji",
+   "D": "Jerry"
+  },
+  "answer": "A",
+  "explanation": "Ade asks Jerry this after saying he loves pressure.",
+  "evidence": "'Yes, I do'. I smiled. 'Would you want to disappoint them?'",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q11",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'But 65 is still higher than 60, sir'?",
+  "options": {
+   "A": "Ade",
+   "B": "Uncle Deji",
+   "C": "Agbara",
+   "D": "Jerry"
+  },
+  "answer": "D",
+  "explanation": "Jerry questions Dad's example about potential and marks.",
+  "evidence": "'But 65 is still higher than 60, sir'. Jerry questioned.",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q12",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "'Hard work does not mean self-sabotage, Jerry.' Who said this?",
+  "options": {
+   "A": "Ade",
+   "B": "Uncle Deji",
+   "C": "Ade's father",
+   "D": "The consultant"
+  },
+  "answer": "C",
+  "explanation": "Dad says this when Jerry complains that Agbara was not paid.",
+  "evidence": "Dad smiled. 'Hard work does not mean self-sabotage, Jerry.",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q13",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "In Dad's story, who said he was disciplined enough to move one block each day?",
+  "options": {
+   "A": "Ara",
+   "B": "Agbara",
+   "C": "Jerry",
+   "D": "The consultant"
+  },
+  "answer": "A",
+  "explanation": "Ara chose to move one block each day while Agbara relied on his power.",
+  "evidence": "Ara, said he was disciplined enough to move one block each day",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q14",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "How many blocks did Agbara carry at once when he began his task?",
+  "options": {
+   "A": "Two",
+   "B": "Five",
+   "C": "Ten",
+   "D": "Three"
+  },
+  "answer": "B",
+  "explanation": "On the ninth day, Agbara began by carrying five blocks at once.",
+  "evidence": "Agbara began his task by carrying five blocks at once",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q15",
+  "type": "inference",
+  "difficulty": "hard",
+  "question": "Why was Agbara not rewarded by the consultant?",
+  "options": {
+   "A": "He refused to carry any block",
+   "B": "He carried the wrong blocks",
+   "C": "He quarrelled with Ara",
+   "D": "He arrived after the consultant had already left"
+  },
+  "answer": "D",
+  "explanation": "Agbara's strength failed him halfway, and by the time he arrived the consultant had gone.",
+  "evidence": "Agbara eventually arrived but the consultant had left already",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q16",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "According to Ade's father, the blocks in the story represent ...",
+  "options": {
+   "A": "our problems",
+   "B": "our friends",
+   "C": "our goals",
+   "D": "our money"
+  },
+  "answer": "C",
+  "explanation": "Dad explains that the blocks stand for goals and each block for the smallest unit of a goal.",
+  "evidence": "'The blocks represent our goals",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q17",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Whose words did Dad quote: 'Yesterday is gone forever, make the most of today and tomorrow if you want to make up for lost time'?",
+  "options": {
+   "A": "Pablo Picasso",
+   "B": "Napoleon Hill",
+   "C": "Warren Buffett",
+   "D": "Samuel Adekoya"
+  },
+  "answer": "B",
+  "explanation": "Dad introduced the quote by naming Napoleon Hill.",
+  "evidence": "Napoleon Hill said and I quote",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q18",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Dad quoted Warren Buffett to teach the boys about ...",
+  "options": {
+   "A": "discipline",
+   "B": "wealth",
+   "C": "talent",
+   "D": "friendship"
+  },
+  "answer": "A",
+  "explanation": "Buffett's quote says we just have to be more disciplined than the rest.",
+  "evidence": "we just have to be more disciplined than the rest",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q19",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "From the narrator's description, Ade's father can best be described as ...",
+  "options": {
+   "A": "harsh and impatient",
+   "B": "proud and boastful",
+   "C": "careless and lazy",
+   "D": "kind, patient and wise"
+  },
+  "answer": "D",
+  "explanation": "Ade describes his father's eyes as kind and patient, and he spends time teaching the boys.",
+  "evidence": "I looked at his eyes which were kind and patient",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q20",
+  "type": "character",
+  "difficulty": "hard",
+  "question": "Ade's father promised not to remarry after his wife's death because he ...",
+  "options": {
+   "A": "could not afford another wife",
+   "B": "was too busy at work",
+   "C": "was committed to spending time with Ade",
+   "D": "did not like Uncle Deji's wife"
+  },
+  "answer": "C",
+  "explanation": "He regretted not spending enough time with Ade's mother, so he committed himself to spending time with Ade.",
+  "evidence": "he was so committed to spending time with me that he promised not to remarry",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q21",
+  "type": "figure_of_speech",
+  "difficulty": "hard",
+  "question": "'... the road stretched before us, serenaded with the drone of the engine and the tyres humming along the road' is an example of ...",
+  "options": {
+   "A": "personification",
+   "B": "simile",
+   "C": "oxymoron",
+   "D": "euphemism"
+  },
+  "answer": "A",
+  "explanation": "The road is 'serenaded' and the tyres 'hum', giving human actions to non-living things.",
+  "evidence": "the road stretched before us, serenaded with the drone of the engine and the tyres humming along the road",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q22",
+  "type": "figure_of_speech",
+  "difficulty": "medium",
+  "question": "'I feel like I can take the world' is an example of ...",
+  "options": {
+   "A": "litotes",
+   "B": "hyperbole",
+   "C": "irony",
+   "D": "onomatopoeia"
+  },
+  "answer": "B",
+  "explanation": "Jerry exaggerates to show his new confidence; he cannot literally take the world.",
+  "evidence": "I feel like I can take the world",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q23",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'More youths now engage in illicit acts ...' As used in the chapter, 'illicit' means ...",
+  "options": {
+   "A": "unusual",
+   "B": "creative",
+   "C": "unlawful",
+   "D": "secret but harmless"
+  },
+  "answer": "C",
+  "explanation": "Ade is speaking of immoral, illegal ways of getting rich that society wrongly praises.",
+  "evidence": "More youths now engage in illicit acts to get their own definition of success",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q24",
+  "type": "vocabulary",
+  "difficulty": "hard",
+  "question": "'... soon you will be overwhelmed by complacency and you lose the power to keep going.' The word 'complacency' as used here means ...",
+  "options": {
+   "A": "great fear of failure",
+   "B": "extreme tiredness from overwork",
+   "C": "jealousy of other people",
+   "D": "a contented feeling that makes one stop trying"
+  },
+  "answer": "D",
+  "explanation": "Ade explains that those driven only by money become satisfied and lose the drive to keep going.",
+  "evidence": "soon you will be overwhelmed by complacency and you lose the power to keep going",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH01-Q25",
+  "type": "theme",
+  "difficulty": "hard",
+  "question": "The story of Agbara and Ara mainly teaches that ...",
+  "options": {
+   "A": "physical strength is the key to success",
+   "B": "disciplined, timely preparation brings reward and new opportunities",
+   "C": "contractors should pay everyone who works",
+   "D": "friends should share every job equally"
+  },
+  "answer": "B",
+  "explanation": "Dad ends the story by saying opportunities come to those who prepare today.",
+  "evidence": "That is the opportunity that comes to people who prepare for the future today",
+  "novel": "Wounds to Wings",
+  "chapter": 1,
+  "chapter_title": "Reality Check"
+ },
+ {
+  "id": "WTW-CH02-Q01",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'The doctors tried. They could not save him'?",
+  "options": {
+   "A": "Uncle Deji",
+   "B": "A nurse",
+   "C": "The doctor",
+   "D": "Ade"
+  },
+  "answer": "A",
+  "explanation": "Uncle Deji whispered these words to Ade in the reception.",
+  "evidence": "he whispered in a trembling voice, 'The doctors tried. They could not save him'",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q02",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "'If you do, then everything becomes true.' Who said this?",
+  "options": {
+   "A": "Uncle Deji",
+   "B": "Uncle Deji's wife",
+   "C": "Ade",
+   "D": "A visitor in the reception"
+  },
+  "answer": "C",
+  "explanation": "Ade said it while stopping Uncle Deji from calling his wife.",
+  "evidence": "'If you do, then everything becomes true'. I wept.",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q03",
+  "type": "who_said",
+  "difficulty": "hard",
+  "question": "Who said: 'He knows not just how to beat the drum, but also when exactly to stop even without being told'?",
+  "options": {
+   "A": "Ade's father",
+   "B": "The drummer's assistant",
+   "C": "Ade",
+   "D": "The drummer himself"
+  },
+  "answer": "B",
+  "explanation": "At the talent hunt, the drummer's assistant shared this with Ade and his father.",
+  "evidence": "His assistant who was with him shared a lot with us. 'He knows not just how to beat the drum",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q04",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'Best dancers know when to leave the stage'?",
+  "options": {
+   "A": "The drummer's assistant",
+   "B": "Ade's father",
+   "C": "Uncle Deji",
+   "D": "Ade"
+  },
+  "answer": "D",
+  "explanation": "Ade said this while applauding the drummer.",
+  "evidence": "'Best dancers know when to leave the stage'. I said",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q05",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who whispered to Ade, 'He is blind'?",
+  "options": {
+   "A": "Ade's father",
+   "B": "The drummer's assistant",
+   "C": "Uncle Deji",
+   "D": "A security man"
+  },
+  "answer": "A",
+  "explanation": "Ade's father whispered it after the assistant said the drummer could not see Ade's hand.",
+  "evidence": "Then, daddy whispered to my ears, 'He is blind'.",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q06",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "What did Ade's father often call him, especially when he wanted his attention?",
+  "options": {
+   "A": "Professor",
+   "B": "Champion",
+   "C": "Doctor",
+   "D": "Engineer"
+  },
+  "answer": "C",
+  "explanation": "Dad called Ade 'Doctor' most of the time.",
+  "evidence": "He called me Doctor most of the time",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q07",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Ade's dream was to become a/an ...",
+  "options": {
+   "A": "lawyer",
+   "B": "ophthalmologist",
+   "C": "nurse",
+   "D": "graphic designer"
+  },
+  "answer": "B",
+  "explanation": "Ade states clearly that his dream was ophthalmology.",
+  "evidence": "Becoming an ophthalmologist was my dream.",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q08",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "At the company that hosted the talent hunt, Ade's father worked as a ...",
+  "options": {
+   "A": "manager",
+   "B": "driver",
+   "C": "accountant",
+   "D": "secretary"
+  },
+  "answer": "D",
+  "explanation": "The talent hunt was hosted by the company where Dad worked as a secretary.",
+  "evidence": "hosted by the company where he worked as a secretary",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q09",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "According to the chapter, the drummer became blind because ...",
+  "options": {
+   "A": "an eye illness he had was not diagnosed early",
+   "B": "he was born blind",
+   "C": "he had an accident on stage",
+   "D": "he was attacked by robbers"
+  },
+  "answer": "A",
+  "explanation": "Ade later learned the drummer was not born blind.",
+  "evidence": "he was not born blind but suffered from an eye illness which was not diagnosed early",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q10",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "After his father's death, it was decided that Ade would live with ...",
+  "options": {
+   "A": "his mother's relatives",
+   "B": "his father's friends",
+   "C": "Uncle Deji's family",
+   "D": "an orphanage"
+  },
+  "answer": "C",
+  "explanation": "Dad's friends met with Uncle Deji and concluded that Ade would live with his family.",
+  "evidence": "they concluded that I would live with his family",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q11",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Why did Ade have no relatives other than Uncle Deji?",
+  "options": {
+   "A": "His relatives had all travelled abroad",
+   "B": "His mother was an orphan and Uncle Deji was his father's only sibling",
+   "C": "His relatives had disowned his father",
+   "D": "His mother's family lived in another country"
+  },
+  "answer": "B",
+  "explanation": "Uncle Deji was Dad's only sibling and Ade's mother came from an orphanage.",
+  "evidence": "My mother was an orphan from an orphanage home",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q12",
+  "type": "setting",
+  "difficulty": "easy",
+  "question": "Uncle Deji broke the news of the father's death to Ade in the ...",
+  "options": {
+   "A": "hospital car park",
+   "B": "mortuary",
+   "C": "family dining room",
+   "D": "hospital reception"
+  },
+  "answer": "D",
+  "explanation": "Uncle Deji walked into the reception where Ade was waiting.",
+  "evidence": "Uncle Deji walked into the reception",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q13",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Simi, Uncle Deji's daughter, had just completed ...",
+  "options": {
+   "A": "Junior Secondary School Two (JSS2)",
+   "B": "Senior Secondary School Three (SSS3)",
+   "C": "Primary Six",
+   "D": "Junior Secondary School Three (JSS3)"
+  },
+  "answer": "A",
+  "explanation": "Ade notes Simi had just completed JSS2 and was eleven.",
+  "evidence": "She had just completed Junior Secondary School Two (JSS2)",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q14",
+  "type": "theme",
+  "difficulty": "medium",
+  "question": "Ade's encounter with the blind drummer mainly highlights the theme of ...",
+  "options": {
+   "A": "the dangers of music",
+   "B": "the importance of wealth",
+   "C": "how an experience can inspire one's ambition",
+   "D": "betrayal by friends"
+  },
+  "answer": "C",
+  "explanation": "After the encounter, Ade's passion to become an ophthalmologist increased.",
+  "evidence": "Since then, my passion to become an ophthalmologist increased.",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q15",
+  "type": "recall",
+  "difficulty": "hard",
+  "question": "According to the autopsy, Ade's father died of ...",
+  "options": {
+   "A": "a heart attack",
+   "B": "asphyxia due to laryngospasm-induced airway obstruction",
+   "C": "food poisoning",
+   "D": "a stroke caused by high blood pressure"
+  },
+  "answer": "B",
+  "explanation": "The note at the end of the chapter gives the autopsy result.",
+  "evidence": "he died as a result of Asphyxia due to laryngospasm-induced airway obstruction",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q16",
+  "type": "inference",
+  "difficulty": "medium",
+  "question": "Why did Ade blame himself for his father's death?",
+  "options": {
+   "A": "He felt he had stressed his father by demanding an excursion",
+   "B": "He had argued with his father that morning",
+   "C": "He refused to call a doctor",
+   "D": "He was driving the car"
+  },
+  "answer": "A",
+  "explanation": "Of all his 'what ifs', the loudest was about demanding the trip.",
+  "evidence": "What if I had not demanded much by stressing him for an excursion?",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q17",
+  "type": "inference",
+  "difficulty": "hard",
+  "question": "'Three men left home, but only two returned.' This statement suggests that ...",
+  "options": {
+   "A": "Uncle Deji stayed back at the hospital",
+   "B": "one of them got lost on the way",
+   "C": "Ade's father was still on admission",
+   "D": "Ade's father did not return home alive"
+  },
+  "answer": "D",
+  "explanation": "Ade, his uncle and his father left home; the father's body was kept in the mortuary.",
+  "evidence": "My father's body was kept in the mortuary and he was to be buried the next day",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q18",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Ade's father promised that if things became very bad, he would ... to fund Ade's education.",
+  "options": {
+   "A": "sell his house",
+   "B": "borrow from Uncle Deji",
+   "C": "sell his car and trek",
+   "D": "take a second job"
+  },
+  "answer": "C",
+  "explanation": "Dad often said he would sell his car and trek for Ade.",
+  "evidence": "I will sell my car and trek for you to drive safely",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q19",
+  "type": "character",
+  "difficulty": "easy",
+  "question": "Simi is described in this chapter as ...",
+  "options": {
+   "A": "rude and proud",
+   "B": "very nice and accommodating",
+   "C": "lazy and careless",
+   "D": "quiet and secretive"
+  },
+  "answer": "B",
+  "explanation": "Ade introduces Simi as a nice, accommodating girl.",
+  "evidence": "Simi who was very nice and accommodating",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q20",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "Which of the following best describes the financial status of Ade's father?",
+  "options": {
+   "A": "He was neither poor nor rich",
+   "B": "He was very wealthy",
+   "C": "He was extremely poor",
+   "D": "He was heavily in debt"
+  },
+  "answer": "A",
+  "explanation": "He lived in a rented house but owned a car.",
+  "evidence": "He was not a poor man, but he was equally not rich.",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q21",
+  "type": "figure_of_speech",
+  "difficulty": "medium",
+  "question": "'The statement hit me like a wave ...' is an example of ...",
+  "options": {
+   "A": "metaphor",
+   "B": "alliteration",
+   "C": "irony",
+   "D": "simile"
+  },
+  "answer": "D",
+  "explanation": "The comparison uses 'like' to show how the news struck Ade.",
+  "evidence": "The statement hit me like a wave",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q22",
+  "type": "figure_of_speech",
+  "difficulty": "hard",
+  "question": "'I wanted to move but my legs refused to budge' contains an example of ...",
+  "options": {
+   "A": "simile",
+   "B": "hyperbole",
+   "C": "personification",
+   "D": "onomatopoeia"
+  },
+  "answer": "C",
+  "explanation": "The legs are given the human ability to refuse.",
+  "evidence": "I wanted to move but my legs refused to budge.",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q23",
+  "type": "vocabulary",
+  "difficulty": "hard",
+  "question": "'The statement hit me like a wave jolting me out of my reverie.' The word 'reverie' as used here means ...",
+  "options": {
+   "A": "deep sleep",
+   "B": "a dreamy state of mind",
+   "C": "a loud noise",
+   "D": "a painful memory"
+  },
+  "answer": "B",
+  "explanation": "Ade was lost in his thoughts in the reception when the news jolted him back.",
+  "evidence": "jolting me out of my reverie",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q24",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'I was forced to accept the inevitability of death ...' 'Inevitability' as used here means ...",
+  "options": {
+   "A": "the fact that something cannot be avoided",
+   "B": "the pain of something",
+   "C": "the suddenness of something",
+   "D": "the mystery of something"
+  },
+  "answer": "A",
+  "explanation": "Ade accepts that everyone will one day die.",
+  "evidence": "I was forced to accept the inevitability of death",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH02-Q25",
+  "type": "theme",
+  "difficulty": "easy",
+  "question": "The major theme in this chapter is ...",
+  "options": {
+   "A": "the struggle for wealth",
+   "B": "betrayal by friends",
+   "C": "grief over the death of a loved one",
+   "D": "the joy of education"
+  },
+  "answer": "C",
+  "explanation": "The chapter focuses on Ade's pain after his father's death.",
+  "evidence": "The death of a loved one is rather too painful",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
+  "id": "WTW-CH03-Q01",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'Ekabo, baba okomi'?",
+  "options": {
+   "A": "Simi",
+   "B": "Mrs Deji",
+   "C": "Uncle Deji",
+   "D": "Amaka"
+  },
+  "answer": "B",
+  "explanation": "Mrs Deji embraced Ade with this Yoruba greeting when he arrived.",
+  "evidence": "'Ekabo, baba okomi'. Mrs Deji embraced me",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q02",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "'I am responsible for the welfare of these children, even in the last school fees, your contribution was just thirty percent.' Who said this?",
+  "options": {
+   "A": "Mrs Deji",
+   "B": "Uncle Deji",
+   "C": "Ade",
+   "D": "Mr Gideon"
+  },
+  "answer": "A",
+  "explanation": "Mrs Deji said it to her husband during an argument.",
+  "evidence": "She could not control her emotions and spilled. 'I am responsible for the welfare of these children",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q03",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'This will not happen under my roof'?",
+  "options": {
+   "A": "Mrs Deji",
+   "B": "Mr Moses",
+   "C": "David",
+   "D": "Uncle Deji"
+  },
+  "answer": "D",
+  "explanation": "This was Uncle Deji's response to Ade's supermarket job application.",
+  "evidence": "'This will not happen under my roof' was his response.",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q04",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "'You are pouring water into a tightly knitted basket.' Who often said this to Ade?",
+  "options": {
+   "A": "Mr Fredrick",
+   "B": "Mrs Deji",
+   "C": "Mr Gideon",
+   "D": "Amaka"
+  },
+  "answer": "C",
+  "explanation": "Ade's boss at the training, Mr Gideon, said it because Ade had no laptop for practicals.",
+  "evidence": "'You are pouring water into a tightly knitted basket'. He always said.",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q05",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "'If you will not disappoint, then that's fine by me.' Who said this?",
+  "options": {
+   "A": "Mr Gideon",
+   "B": "Mr Moses",
+   "C": "Mr Fredrick",
+   "D": "Uncle Deji"
+  },
+  "answer": "B",
+  "explanation": "The shop manager, Mr Moses, gave this reply when Ade asked to sell drinks at night.",
+  "evidence": "'If you will not disappoint, then that's fine by me' was Mr Moses' reply.",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q06",
+  "type": "who_said",
+  "difficulty": "hard",
+  "question": "Who said: 'Your Dad? Our Dad? Or My Dad? I don't get'?",
+  "options": {
+   "A": "Simi",
+   "B": "Mrs Deji",
+   "C": "Jerry",
+   "D": "David"
+  },
+  "answer": "D",
+  "explanation": "David said this when Ade asked to borrow his phone to call Uncle Deji.",
+  "evidence": "'Your Dad? Our Dad? Or My Dad? I don't get'. He frowned and walked out on me.",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q07",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Which skill did Ade choose to learn?",
+  "options": {
+   "A": "Graphic design",
+   "B": "Tailoring",
+   "C": "Photography",
+   "D": "Carpentry"
+  },
+  "answer": "A",
+  "explanation": "Ade was enrolled in graphic design training after Uncle Deji travelled.",
+  "evidence": "I was enrolled into graphics designing training",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q08",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Amaka was learning graphic design while waiting to gain admission to study ...",
+  "options": {
+   "A": "Medicine",
+   "B": "Law",
+   "C": "Nursing",
+   "D": "Pharmacy"
+  },
+  "answer": "C",
+  "explanation": "Amaka's real passion was Nursing.",
+  "evidence": "while waiting to gain admission to study Nursing",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q09",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Mrs Deji earned money from ...",
+  "options": {
+   "A": "her work as a doctor and her restaurant",
+   "B": "her work as a lawyer and her drink business",
+   "C": "her work as a teacher and her bakery",
+   "D": "her husband's business only"
+  },
+  "answer": "B",
+  "explanation": "Ade explains that Mrs Deji earned more than her husband from both sources.",
+  "evidence": "Mrs Deji earned more than him both from her profession as a lawyer and her drink business",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q10",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "After Ade was ordered to quit his training, he became a ...",
+  "options": {
+   "A": "supermarket attendant",
+   "B": "graphic designer",
+   "C": "house help in Mr Fredrick's house",
+   "D": "full-time street hawker"
+  },
+  "answer": "D",
+  "explanation": "Mrs Deji pushed Ade into hawking on the street.",
+  "evidence": "Eventually, I became a full-time street hawker",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q11",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "How much did the laptop Ade planned to buy cost?",
+  "options": {
+   "A": "50,000 naira",
+   "B": "35,000 naira",
+   "C": "30,000 naira",
+   "D": "46,000 naira"
+  },
+  "answer": "A",
+  "explanation": "Ade chose the 50,000-naira laptop because it had the features he needed.",
+  "evidence": "I planned to get the laptop of 50,000 NGN",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q12",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "How much did Mr Fredrick promise to give Ade?",
+  "options": {
+   "A": "6,000 naira",
+   "B": "9,000 naira",
+   "C": "5,000 naira",
+   "D": "20,000 naira"
+  },
+  "answer": "C",
+  "explanation": "Mr Fredrick promised 5,000 naira after hearing why Ade sold drinks at night.",
+  "evidence": "he promised to support me with the sum of 5,000 NGN",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q13",
+  "type": "theme",
+  "difficulty": "hard",
+  "question": "'The child who spreads his arms is the one we carry.' Mr Gideon used this adage to show that ...",
+  "options": {
+   "A": "children should not be carried",
+   "B": "people are willing to help those who make efforts",
+   "C": "Ade should stop asking for help",
+   "D": "only rich people get help"
+  },
+  "answer": "B",
+  "explanation": "Mr Gideon used it to praise Ade's extra effort, then offered him 6,000 naira.",
+  "evidence": "And that's what you have just demonstrated. I will also support you with the remaining 6,000 NGN",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q14",
+  "type": "recall",
+  "difficulty": "hard",
+  "question": "What amount was written on the receipt Ade read in Mrs Deji's office?",
+  "options": {
+   "A": "Thirty thousand naira",
+   "B": "Thirty-nine thousand naira",
+   "C": "Fifty thousand naira",
+   "D": "Forty-six thousand naira"
+  },
+  "answer": "D",
+  "explanation": "Ade read out the amount on the receipt found in the car boot.",
+  "evidence": "'Forty-six thousand naira, ma'",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q15",
+  "type": "inference",
+  "difficulty": "medium",
+  "question": "Why did Ade not receive his two-month pay?",
+  "options": {
+   "A": "Mrs Deji had used it, with extra money, to buy foodstuffs",
+   "B": "The shop made no profit",
+   "C": "Mr Moses refused to pay him",
+   "D": "He lost the money on the street"
+  },
+  "answer": "A",
+  "explanation": "Mrs Deji told Ade that the foodstuffs in her boot were his.",
+  "evidence": "'So, those foodstuffs, they are yours. I added to your pay and purchased them'",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q16",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "According to Simi, Mr Fredrick is her school's ...",
+  "options": {
+   "A": "principal",
+   "B": "bursar",
+   "C": "counsellor",
+   "D": "gateman"
+  },
+  "answer": "C",
+  "explanation": "Simi told Ade that Mr Fredrick was their counsellor.",
+  "evidence": "'He's our counsellor in school, such a very good man'.",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q17",
+  "type": "setting",
+  "difficulty": "medium",
+  "question": "Mrs Deji's office was located ...",
+  "options": {
+   "A": "inside her drinks shop",
+   "B": "on the second floor of a two-storey building",
+   "C": "in a room in her house",
+   "D": "on the ground floor of a bungalow"
+  },
+  "answer": "B",
+  "explanation": "Ade describes the location when he and Simi went for his pay.",
+  "evidence": "which was located on the second floor of a two-storey building",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q18",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "What did Simi bring home for Ade every Friday?",
+  "options": {
+   "A": "A new laptop",
+   "B": "A carton of noodles",
+   "C": "Money from her father",
+   "D": "A book in Medicine"
+  },
+  "answer": "D",
+  "explanation": "Simi kept her promise to bring a Medicine book every Friday.",
+  "evidence": "come back home with a book in Medicine every Friday",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q19",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "In this chapter, Simi can best be described as ...",
+  "options": {
+   "A": "kind and supportive",
+   "B": "proud and hostile",
+   "C": "greedy and wicked",
+   "D": "lazy and careless"
+  },
+  "answer": "A",
+  "explanation": "Ade calls Simi the angel of the family because she keeps his dream alive.",
+  "evidence": "Simi's heart - the angel that existed in that family",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q20",
+  "type": "character",
+  "difficulty": "easy",
+  "question": "David's attitude towards Ade can best be described as ...",
+  "options": {
+   "A": "kind and accommodating",
+   "B": "shy and quiet",
+   "C": "rude and proud",
+   "D": "generous and helpful"
+  },
+  "answer": "C",
+  "explanation": "Ade says David was hostile each time he came home.",
+  "evidence": "He had proven to be rude and proud each time he came home for break.",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q21",
+  "type": "figure_of_speech",
+  "difficulty": "medium",
+  "question": "'Character is like smoke, later or sooner it will spread' is an example of ...",
+  "options": {
+   "A": "simile",
+   "B": "metaphor",
+   "C": "hyperbole",
+   "D": "personification"
+  },
+  "answer": "A",
+  "explanation": "The adage compares character to smoke using 'like'.",
+  "evidence": "'Character is like smoke, later or sooner it will spread'",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q22",
+  "type": "figure_of_speech",
+  "difficulty": "hard",
+  "question": "'... the woman who had the big brain full of knowledge of laws, but the small heart that broke them with ease.' The figure of speech in this expression is ...",
+  "options": {
+   "A": "onomatopoeia",
+   "B": "euphemism",
+   "C": "apostrophe",
+   "D": "antithesis"
+  },
+  "answer": "D",
+  "explanation": "The 'big brain' is set in contrast to the 'small heart' to expose Mrs Deji's lack of compassion.",
+  "evidence": "the big brain full of knowledge of laws, but the small heart that broke them with ease",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q23",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'... the conversation to be about proffering a solution to the request I had made ...' 'Proffering' as used here means ...",
+  "options": {
+   "A": "refusing",
+   "B": "offering",
+   "C": "delaying",
+   "D": "hiding"
+  },
+  "answer": "B",
+  "explanation": "Ade expected his uncle and aunt to offer a solution to his request to study or work.",
+  "evidence": "proffering a solution to the request I had made",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q24",
+  "type": "vocabulary",
+  "difficulty": "hard",
+  "question": "'I saw this as an opportunity to leverage on ...' To 'leverage on' as used here means to ...",
+  "options": {
+   "A": "complain about something",
+   "B": "run away from something",
+   "C": "make good use of something to gain an advantage",
+   "D": "pay back a debt"
+  },
+  "answer": "C",
+  "explanation": "Ade used the shop's 7 p.m. closing time to start selling drinks at night.",
+  "evidence": "I saw this as an opportunity to leverage on",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH03-Q25",
+  "type": "theme",
+  "difficulty": "medium",
+  "question": "The major theme in this chapter is ...",
+  "options": {
+   "A": "the joy of wealth",
+   "B": "resilience in the face of hardship",
+   "C": "love between husband and wife",
+   "D": "the danger of education"
+  },
+  "answer": "B",
+  "explanation": "Despite maltreatment, Ade keeps working towards his goals.",
+  "evidence": "achieve with hard work and resilience",
+  "novel": "Wounds to Wings",
+  "chapter": 3,
+  "chapter_title": "The Tides"
+ },
+ {
+  "id": "WTW-CH04-Q01",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "What did Ade put in his bag when going to meet Mr Fredrick?",
+  "options": {
+   "A": "His hawking money",
+   "B": "A small jotter and pen",
+   "C": "His medical textbooks",
+   "D": "A Nokia phone"
+  },
+  "answer": "B",
+  "explanation": "Instead of the money he kept while hawking, Ade packed a jotter and pen so he could take notes.",
+  "evidence": "this time, I had placed my small jotter and pen instead",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q02",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'Go with more than one pen, Mr Fredrick is a talkative when it comes to coaching'?",
+  "options": {
+   "A": "Margret",
+   "B": "Mrs Deji",
+   "C": "Amaka",
+   "D": "Similoluwa"
+  },
+  "answer": "D",
+  "explanation": "Similoluwa (Simi) made the joke to Ade that morning before leaving for school.",
+  "evidence": "Similoluwa had jokingly said that morning before she left for school.",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q03",
+  "type": "character",
+  "difficulty": "easy",
+  "question": "Margret, who opened the door for Ade, was Mr Fredrick's",
+  "options": {
+   "A": "wife",
+   "B": "secretary",
+   "C": "maid",
+   "D": "daughter"
+  },
+  "answer": "C",
+  "explanation": "The book introduces Margret as Mr Fredrick's maid.",
+  "evidence": "a lady who introduced herself as Margret, Mr Fredrick's maid, opened it.",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q04",
+  "type": "setting",
+  "difficulty": "easy",
+  "question": "When Ade arrived, Mr Fredrick was in his",
+  "options": {
+   "A": "kitchen",
+   "B": "school office",
+   "C": "car",
+   "D": "library"
+  },
+  "answer": "D",
+  "explanation": "Margret told Ade that Mr Fredrick was in his library and would come out later.",
+  "evidence": "Mr Fredrick is in his library, and will be out in 30 minutes time",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q05",
+  "type": "inference",
+  "difficulty": "medium",
+  "question": "Why did Ade fall forward at the entrance of Mr Fredrick's library?",
+  "options": {
+   "A": "He deliberately chose to prostrate",
+   "B": "His leg hit a threshold on the floor",
+   "C": "Margret pushed him in",
+   "D": "He was too weak from hawking"
+  },
+  "answer": "B",
+  "explanation": "While deciding how to greet, Ade tripped on a threshold and fell as though prostrating.",
+  "evidence": "my leg hit a threshold on the floor and I felt myself losing balance",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q06",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'I'm impressed... What a regard for culture'?",
+  "options": {
+   "A": "Mr Fredrick",
+   "B": "Uncle Deji",
+   "C": "Mr Gideon",
+   "D": "Margret"
+  },
+  "answer": "A",
+  "explanation": "Mr Fredrick said this after Ade accidentally fell into a Yoruba-style prostrate greeting.",
+  "evidence": "'I'm impressed'. He expressed softly. 'What a regard for culture'.",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q07",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'We are losing our culture because of modernisation'?",
+  "options": {
+   "A": "Mr Fredrick",
+   "B": "Similoluwa",
+   "C": "Ade",
+   "D": "Jerry"
+  },
+  "answer": "C",
+  "explanation": "Ade (the narrator) voiced these words reflexively, meaning only to say them to himself.",
+  "evidence": "Those words were reflexively voiced out; I had only intended to say them to myself.",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q08",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'I realized then that I had inadvertently performed my traditional greeting.' The word 'inadvertently' as used in the novel means",
+  "options": {
+   "A": "deliberately",
+   "B": "proudly",
+   "C": "reluctantly",
+   "D": "unintentionally"
+  },
+  "answer": "D",
+  "explanation": "Ade did not plan to prostrate; he tripped, so the greeting happened without intention.",
+  "evidence": "I realized then that I had inadvertently performed my traditional greeting.",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q09",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "How long did Mr Fredrick spend drafting his daily time management chart?",
+  "options": {
+   "A": "Thirty minutes",
+   "B": "One hour",
+   "C": "Five minutes",
+   "D": "Ten minutes"
+  },
+  "answer": "C",
+  "explanation": "He used five minutes after morning devotion to draft it.",
+  "evidence": "I use just five minutes to save hours",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q10",
+  "type": "inference",
+  "difficulty": "hard",
+  "question": "Why did the young Fredrick write his agenda on a sticky note bought with his own money instead of on his wall?",
+  "options": {
+   "A": "He believed people act more when they have something to lose",
+   "B": "His father did not allow writing on walls",
+   "C": "Sticky notes were cheaper than chalk",
+   "D": "He wanted to show his friends his plans"
+  },
+  "answer": "A",
+  "explanation": "He explained that spending his hard-earned money on the note made him more driven to carry out his plans.",
+  "evidence": "we humans can be driven more to action when we have something to lose if we fail to carry it out",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q11",
+  "type": "sequence",
+  "difficulty": "hard",
+  "question": "Which of the following happened LAST in the chapter?",
+  "options": {
+   "A": "Ade tripped at the library entrance",
+   "B": "Mr Fredrick showed Ade the picture of a hunter",
+   "C": "Uncle Deji returned from abroad",
+   "D": "Mrs Deji kicked Ade's hand off her leg"
+  },
+  "answer": "D",
+  "explanation": "The chapter ends with Mrs Deji kicking Ade's hand away after the cocaine accusation, which comes after Uncle Deji's return.",
+  "evidence": "She kicked my hand off her leg and walked away in anger.",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q12",
+  "type": "inference",
+  "difficulty": "hard",
+  "question": "Why did Mrs Deji snatch the phone when Uncle Deji wanted to call the NDLEA?",
+  "options": {
+   "A": "She knew Ade was innocent",
+   "B": "She said it might be brutal and preferred to send Ade out",
+   "C": "The phone had no credit",
+   "D": "She wanted to call the police herself"
+  },
+  "answer": "B",
+  "explanation": "Mrs Deji said involving the NDLEA might be brutal and suggested they simply send Ade away.",
+  "evidence": "'That might be brutal. I feel we should just let him go his way. Let's send him out instead.",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q13",
+  "type": "recall",
+  "difficulty": "hard",
+  "question": "In Mr Fredrick's story, the highest number of lacerations the most affected returning hunter had was",
+  "options": {
+   "A": "five",
+   "B": "six",
+   "C": "seven",
+   "D": "eight"
+  },
+  "answer": "B",
+  "explanation": "The hero hunter noticed a pattern among defeated hunters: six was the highest number of lacerations.",
+  "evidence": "six was the highest laceration the most affected hunter had",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q14",
+  "type": "recall",
+  "difficulty": "hard",
+  "question": "On his first adventure, the hunter withdrew from the fight after receiving his",
+  "options": {
+   "A": "eighth laceration",
+   "B": "sixth laceration",
+   "C": "seventh laceration",
+   "D": "ninth laceration"
+  },
+  "answer": "A",
+  "explanation": "He had set seven as his limit, so he could not withstand the eighth and withdrew.",
+  "evidence": "so he could not withstand the eighth one as it inflicted on him a great pain",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q15",
+  "type": "theme",
+  "difficulty": "medium",
+  "question": "The main lesson of the hunter's story, according to Mr Fredrick, is",
+  "options": {
+   "A": "strength is better than wisdom",
+   "B": "kings must be obeyed",
+   "C": "having a reason greater than your reality",
+   "D": "revenge brings peace"
+  },
+  "answer": "C",
+  "explanation": "Mr Fredrick concluded that when your reasons are greater than your reality, no challenge can stop you.",
+  "evidence": "When you have a reason greater than your reality, then no challenge can stop you from achieving your goal",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q16",
+  "type": "theme",
+  "difficulty": "easy",
+  "question": "A major theme in Ade's conversation with Mr Fredrick is",
+  "options": {
+   "A": "discipline and the proper use of time",
+   "B": "romance and marriage",
+   "C": "political corruption",
+   "D": "the joys of village life"
+  },
+  "answer": "A",
+  "explanation": "Mr Fredrick's lessons on the time management chart, SMART goals and reading daily all centre on discipline.",
+  "evidence": "you must force yourself to be disciplined",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q17",
+  "type": "figure_of_speech",
+  "difficulty": "medium",
+  "question": "'Every contribution is like a seed in my vessel' is an example of",
+  "options": {
+   "A": "metaphor",
+   "B": "personification",
+   "C": "hyperbole",
+   "D": "simile"
+  },
+  "answer": "D",
+  "explanation": "It compares a contribution to a seed using 'like', which makes it a simile.",
+  "evidence": "every contribution is like a seed in my vessel",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q18",
+  "type": "figure_of_speech",
+  "difficulty": "medium",
+  "question": "The use of 'creaked' in 'the library door creaked open' is an example of",
+  "options": {
+   "A": "alliteration",
+   "B": "simile",
+   "C": "onomatopoeia",
+   "D": "irony"
+  },
+  "answer": "C",
+  "explanation": "'Creaked' imitates the sound of the door, which is onomatopoeia.",
+  "evidence": "the library door creaked open",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q19",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'His body bore several wounds, with deep gashes and lacerations on his arm, chest and legs.' 'Lacerations' as used in the novel means",
+  "options": {
+   "A": "deep cuts or tears in the skin",
+   "B": "broken bones",
+   "C": "insect bites",
+   "D": "tribal marks"
+  },
+  "answer": "A",
+  "explanation": "The lacerations are described as wounds and deep gashes, that is, deep cuts in the skin.",
+  "evidence": "His body bore several wounds, with deep gashes and lacerations on his arm, chest and legs.",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q20",
+  "type": "vocabulary",
+  "difficulty": "easy",
+  "question": "'Peace was restored and the villagers and their king jubilated.' 'Jubilated' means",
+  "options": {
+   "A": "mourned",
+   "B": "rejoiced",
+   "C": "protested",
+   "D": "fled"
+  },
+  "answer": "B",
+  "explanation": "Peace had returned after the wolf was killed, so the villagers celebrated.",
+  "evidence": "Peace was restored and the villagers and their king jubilated",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q21",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "From his actions in this chapter, Mr Fredrick can best be described as",
+  "options": {
+   "A": "a disciplined and supportive mentor",
+   "B": "a strict and stingy employer",
+   "C": "a careless and talkative neighbour",
+   "D": "a proud and arrogant man"
+  },
+  "answer": "A",
+  "explanation": "He follows a strict daily agenda and helps Ade by buying from him regularly so he can rest and read.",
+  "evidence": "Mr Fredrick was very supportive. He increased the items he bought from me",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q22",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "What did Mr Fredrick give Ade at the end of their meeting?",
+  "options": {
+   "A": "A used laptop",
+   "B": "A sticky note",
+   "C": "A small Nokia phone with a memory card",
+   "D": "Textbooks in Medicine"
+  },
+  "answer": "C",
+  "explanation": "The meeting ended with Mr Fredrick giving Ade a small Nokia phone with a memory card.",
+  "evidence": "Mr Fredrick gave me a small Nokia phone with a memory card",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q23",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "What item did Mrs Deji claim was missing on the Monday morning?",
+  "options": {
+   "A": "Her car key",
+   "B": "Her wristwatch",
+   "C": "Her money",
+   "D": "Her golden necklace"
+  },
+  "answer": "D",
+  "explanation": "Dressed for an event, Mrs Deji shouted that her golden necklace was missing.",
+  "evidence": "'My golden necklace is missing'.",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q24",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'Mom, it's cocaine!'?",
+  "options": {
+   "A": "Simi",
+   "B": "David",
+   "C": "Uncle Deji",
+   "D": "Margret"
+  },
+  "answer": "B",
+  "explanation": "David identified the white substance as cocaine.",
+  "evidence": "'Mom, it's cocaine!' David exclaimed.",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH04-Q25",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'NDLEA people would be here right away!'?",
+  "options": {
+   "A": "Mrs Deji",
+   "B": "David",
+   "C": "Uncle Deji",
+   "D": "Mr Fredrick"
+  },
+  "answer": "C",
+  "explanation": "In anger, Uncle Deji picked up his phone and threatened to call the NDLEA.",
+  "evidence": "With no response and intense anger on my uncle's face, he picked up his phone. 'NDLEA people would be here right away!'",
+  "novel": "Wounds to Wings",
+  "chapter": 4,
+  "chapter_title": "Reasons and Reality"
+ },
+ {
+  "id": "WTW-CH05-Q01",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "When Ade went to Mr Fredrick's house after being sent out, he found that",
+  "options": {
+   "A": "Mr Fredrick was sick",
+   "B": "Margret had locked the house",
+   "C": "a new family now lived in the apartment",
+   "D": "Mr Fredrick was waiting for him"
+  },
+  "answer": "C",
+  "explanation": "Mr Fredrick's rented apartment had been taken over by strangers who got it through an agent.",
+  "evidence": "I went to Mr Fredrick's house only to find out that his rented apartment had been occupied by a new family",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q02",
+  "type": "recall",
+  "difficulty": "hard",
+  "question": "The huge man who came out of the hotel gate referred to himself as",
+  "options": {
+   "A": "Tony Otche",
+   "B": "Dominic Otche",
+   "C": "Jide Bode",
+   "D": "Mr Moses"
+  },
+  "answer": "B",
+  "explanation": "Answering the driver, the man named himself Dominic Otche.",
+  "evidence": "'I, Dominic Otche, have perfected my part.",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q03",
+  "type": "setting",
+  "difficulty": "easy",
+  "question": "Ade rested on a bench outside a building called",
+  "options": {
+   "A": "The Pathfinder Orphanage",
+   "B": "De-Classic Hotel",
+   "C": "Hope Charity Home",
+   "D": "The Pathfinder Hospital"
+  },
+  "answer": "A",
+  "explanation": "The sign above the entrance read 'The Pathfinder Orphanage'.",
+  "evidence": "The sign above the entrance read, 'The Pathfinder Orphanage'",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q04",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "The name of the orphanage reminded Ade of",
+  "options": {
+   "A": "his first job as a hawker",
+   "B": "Simi's school",
+   "C": "Mr Fredrick's library",
+   "D": "how his father met his mother"
+  },
+  "answer": "D",
+  "explanation": "The name sounded familiar and reminded him of his dad's story of meeting his mother.",
+  "evidence": "it reminded me of the story my dad told me about how he met my mother",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q05",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "When Ade's father met her, Ade's mother had come to the orphanage",
+  "options": {
+   "A": "to adopt a child",
+   "B": "to spend one of her breaks from university",
+   "C": "to work as a nurse",
+   "D": "to look for her parents"
+  },
+  "answer": "B",
+  "explanation": "She was raised there and had returned to spend a university break with them.",
+  "evidence": "She had returned to spend one of her breaks from university with them",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q06",
+  "type": "figure_of_speech",
+  "difficulty": "medium",
+  "question": "'Beauty and character or attitude are like the exterior and interior views of a building' is an example of",
+  "options": {
+   "A": "simile",
+   "B": "personification",
+   "C": "onomatopoeia",
+   "D": "hyperbole"
+  },
+  "answer": "A",
+  "explanation": "It compares beauty and character to parts of a building using 'like'.",
+  "evidence": "Beauty and character or attitude are like the exterior and interior views of a building",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q07",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'Your mum was just a good symphony of both beauty and good character'?",
+  "options": {
+   "A": "Mr Fredrick",
+   "B": "Ade's father",
+   "C": "Uncle Deji",
+   "D": "Jerry"
+  },
+  "answer": "B",
+  "explanation": "Ade's father said this while telling Ade how he met his mother at the orphanage.",
+  "evidence": "Your mum was just a good symphony of both beauty and good character",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q08",
+  "type": "inference",
+  "difficulty": "hard",
+  "question": "In Ade's interpretation of his experience, the orphanage represented",
+  "options": {
+   "A": "the process",
+   "B": "the determination",
+   "C": "the purpose",
+   "D": "the punishment"
+  },
+  "answer": "C",
+  "explanation": "Ade saw his maltreatment as the process and the orphanage as the purpose, showing he had generations to save.",
+  "evidence": "The orphanage was 'the purpose' telling me that I had generations to save",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q09",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "The car that blocked Ade's path was a",
+  "options": {
+   "A": "Toyota with an open roof",
+   "B": "Nokia-branded bus",
+   "C": "taxi",
+   "D": "Honda with tinted windows"
+  },
+  "answer": "D",
+  "explanation": "The book describes it as a small Honda with tinted windows.",
+  "evidence": "It was a Honda with tinted windows",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q10",
+  "type": "character",
+  "difficulty": "easy",
+  "question": "Jerry was Ade's",
+  "options": {
+   "A": "secondary school friend",
+   "B": "cousin",
+   "C": "graphic design boss",
+   "D": "neighbour at the orphanage"
+  },
+  "answer": "A",
+  "explanation": "Ade identifies Jerry as his friend from secondary school.",
+  "evidence": "It was Jerry, my secondary school friend.",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q11",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "How many guys were sitting in the back seat of Jerry's car?",
+  "options": {
+   "A": "Two",
+   "B": "Four",
+   "C": "Three",
+   "D": "Five"
+  },
+  "answer": "C",
+  "explanation": "Ade glanced at the back seat and counted three guys.",
+  "evidence": "they were three",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q12",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'Feel at home... They are my loyal guys'?",
+  "options": {
+   "A": "Dominic Otche",
+   "B": "The driver",
+   "C": "Ade",
+   "D": "Jerry"
+  },
+  "answer": "D",
+  "explanation": "Jerry reassured Ade about the strangers in his back seat.",
+  "evidence": "'Feel at home'. Jerry assured with a smile. 'They are my loyal guys'.",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q13",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'Boss na better cook o'?",
+  "options": {
+   "A": "Jerry",
+   "B": "One of Jerry's guys",
+   "C": "Ade",
+   "D": "The lady at Mr Fredrick's former apartment"
+  },
+  "answer": "B",
+  "explanation": "One of Jerry's guys interrupted to praise Jerry's spaghetti.",
+  "evidence": "One of his guys interrupted. 'Boss na better cook o'.",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q14",
+  "type": "recall",
+  "difficulty": "hard",
+  "question": "Norman Cousins, whose words Ade quoted to Jerry, is described in the novel as a",
+  "options": {
+   "A": "journalist",
+   "B": "French philosopher",
+   "C": "Spanish painter",
+   "D": "American investor"
+  },
+  "answer": "A",
+  "explanation": "Ade quoted 'the words of Norman Cousins, a journalist'.",
+  "evidence": "then quoted the words of Norman Cousins, a journalist",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q15",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'I felt that he was hiding his smile to express a faux sympathy.' 'Faux' as used in the novel means",
+  "options": {
+   "A": "deep",
+   "B": "sincere",
+   "C": "fake",
+   "D": "sudden"
+  },
+  "answer": "C",
+  "explanation": "Jerry was hiding a smile, so the sympathy he showed was pretended, not real.",
+  "evidence": "I felt that he was hiding his smile to express a faux sympathy",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q16",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'The cool night air was a balm to my weary soul, but sleep evaded me.' 'Evaded' means",
+  "options": {
+   "A": "overpowered",
+   "B": "visited",
+   "C": "comforted",
+   "D": "escaped"
+  },
+  "answer": "D",
+  "explanation": "Haunted by memories of the gun, Ade could not sleep; sleep escaped him.",
+  "evidence": "but sleep evaded me",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q17",
+  "type": "inference",
+  "difficulty": "hard",
+  "question": "Why did Jerry remind Ade that he always came first in throwing javelin?",
+  "options": {
+   "A": "To invite him to a sports competition",
+   "B": "To suggest he would be good with a gun in Jerry's business",
+   "C": "To praise him for his WAEC results",
+   "D": "To ask him to coach his loyal guys"
+  },
+  "answer": "B",
+  "explanation": "Jerry linked Ade's skill at hitting targets to handling a gun, trying to recruit him into crime.",
+  "evidence": "You might not miss any target when you handle a gun, Ade",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q18",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "In this chapter, Jerry can best be described as",
+  "options": {
+   "A": "a friend who has turned to crime and tries to lure Ade into it",
+   "B": "an honest businessman who helps the poor",
+   "C": "a shy student preparing for a talent hunt",
+   "D": "a police officer looking for cocaine dealers"
+  },
+  "answer": "A",
+  "explanation": "Jerry mocks Ade's honesty, suggests he join 'the business' and keeps armed guys around him.",
+  "evidence": "You have not yet started the business and you are already being called a cocaine dealer?",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q19",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "What was pressed against Ade's skull as he tried to leave Jerry's house?",
+  "options": {
+   "A": "A knife",
+   "B": "A briefcase",
+   "C": "A gun",
+   "D": "A javelin"
+  },
+  "answer": "C",
+  "explanation": "A gun was held to his head after two of Jerry's guys blocked his path.",
+  "evidence": "A gun was pressed against my skull",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q20",
+  "type": "setting",
+  "difficulty": "easy",
+  "question": "Where did Ade spend the night after escaping from Jerry's house?",
+  "options": {
+   "A": "On the bench at the orphanage",
+   "B": "At Mr Fredrick's new house",
+   "C": "In Jerry's car",
+   "D": "Behind a pillar at the gate of a hotel"
+  },
+  "answer": "D",
+  "explanation": "He reached a three-storey hotel and hid behind the pillar supporting its gate.",
+  "evidence": "I crouched near the entrance, finding refuge behind the large pillar supporting the gate.",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q21",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Why did Ade turn on his phone's recorder at the hotel gate?",
+  "options": {
+   "A": "To record Jerry's threats",
+   "B": "He wanted to sing to distract himself",
+   "C": "To call Simi",
+   "D": "To record evidence against Dominic"
+  },
+  "answer": "B",
+  "explanation": "He needed a distraction from the memory of the gun and wanted to pour out his anguish in song.",
+  "evidence": "I pulled out my phone and turned on the recorder. I wanted to sing",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q22",
+  "type": "who_said",
+  "difficulty": "hard",
+  "question": "Who said: 'Hmm! The smart killer'?",
+  "options": {
+   "A": "Dominic Otche",
+   "B": "Jerry",
+   "C": "The driver of the car",
+   "D": "One of Jerry's loyal guys"
+  },
+  "answer": "C",
+  "explanation": "The driver made the remark, chuckling, after Dominic said he had perfected his part.",
+  "evidence": "'Hmm! The smart killer'. The driver remarked with a chuckle.",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q23",
+  "type": "figure_of_speech",
+  "difficulty": "easy",
+  "question": "'The sun, scorching, beat down on my weary shoulder' is an example of",
+  "options": {
+   "A": "personification",
+   "B": "simile",
+   "C": "euphemism",
+   "D": "oxymoron"
+  },
+  "answer": "A",
+  "explanation": "The sun is given the human action of beating down on Ade.",
+  "evidence": "The sun, scorching, beat down on my weary shoulder",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q24",
+  "type": "theme",
+  "difficulty": "medium",
+  "question": "Ade's walk after being thrown out of his uncle's house mainly shows the theme of",
+  "options": {
+   "A": "love and marriage",
+   "B": "greed and wealth",
+   "C": "revenge",
+   "D": "resilience in the face of rejection"
+  },
+  "answer": "D",
+  "explanation": "Though rejected and homeless, Ade walked on with resilience and kept searching for work.",
+  "evidence": "I walked down the busy street, not in despair, but with resilience.",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH05-Q25",
+  "type": "theme",
+  "difficulty": "medium",
+  "question": "Ade's reflection outside the orphanage expresses the belief that",
+  "options": {
+   "A": "orphans can never succeed",
+   "B": "family always protects its own",
+   "C": "everything happens for a reason",
+   "D": "money is the key to success"
+  },
+  "answer": "C",
+  "explanation": "Ade decided that being tossed out and landing at the orphanage was not mere coincidence.",
+  "evidence": "'Everything happens for a reason'. I thought.",
+  "novel": "Wounds to Wings",
+  "chapter": 5,
+  "chapter_title": "Through the Milestone"
+ },
+ {
+  "id": "WTW-CH06-Q01",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "At about what time did Ade wake up at the hotel gate?",
+  "options": {
+   "A": "5:00 a.m.",
+   "B": "6:30 a.m.",
+   "C": "8:00 a.m.",
+   "D": "9:00 a.m."
+  },
+  "answer": "B",
+  "explanation": "Ade grabbed his phone on waking and saw that it was about 6:30 a.m.",
+  "evidence": "It was about 6:30 a.m.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q02",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "What did the man Ade took to be the gateman carry in his right hand?",
+  "options": {
+   "A": "A large torchlight",
+   "B": "A walking stick",
+   "C": "A bottle of water",
+   "D": "A bunch of keys"
+  },
+  "answer": "A",
+  "explanation": "The narrator describes the man as carrying a large torchlight in his right hand.",
+  "evidence": "he carried a large torchlight in his right hand",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q03",
+  "type": "setting",
+  "difficulty": "easy",
+  "question": "Mr Nagoma tells Ade that he comes from",
+  "options": {
+   "A": "Kano State",
+   "B": "Kaduna State",
+   "C": "Katsina State",
+   "D": "Sokoto State"
+  },
+  "answer": "C",
+  "explanation": "Mr Nagoma says he is from Katsina State while explaining his names.",
+  "evidence": "I am from Katsina State.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q04",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "According to Mr Nagoma, the name 'Nagoma' means",
+  "options": {
+   "A": "a child born on a market day",
+   "B": "a gift from God",
+   "C": "the first son",
+   "D": "the tenth child"
+  },
+  "answer": "D",
+  "explanation": "Mr Nagoma explains that in his culture Nagoma means 'the tenth child'; it is Maikasua that refers to a child born on a market day.",
+  "evidence": "Nagoma means \"the tenth child\"",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q05",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'He scrutinised me briefly' as used in the chapter means he",
+  "options": {
+   "A": "examined me closely",
+   "B": "scolded me harshly",
+   "C": "ignored me completely",
+   "D": "greeted me warmly"
+  },
+  "answer": "A",
+  "explanation": "The man looked Ade over carefully before inspecting his bag, which is what 'scrutinised' means.",
+  "evidence": "He scrutinised me briefly before leaning forward to inspect the contents of my bag.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q06",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'We are like books that shouldn't be judged by their covers'?",
+  "options": {
+   "A": "Ade",
+   "B": "Mrs Bunmi",
+   "C": "Mr Nagoma",
+   "D": "Mr Fredrick"
+  },
+  "answer": "C",
+  "explanation": "Mr Nagoma said this to explain why he took the risk of welcoming Ade, a stranger.",
+  "evidence": "We are like books that shouldn't be judged by their covers. Appearances don't reveal true character, that's why I took this risk",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q07",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Mr Nagoma quotes the words 'Everything will be okay in the end, and if it's not okay yet, it's not the end' from",
+  "options": {
+   "A": "Norman Cousins",
+   "B": "John Lennon",
+   "C": "Mrs Bunmi",
+   "D": "his father"
+  },
+  "answer": "B",
+  "explanation": "Mr Nagoma credits the words to the English guitarist and songwriter John Lennon.",
+  "evidence": "An English guitarist and songwriter, John Lennon, once said",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q08",
+  "type": "who_said",
+  "difficulty": "hard",
+  "question": "According to Mr Nagoma, who first told him: 'If it takes you more struggles to achieve what others have achieved, it doesn't mean you're on the wrong path'?",
+  "options": {
+   "A": "His father",
+   "B": "John Lennon",
+   "C": "Ade's father",
+   "D": "His mentor, Mrs Bunmi"
+  },
+  "answer": "D",
+  "explanation": "Mr Nagoma says his mentor, Mrs Bunmi, once told him these words.",
+  "evidence": "You know, my mentor, Mrs Bunmi'. He smiled briefly. 'She once told me, \"If it takes you more struggles to achieve what others have achieved, it doesn't mean you're on the wrong path.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q09",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Mr Nagoma says that the saying 'Some things don't happen by coincidence' came from",
+  "options": {
+   "A": "his father",
+   "B": "Mrs Bunmi",
+   "C": "Ade's father",
+   "D": "a Yoruba proverb"
+  },
+  "answer": "A",
+  "explanation": "Mr Nagoma introduces the saying with 'Like my father used to say'.",
+  "evidence": "Like my father used to say, \"Some things don't happen by coincidence.\"",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q10",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'I'm just an orphan looking for somewhere to stay'?",
+  "options": {
+   "A": "Jerry",
+   "B": "Ade",
+   "C": "Mr Nagoma",
+   "D": "The food vendor"
+  },
+  "answer": "B",
+  "explanation": "Ade said this when the gateman kept asking who he was.",
+  "evidence": "'I'm Ade Deji, sir. I'm just an orphan looking for somewhere to stay'.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q11",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Mr Nagoma told Ade to be grateful because about two weeks earlier",
+  "options": {
+   "A": "a thief had broken into the hotel",
+   "B": "the hotel manager had travelled",
+   "C": "someone had died in one of the hotel rooms",
+   "D": "the gateman had been attacked"
+  },
+  "answer": "C",
+  "explanation": "He contrasted the death in a hotel room with Ade sleeping safely outside all night.",
+  "evidence": "About two weeks ago, someone died in this same hotel in one of the rooms.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q12",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Ade tells Mr Nagoma that he aspires to become",
+  "options": {
+   "A": "a lawyer",
+   "B": "a hotel manager",
+   "C": "a pharmacist",
+   "D": "an ophthalmologist"
+  },
+  "answer": "D",
+  "explanation": "Ade says he wants to be a medical doctor, an ophthalmologist to be precise.",
+  "evidence": "I aspire to be a medical doctor, an ophthalmologist to be precise.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q13",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "The 'local burger' Mr Nagoma eats in the chapter is",
+  "options": {
+   "A": "bread with akara placed inside it",
+   "B": "fried yam and egg",
+   "C": "a meat pie from a bakery",
+   "D": "rice wrapped in leaves"
+  },
+  "answer": "A",
+  "explanation": "The vendor put pieces of akara inside a loaf of bread, which Mr Nagoma then received as the 'local burger'.",
+  "evidence": "She cut through a loaf of bread, unwrapped five pieces of akara and placed them inside the bread.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q14",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "About how many chickens does Mr Nagoma say he has?",
+  "options": {
+   "A": "200",
+   "B": "500",
+   "C": "1,500",
+   "D": "2,000"
+  },
+  "answer": "C",
+  "explanation": "Mr Nagoma says he has about 1,500 chickens; 200-plus was the number of deaths they recorded at the start.",
+  "evidence": "I have about 1,500 chickens",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q15",
+  "type": "inference",
+  "difficulty": "medium",
+  "question": "Why did Mr Nagoma offer Ade work in his water factory instead of his poultry?",
+  "options": {
+   "A": "The poultry had been sold",
+   "B": "Poultry work requires extensive training and he hires only experienced people",
+   "C": "Ade said he was afraid of chickens",
+   "D": "The water factory was closer to the hotel"
+  },
+  "answer": "B",
+  "explanation": "After losing over 200 birds at the start, he promised to hire only experienced people for the poultry, while factory work is easy to learn.",
+  "evidence": "You can easily learn to work in a factory, but poultry requires extensive training as far as I am concerned.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q16",
+  "type": "inference",
+  "difficulty": "medium",
+  "question": "Mr Nagoma was pleased when Ade prostrated to thank him because",
+  "options": {
+   "A": "it showed Ade was afraid of him",
+   "B": "he wanted Ade to obey him",
+   "C": "Ade was apologising for sleeping at the gate",
+   "D": "it showed Ade valued his culture"
+  },
+  "answer": "D",
+  "explanation": "He praised Ade, saying everyone needs to be reminded to value their culture.",
+  "evidence": "We all need to be reminded to value our culture.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q17",
+  "type": "recall",
+  "difficulty": "hard",
+  "question": "What is Mr Nagoma's actual job for Mrs Bunmi?",
+  "options": {
+   "A": "Her driver",
+   "B": "Her gateman",
+   "C": "Her hotel manager",
+   "D": "Her lawyer"
+  },
+  "answer": "A",
+  "explanation": "Although he is guarding the gate, he reveals that he is really Mrs Bunmi's driver.",
+  "evidence": "I am not the gateman anyway'. He smiled. 'I am the driver.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q18",
+  "type": "inference",
+  "difficulty": "hard",
+  "question": "Why was Mr Nagoma working as the gateman of the hotel?",
+  "options": {
+   "A": "He had been demoted by Mrs Bunmi",
+   "B": "He wanted to spy on Mr Dominic",
+   "C": "The gateman had left because of threats during the trial",
+   "D": "He was saving money for his poultry"
+  },
+  "answer": "C",
+  "explanation": "He explains that the hotel faced threats due to the trial, the gateman left, and he took over.",
+  "evidence": "The gateman left, so I decided to take over",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q19",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "According to Mr Nagoma, Mrs Bunmi was in prison because",
+  "options": {
+   "A": "she failed to pay her taxes",
+   "B": "a business partner accused her of murdering their other partner",
+   "C": "a guest died in one of her hotel rooms",
+   "D": "her driver reported her to the police"
+  },
+  "answer": "B",
+  "explanation": "One of her two business partners died and the other accused her of murder.",
+  "evidence": "The deal was almost successful when one of them died, and the other accused her of murder",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q20",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "From this chapter, Mr Nagoma can best be described as",
+  "options": {
+   "A": "proud and suspicious",
+   "B": "greedy and harsh",
+   "C": "shy and fearful",
+   "D": "kind and humble"
+  },
+  "answer": "D",
+  "explanation": "He shelters a stranger and insists that wealth has not changed him, even saying he is not better than his cleaners.",
+  "evidence": "Sometimes, I just feel like one of my cleaners because I am not better than them.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q21",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "Mr Nagoma describes Mrs Bunmi as",
+  "options": {
+   "A": "a leader, not a boss",
+   "B": "a strict and feared employer",
+   "C": "a wealthy but careless woman",
+   "D": "a gossip who minds others' business"
+  },
+  "answer": "A",
+  "explanation": "He praises her kindness, generosity and ability to bring out potential in people.",
+  "evidence": "She's a leader, not a boss.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q22",
+  "type": "figure_of_speech",
+  "difficulty": "easy",
+  "question": "'He said smiling as he watched me gulp down the water like a parched man who had stumbled upon a river after crossing a desert' contains an example of",
+  "options": {
+   "A": "personification",
+   "B": "hyperbole",
+   "C": "simile",
+   "D": "irony"
+  },
+  "answer": "C",
+  "explanation": "Ade's drinking is compared to a thirsty man finding a river, using 'like'.",
+  "evidence": "gulp down the water like a parched man who had stumbled upon a river after crossing a desert",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q23",
+  "type": "figure_of_speech",
+  "difficulty": "hard",
+  "question": "'Every moment of regret is another time cast into a wasteful jar' is an example of",
+  "options": {
+   "A": "simile",
+   "B": "metaphor",
+   "C": "onomatopoeia",
+   "D": "alliteration"
+  },
+  "answer": "B",
+  "explanation": "Time spent in regret is directly described as being thrown into a wasteful jar, without 'like' or 'as'.",
+  "evidence": "every moment of regret is another time cast into a wasteful jar",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q24",
+  "type": "theme",
+  "difficulty": "easy",
+  "question": "The major theme of this chapter is",
+  "options": {
+   "A": "revenge",
+   "B": "betrayal",
+   "C": "greed",
+   "D": "gratitude"
+  },
+  "answer": "D",
+  "explanation": "The chapter, titled 'Gratitude', has Mr Nagoma urging Ade to be grateful and Ade praying 'Lord, I am grateful'.",
+  "evidence": "Above all, we should be grateful for the miracles we experience every day.",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH06-Q25",
+  "type": "theme",
+  "difficulty": "hard",
+  "question": "According to Ade, the Yoruba saying 'If we close our eyes for the bad ones to all pass by, we wouldn't know when the good ones will also pass by' advises people to",
+  "options": {
+   "A": "stay away from strangers",
+   "B": "keep their eyes open at night",
+   "C": "heal from past hurts and do good for goodness' sake",
+   "D": "punish those who have wronged them"
+  },
+  "answer": "C",
+  "explanation": "Ade explains the proverb, which his late father taught him, as advice to heal from the past and keep doing good.",
+  "evidence": "It's meant to advise people to heal from their past experiences with those they think have wronged them and to encourage doing good for goodness' sake",
+  "novel": "Wounds to Wings",
+  "chapter": 6,
+  "chapter_title": "Gratitude"
+ },
+ {
+  "id": "WTW-CH07-Q01",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Who called the court to order by saying 'Arise!'?",
+  "options": {
+   "A": "The judge",
+   "B": "The bailiff",
+   "C": "Barrister Jide Bode",
+   "D": "Mr Nagoma"
+  },
+  "answer": "B",
+  "explanation": "The chapter opens with the bailiff calling the court to order before the judge enters.",
+  "evidence": "'Arise!' The bailiff called the court to order",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q02",
+  "type": "theme",
+  "difficulty": "hard",
+  "question": "Mr Nagoma's reaction to Zani taking the witness stand mainly highlights the theme of",
+  "options": {
+   "A": "greed",
+   "B": "poverty",
+   "C": "betrayal",
+   "D": "romance"
+  },
+  "answer": "C",
+  "explanation": "Zani, a hotel staff member, testifies against her employer, and Mr Nagoma calls her 'a betrayal'.",
+  "evidence": "This is a lesson that not everyone claps for us.",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q03",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Barrister Tony Otche appeared in court for",
+  "options": {
+   "A": "the prosecution",
+   "B": "the defendant",
+   "C": "Mr Nagoma",
+   "D": "the hotel staff"
+  },
+  "answer": "A",
+  "explanation": "He introduced himself as appearing for the prosecution.",
+  "evidence": "Barrister Tony Otche, appearing for the prosecution",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q04",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "The lawyer who defended Mrs Bunmi Akintunde was",
+  "options": {
+   "A": "Barrister Tony Otche",
+   "B": "Mr Dominic",
+   "C": "Mr Nagoma",
+   "D": "Barrister Jide Bode"
+  },
+  "answer": "D",
+  "explanation": "Barrister Jide Bode introduced himself as appearing for the defendant, Mrs Bunmi Akintunde.",
+  "evidence": "Barrister Jide Bode, appearing for the defendant, Mrs Bunmi Akintunde",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q05",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Mrs Bunmi's two children lived in",
+  "options": {
+   "A": "the United States and Ghana",
+   "B": "Lagos and Abuja",
+   "C": "the United Kingdom and Canada",
+   "D": "Canada and South Africa"
+  },
+  "answer": "C",
+  "explanation": "The narrator says one child was in the United Kingdom and the other in Canada.",
+  "evidence": "one in the United Kingdom and the other one in Canada",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q06",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "How old is Mr Nagoma, according to this chapter?",
+  "options": {
+   "A": "26",
+   "B": "36",
+   "C": "40",
+   "D": "45"
+  },
+  "answer": "B",
+  "explanation": "He is described as the 36-year-old man, while Mrs Bunmi is in her mid-40s.",
+  "evidence": "Mr Nagoma, the 36-year-old man",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q07",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Mrs Bunmi was accused in court of",
+  "options": {
+   "A": "stealing hotel money",
+   "B": "selling cocaine",
+   "C": "forging company documents",
+   "D": "poisoning a friend's drink"
+  },
+  "answer": "D",
+  "explanation": "The prosecution said she deliberately poisoned the deceased's drink during a meeting.",
+  "evidence": "believes the defendant deliberately poisoned the deceased's drink during that gathering",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q08",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "The complainant who reported Mrs Bunmi to the police was",
+  "options": {
+   "A": "Dominic",
+   "B": "Zani",
+   "C": "Jerry",
+   "D": "Uncle Deji"
+  },
+  "answer": "A",
+  "explanation": "Barrister Otche names the complainant as Dominic.",
+  "evidence": "The complainant, Dominic, who reported the incident to the police",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q09",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'I would suggest that we do not tolerate close-ended questions, as they might be manipulative'?",
+  "options": {
+   "A": "Barrister Tony Otche",
+   "B": "The judge",
+   "C": "Barrister Jide Bode",
+   "D": "Mr Nagoma"
+  },
+  "answer": "C",
+  "explanation": "The defendant's lawyer, Barrister Jide Bode, raised this objection, which was overruled.",
+  "evidence": "'Objection, my lord!' The defendant's lawyer sprung up, 'I would suggest that we do not tolerate close-ended questions",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q10",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'I do not need a story. That was a close-ended question, please'?",
+  "options": {
+   "A": "The judge",
+   "B": "Barrister Otche",
+   "C": "Barrister Jide",
+   "D": "Mr Dominic"
+  },
+  "answer": "B",
+  "explanation": "Barrister Otche stopped Mrs Bunmi from explaining herself with these words.",
+  "evidence": "Barrister Otche raised his right hand, stopping her from further expressions. 'I do not need a story. That was a close-ended question, please'.",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q11",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who whispered: 'This Zani is a betrayal'?",
+  "options": {
+   "A": "Mr Nagoma",
+   "B": "Ade",
+   "C": "Mrs Bunmi",
+   "D": "Barrister Jide"
+  },
+  "answer": "A",
+  "explanation": "Mr Nagoma whispered this to Ade as Zani walked to the witness stand.",
+  "evidence": "'This Zani is a betrayal'. Mr Nagoma whispered beside me",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q12",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'Mr Dominic is the murderer'?",
+  "options": {
+   "A": "Mr Nagoma",
+   "B": "Zani",
+   "C": "Barrister Jide",
+   "D": "Ade"
+  },
+  "answer": "D",
+  "explanation": "Ade told Mr Nagoma this outside the courtroom after recognising Dominic.",
+  "evidence": "'Mr Dominic is the murderer'. I said, lowering my voice.",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q13",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Who is Zani?",
+  "options": {
+   "A": "Mrs Bunmi's daughter",
+   "B": "The judge's clerk",
+   "C": "One of the room service staff in the hotel",
+   "D": "Mr Dominic's driver"
+  },
+  "answer": "C",
+  "explanation": "Barrister Otche introduces Miss Zani as one of the room service staff in the hotel.",
+  "evidence": "Miss Zani, one of the room service staff in the hotel",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q14",
+  "type": "inference",
+  "difficulty": "hard",
+  "question": "What did Mr Nagoma remember Zani doing on the night Ade slept at the hotel gate?",
+  "options": {
+   "A": "She drove Mr Dominic home",
+   "B": "She volunteered to secure the gate on his behalf",
+   "C": "She served drinks to Mrs Bunmi's partners",
+   "D": "She called the police"
+  },
+  "answer": "B",
+  "explanation": "Mr Nagoma recalled that he went out and Zani offered to guard the gate, which explains her link to Mr Dominic.",
+  "evidence": "I went out that night, and this same Zani volunteered to secure the gate on my behalf",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q15",
+  "type": "inference",
+  "difficulty": "medium",
+  "question": "Why did Mr Nagoma first say they could not use the recording?",
+  "options": {
+   "A": "It was unclear and they could be sued for calumny",
+   "B": "The phone's battery was dead",
+   "C": "Ade had deleted it",
+   "D": "The judge had banned phones in court"
+  },
+  "answer": "A",
+  "explanation": "The audio was muffled, and Mr Nagoma feared a lawsuit if they used it.",
+  "evidence": "It's not clear. We can be sued for calumny if we attempt to use it",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q16",
+  "type": "vocabulary",
+  "difficulty": "hard",
+  "question": "'We can be sued for calumny' as used in the chapter, 'calumny' means",
+  "options": {
+   "A": "contempt of court",
+   "B": "stealing evidence",
+   "C": "wasting the court's time",
+   "D": "making false statements that damage someone's reputation"
+  },
+  "answer": "D",
+  "explanation": "Mr Nagoma fears that accusing Mr Dominic with an unclear recording could be treated as false, damaging accusation.",
+  "evidence": "We can be sued for calumny if we attempt to use it",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q17",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'The murmur in the room gradually went down until complete decorum was observed.' The word 'decorum' as used here means",
+  "options": {
+   "A": "decoration",
+   "B": "loud argument",
+   "C": "proper and orderly behaviour",
+   "D": "a formal verdict"
+  },
+  "answer": "C",
+  "explanation": "The murmuring stopped and the court became orderly and respectful.",
+  "evidence": "The murmur in the room gradually went down until complete decorum was observed.",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q18",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Ade's recording of Mr Dominic's conversation was on his",
+  "options": {
+   "A": "laptop",
+   "B": "portable Nokia mobile phone",
+   "C": "tape recorder",
+   "D": "Mr Nagoma's phone"
+  },
+  "answer": "B",
+  "explanation": "Ade brought out his portable Nokia mobile phone, and Mr Nagoma searched its voice records.",
+  "evidence": "brought out my portable Nokia mobile phone",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q19",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Ade had originally turned on his phone's recorder at the hotel gate because he wanted to",
+  "options": {
+   "A": "record a song",
+   "B": "spy on the hotel guests",
+   "C": "record a message for Jerry",
+   "D": "gather evidence against Mr Dominic"
+  },
+  "answer": "A",
+  "explanation": "Ade says he had wanted to record a song when he was distracted by Mr Dominic's appearance.",
+  "evidence": "I had wanted to record a song on my phone when I got distracted by his emergence",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q20",
+  "type": "inference",
+  "difficulty": "hard",
+  "question": "According to her lawyer, why did Mrs Bunmi have the drinks replaced?",
+  "options": {
+   "A": "The drinks had gone bad",
+   "B": "Mr Dominic asked her to",
+   "C": "She wanted to hide evidence of poison",
+   "D": "She does not drink alcohol and wanted accurate sales records"
+  },
+  "answer": "D",
+  "explanation": "Barrister Jide said she does not drink alcohol and replaced the drinks to keep the hotel's sales records accurate, since she sponsored the meeting.",
+  "evidence": "she had the drink replaced to maintain accurate sales records in the hotel",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q21",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "Ade's action of standing up to testify in court shows that he is",
+  "options": {
+   "A": "proud",
+   "B": "reckless",
+   "C": "courageous",
+   "D": "dishonest"
+  },
+  "answer": "C",
+  "explanation": "Despite his doubts, Ade spoke up because his conscience would not let him stay silent.",
+  "evidence": "I sprung up with a courage that was beyond my understanding.",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q22",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "Before the trial began, Mr Nagoma described the man sitting a few rows ahead of them as",
+  "options": {
+   "A": "a kind old friend",
+   "B": "the wicked man, a liar",
+   "C": "an honest witness",
+   "D": "Mrs Bunmi's brother"
+  },
+  "answer": "B",
+  "explanation": "Mr Nagoma pointed at the man, later revealed as the complainant Mr Dominic, and called him wicked and a liar.",
+  "evidence": "'And that's the wicked man, a liar'. He pointed at a man sitting a few rows ahead of us.",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q23",
+  "type": "figure_of_speech",
+  "difficulty": "hard",
+  "question": "'Most applause is just a sound effect produced by two palms jammed together, not a genuine expression of love from the heart' is an example of",
+  "options": {
+   "A": "metaphor",
+   "B": "simile",
+   "C": "onomatopoeia",
+   "D": "euphemism"
+  },
+  "answer": "A",
+  "explanation": "Fake support is directly described as mere applause without true love; there is no 'like' or 'as'.",
+  "evidence": "Most applause is just a sound effect produced by two palms jammed together",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q24",
+  "type": "figure_of_speech",
+  "difficulty": "medium",
+  "question": "'Her confidence commanded attention' is an example of",
+  "options": {
+   "A": "simile",
+   "B": "hyperbole",
+   "C": "alliteration",
+   "D": "personification"
+  },
+  "answer": "D",
+  "explanation": "Confidence, an abstract quality, is given the human action of commanding.",
+  "evidence": "her confidence commanded attention",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH07-Q25",
+  "type": "theme",
+  "difficulty": "easy",
+  "question": "The major theme of 'The Verdict' is",
+  "options": {
+   "A": "love and marriage",
+   "B": "truth and justice",
+   "C": "poverty and hunger",
+   "D": "tradition and culture"
+  },
+  "answer": "B",
+  "explanation": "Ade's evidence exposes the truth and the innocent Mrs Bunmi wins her case.",
+  "evidence": "We had a victory at last.",
+  "novel": "Wounds to Wings",
+  "chapter": 7,
+  "chapter_title": "The Verdict"
+ },
+ {
+  "id": "WTW-CH08-Q01",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "The quotation that opens Chapter Eight, 'Don't give up on your dreams...', is credited to",
+  "options": {
+   "A": "John Lennon",
+   "B": "Samuel Adekoya",
+   "C": "Norman Cousins",
+   "D": "Mrs Bunmi"
+  },
+  "answer": "B",
+  "explanation": "The epigraph at the start of the chapter is signed by Samuel Adekoya.",
+  "evidence": "the next generation of stars need to shine'.— Samuel Adekoya",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q02",
+  "type": "setting",
+  "difficulty": "easy",
+  "question": "Where did Mrs Bunmi host the meeting a few days after the trial?",
+  "options": {
+   "A": "In her house",
+   "B": "At the hotel's conference hall",
+   "C": "In the courtroom",
+   "D": "At Mr Nagoma's water factory"
+  },
+  "answer": "A",
+  "explanation": "The chapter states that the meeting was held in her house.",
+  "evidence": "Mrs Bunmi hosted a meeting in her house",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q03",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "Ade's reply to the praise at the meeting shows that he is mainly guided by his",
+  "options": {
+   "A": "desire for a reward",
+   "B": "fear of Mr Dominic",
+   "C": "conscience",
+   "D": "love of fame"
+  },
+  "answer": "C",
+  "explanation": "Ade says that staying silent would have left his conscience with a lasting psychological wound.",
+  "evidence": "my conscience would inflict on me a psychological wound that might take years to heal",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q04",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'I learned to appreciate my liberty the most'?",
+  "options": {
+   "A": "Ade",
+   "B": "Barrister Jide",
+   "C": "Mr Nagoma",
+   "D": "Mrs Bunmi"
+  },
+  "answer": "D",
+  "explanation": "Mrs Bunmi said this while sharing her experience in detention.",
+  "evidence": "'I learned to appreciate my liberty the most.",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q05",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who described Mrs Bunmi as 'an epitome of hope and a woman of integrity'?",
+  "options": {
+   "A": "Barrister Jide",
+   "B": "Mr Nagoma",
+   "C": "Ade",
+   "D": "One of the hotel staff"
+  },
+  "answer": "A",
+  "explanation": "Barrister Jide addressed everyone with these words of praise.",
+  "evidence": "Barrister Jide addressed everyone. 'She's an epitome of hope and a woman of integrity.",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q06",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who responded 'Mun gode Allah' in Hausa at the meeting?",
+  "options": {
+   "A": "Mrs Bunmi",
+   "B": "Barrister Jide",
+   "C": "Mr Nagoma",
+   "D": "Ade"
+  },
+  "answer": "C",
+  "explanation": "The narrator calls it the Hausa response from Mr Nagoma, who is from Katsina State.",
+  "evidence": "'Mun gode Allah', came the Hausa response from Mr Nagoma.",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q07",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Mrs Bunmi, Miss Clara and Mr Dominic were all members of",
+  "options": {
+   "A": "Pathfinder Group",
+   "B": "De-Classic Group",
+   "C": "Akintunde Holdings",
+   "D": "Maikasua Enterprises"
+  },
+  "answer": "B",
+  "explanation": "The three were members of De-Classic Group, a conglomerate with a diversified portfolio.",
+  "evidence": "were all members of De-Classic Group, a conglomerate with a diversified portfolio",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q08",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Because she was the largest shareholder, Mrs Bunmi served in the group as",
+  "options": {
+   "A": "the secretary",
+   "B": "the treasurer",
+   "C": "the legal adviser",
+   "D": "the chairperson"
+  },
+  "answer": "D",
+  "explanation": "Being the largest shareholder, she was the chairperson of the group.",
+  "evidence": "Mrs Bunmi, being the largest shareholder, served as the chairperson of the group.",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q09",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "On the day Miss Clara was poisoned, the partners were celebrating",
+  "options": {
+   "A": "the win of a private contract worth millions of dollars",
+   "B": "Mrs Bunmi's birthday",
+   "C": "the opening of a new hotel",
+   "D": "Mr Dominic's promotion"
+  },
+  "answer": "A",
+  "explanation": "The meeting was to celebrate their recent win of a private contract worth millions of dollars.",
+  "evidence": "their recent win of a private contract worth millions of dollars",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q10",
+  "type": "setting",
+  "difficulty": "medium",
+  "question": "The celebration meeting at which Miss Clara was poisoned took place in",
+  "options": {
+   "A": "Mrs Bunmi's house",
+   "B": "a restaurant in town",
+   "C": "the hotel's conference hall",
+   "D": "Mr Dominic's office"
+  },
+  "answer": "C",
+  "explanation": "They hosted the meeting at the hotel's conference hall.",
+  "evidence": "they hosted a meeting at the hotel's conference hall",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q11",
+  "type": "inference",
+  "difficulty": "hard",
+  "question": "Why did Mrs Bunmi order chilled wine from the hotel?",
+  "options": {
+   "A": "Mr Dominic insisted on the hotel's wine",
+   "B": "She could not refrigerate the wine she had brought",
+   "C": "Her own wine had been poisoned",
+   "D": "The waiters refused to serve her wine"
+  },
+  "answer": "B",
+  "explanation": "She already had the celebration wine but could not chill it, so she ordered chilled ones and promised to replace them.",
+  "evidence": "had already gotten the celebration wine but she could not refrigerate them",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q12",
+  "type": "inference",
+  "difficulty": "hard",
+  "question": "According to Mr Dominic's allegation, why did Mrs Bunmi kill Miss Clara?",
+  "options": {
+   "A": "Out of jealousy over a man",
+   "B": "To take over Miss Clara's hotel",
+   "C": "Because Miss Clara insulted her",
+   "D": "To increase her shares and gain more of the contract"
+  },
+  "answer": "D",
+  "explanation": "Mr Dominic alleged she wanted more shares and a larger portion of the new contract.",
+  "evidence": "alleging that she had killed Miss Clara to increase her shares in the company",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q13",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Who claimed to have driven Miss Clara to the hospital?",
+  "options": {
+   "A": "Mr Dominic",
+   "B": "Mrs Bunmi",
+   "C": "Mr Nagoma",
+   "D": "Barrister Jide"
+  },
+  "answer": "A",
+  "explanation": "Mr Dominic called Mrs Bunmi and claimed he had driven Miss Clara to the hospital.",
+  "evidence": "He claimed he had driven her there in response to Miss Clara's strange reaction to the drink",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q14",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'It best explains how life can place one in inexplicable moments of serendipity.' The word 'serendipity' as used here means",
+  "options": {
+   "A": "great sorrow",
+   "B": "careful planning",
+   "C": "a fortunate happening by chance",
+   "D": "a serious punishment"
+  },
+  "answer": "C",
+  "explanation": "Ade calls the accidental recording that saved Mrs Bunmi 'nothing short of a miracle', a lucky chance event.",
+  "evidence": "how life can place one in inexplicable moments of serendipity",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q15",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'She's an epitome of hope and a woman of integrity.' 'Epitome' as used here means",
+  "options": {
+   "A": "an enemy",
+   "B": "a perfect example",
+   "C": "a small part",
+   "D": "a doubtful sign"
+  },
+  "answer": "B",
+  "explanation": "Barrister Jide presents Mrs Bunmi as the perfect example of hope after her resilience during the trial.",
+  "evidence": "She's an epitome of hope and a woman of integrity.",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q16",
+  "type": "figure_of_speech",
+  "difficulty": "hard",
+  "question": "'It takes just one eagle to scatter the peaceful gathering of chicks' is an example of",
+  "options": {
+   "A": "simile",
+   "B": "onomatopoeia",
+   "C": "oxymoron",
+   "D": "metaphor"
+  },
+  "answer": "D",
+  "explanation": "Barrister Jide uses the eagle to stand for a corrupt person and the chicks for a peaceful society, without 'like' or 'as'.",
+  "evidence": "It takes just one eagle to scatter the peaceful gathering of chicks",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q17",
+  "type": "figure_of_speech",
+  "difficulty": "easy",
+  "question": "'My story started like an interesting book interrupted by trials' is an example of",
+  "options": {
+   "A": "simile",
+   "B": "personification",
+   "C": "hyperbole",
+   "D": "irony"
+  },
+  "answer": "A",
+  "explanation": "Ade compares his life story to a book using 'like'.",
+  "evidence": "My story started like an interesting book interrupted by trials",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q18",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'Our silence towards corruption is us permitting it to continue'?",
+  "options": {
+   "A": "Mrs Bunmi",
+   "B": "Mr Nagoma",
+   "C": "Barrister Jide",
+   "D": "Ade"
+  },
+  "answer": "C",
+  "explanation": "These words come from Barrister Jide's speech after he praised Ade.",
+  "evidence": "Our silence towards corruption is us permitting it to continue.",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q19",
+  "type": "theme",
+  "difficulty": "medium",
+  "question": "Barrister Jide's speech at the meeting is mainly about",
+  "options": {
+   "A": "the importance of education",
+   "B": "the fight against corruption",
+   "C": "the dangers of alcohol",
+   "D": "the value of wealth"
+  },
+  "answer": "B",
+  "explanation": "He urges everyone to fight corruption and correct bad characters in society.",
+  "evidence": "We should do anything in our capacity to fight corruption and correct bad characters in society.",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q20",
+  "type": "theme",
+  "difficulty": "hard",
+  "question": "Mrs Bunmi's decision at the end of the meeting best illustrates the theme of",
+  "options": {
+   "A": "revenge",
+   "B": "betrayal",
+   "C": "greed",
+   "D": "kindness rewarded"
+  },
+  "answer": "D",
+  "explanation": "Mrs Bunmi rewards Ade's courage and goodness by adopting him as her son.",
+  "evidence": "I would love to adopt you as my son",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q21",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Mrs Bunmi stopped Ade from telling his story because",
+  "options": {
+   "A": "Mr Nagoma had already told her everything",
+   "B": "she had to attend another meeting",
+   "C": "Barrister Jide wanted to speak",
+   "D": "she did not believe him"
+  },
+  "answer": "A",
+  "explanation": "When Ade began to cry, she stopped him and said Nagoma had told her everything already.",
+  "evidence": "Nagoma told me everything. I just wanted to hear from you again.",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q22",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who whispered to Ade: 'You are part of our family, Ade. We love you'?",
+  "options": {
+   "A": "Mrs Bunmi",
+   "B": "Barrister Jide",
+   "C": "Mr Nagoma",
+   "D": "One of the hotel staff"
+  },
+  "answer": "C",
+  "explanation": "Mr Nagoma came over to embrace Ade and whispered these words.",
+  "evidence": "Mr Nagoma also came over to embrace me. 'You are part of our family, Ade. We love you'. He whispered.",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q23",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "After his adoption, Ade was admitted into a university to study",
+  "options": {
+   "A": "law",
+   "B": "medicine and surgery",
+   "C": "pharmacy",
+   "D": "business administration"
+  },
+  "answer": "B",
+  "explanation": "A few months later, Ade was admitted into one of the best universities in Nigeria to study medicine and surgery.",
+  "evidence": "I was admitted into one of the best universities in Nigeria to study medicine and surgery",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q24",
+  "type": "sequence",
+  "difficulty": "hard",
+  "question": "Which of these happened LAST in the chapter?",
+  "options": {
+   "A": "The legal process of adoption began",
+   "B": "Ade attended classes for his renewed academic pursuit",
+   "C": "Ade was admitted to study medicine and surgery",
+   "D": "Ade founded a private hospital"
+  },
+  "answer": "D",
+  "explanation": "After graduation, further study to become an ophthalmologist and some years of work, Ade founded a private hospital.",
+  "evidence": "After a few years of work experience, I founded a private hospital",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH08-Q25",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "In this chapter, Mrs Bunmi can best be described as",
+  "options": {
+   "A": "proud and unforgiving",
+   "B": "bitter and suspicious",
+   "C": "grateful and compassionate",
+   "D": "shy and timid"
+  },
+  "answer": "C",
+  "explanation": "She thanks everyone who stood by her, weeps while thanking Ade, comforts him and offers to adopt him.",
+  "evidence": "She sounded emotional as she came over to me and embraced me.",
+  "novel": "Wounds to Wings",
+  "chapter": 8,
+  "chapter_title": "The Written Words"
+ },
+ {
+  "id": "WTW-CH09-Q01",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "On what day did Ade, Mrs Bunmi and Mr Nagoma set out to visit the prison?",
+  "options": {
+   "A": "Monday",
+   "B": "Friday",
+   "C": "Saturday",
+   "D": "Sunday"
+  },
+  "answer": "C",
+  "explanation": "The chapter opens by saying the trip began on a cool Saturday morning.",
+  "evidence": "On a cool Saturday morning, my new mother, Mr Nagoma, and I prepared to embark on a special trip - a visit to the prison",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q02",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "The newly completed hospital was founded mainly to serve people with ...",
+  "options": {
+   "A": "hearing problems",
+   "B": "visual impairments",
+   "C": "drug addiction",
+   "D": "heart diseases"
+  },
+  "answer": "B",
+  "explanation": "The hospital was meant to be a beacon of hope for people with visual impairments, fitting Ade's career as an eye doctor.",
+  "evidence": "to serve as a beacon of hope for people with visual impairments",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q03",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'The beauty of life is in a well-fulfilled purpose'?",
+  "options": {
+   "A": "Mr Nagoma",
+   "B": "Ade",
+   "C": "Simi",
+   "D": "Mrs Bunmi"
+  },
+  "answer": "D",
+  "explanation": "Mrs Bunmi said it while holding the picture taken at Ade's graduation.",
+  "evidence": "She looked at me, and said, 'The beauty of life is not just in the clouds that beautify the atmosphere",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q04",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "The golden-framed picture Mrs Bunmi took off its hook was taken during ...",
+  "options": {
+   "A": "Ade's graduation as a medical doctor",
+   "B": "Mrs Bunmi's wedding",
+   "C": "the opening of the hotel",
+   "D": "the end of Mrs Bunmi's trial"
+  },
+  "answer": "A",
+  "explanation": "The narrator says it was the picture they took at his graduation from university as a medical doctor.",
+  "evidence": "It was the picture we had both taken during my graduation from the university as a medical doctor.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q05",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "How old was Mr Nagoma at the time of the prison trip?",
+  "options": {
+   "A": "36 years",
+   "B": "45 years",
+   "C": "50 years",
+   "D": "62 years"
+  },
+  "answer": "C",
+  "explanation": "His salt-and-pepper hair showed he was already 50 years old.",
+  "evidence": "his salt-and-pepper hair could not hide the fact that he was already 50 years old",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q06",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "Mr Nagoma's excuse whenever Ade offered to drive shows that he ...",
+  "options": {
+   "A": "did not trust Ade's driving",
+   "B": "wanted to stay active so his body would not show his age",
+   "C": "was paid only when he drove",
+   "D": "disliked sitting in the back seat"
+  },
+  "answer": "B",
+  "explanation": "He said that if he stopped driving his muscles would relax and his body would reveal his age.",
+  "evidence": "If I stop driving now, my muscles will relax and my whole body will begin to reveal my age",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q07",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "From her conversation in the car, Mrs Bunmi can best be described as a mother who ...",
+  "options": {
+   "A": "likes to teach young people about marriage early",
+   "B": "does not care about Ade's private life",
+   "C": "wants Ade to marry quickly without preparation",
+   "D": "believes love is all a marriage needs"
+  },
+  "answer": "A",
+  "explanation": "Marriage was a topic she always raised, stressing the need to enlighten young people about it early.",
+  "evidence": "Marriage was one topic my new mother always wanted to talk about, emphasizing the importance of enlightening the young ones about it early.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q08",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'Don't be single to wait for your desire, use your singlehood to prepare for your desire'?",
+  "options": {
+   "A": "Ade",
+   "B": "Mr Nagoma",
+   "C": "Simi",
+   "D": "Mrs Bunmi"
+  },
+  "answer": "D",
+  "explanation": "Mrs Bunmi gave this advice from the back seat while teaching Ade about marriage.",
+  "evidence": "Don't be single to wait for your desire, use your singlehood to prepare for your desire.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q09",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'The mantle glitters so much in the eyes of those who ended up in the wrong marriage that they wish for another chance to grab it'?",
+  "options": {
+   "A": "Mrs Bunmi",
+   "B": "Ade",
+   "C": "Mr Nagoma",
+   "D": "the man in the podcast"
+  },
+  "answer": "C",
+  "explanation": "Mr Nagoma added this to Mrs Bunmi's point about singlehood being like a mantle.",
+  "evidence": "they wish for another chance to grab it'. Mr Nagoma added.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q10",
+  "type": "who_said",
+  "difficulty": "hard",
+  "question": "Who said: '... an undisciplined man who prays for a disciplined wife wishes the wife bad as he has to be disciplined too'?",
+  "options": {
+   "A": "Mrs Bunmi",
+   "B": "Mr Nagoma",
+   "C": "Ade",
+   "D": "Ade's mentor"
+  },
+  "answer": "B",
+  "explanation": "Mr Nagoma said this in agreement with the podcast man's idea of practising the qualities one wants in a spouse.",
+  "evidence": "'Yes, it is good, indeed'. Mr Nagoma added. 'Because an undisciplined man who prays for a disciplined wife wishes the wife bad",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q11",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "According to the podcast Ade watched, what did the man with an inspiring marriage write on a piece of paper?",
+  "options": {
+   "A": "The positive habits he wanted his children to exhibit",
+   "B": "The names of women he admired",
+   "C": "His monthly budget for the home",
+   "D": "The flaws of his future wife"
+  },
+  "answer": "A",
+  "explanation": "He imagined the good habits he wanted in his children and wrote them down, then looked for them in a woman and practised them himself.",
+  "evidence": "I imagined the positive habits I would like my children to exhibit and wrote them on a piece of paper.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q12",
+  "type": "figure_of_speech",
+  "difficulty": "easy",
+  "question": "'... had his cheeks bulging like there was going to be an explosion of laughter' is an example of ...",
+  "options": {
+   "A": "metaphor",
+   "B": "personification",
+   "C": "irony",
+   "D": "simile"
+  },
+  "answer": "D",
+  "explanation": "It compares Mr Nagoma's bulging cheeks to an explosion of laughter using 'like', which makes it a simile.",
+  "evidence": "had his cheeks bulging like there was going to be an explosion of laughter",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q13",
+  "type": "figure_of_speech",
+  "difficulty": "medium",
+  "question": "In 'to serve as a beacon of hope for people with visual impairments', the hospital is described using ...",
+  "options": {
+   "A": "hyperbole",
+   "B": "metaphor",
+   "C": "onomatopoeia",
+   "D": "simile"
+  },
+  "answer": "B",
+  "explanation": "The hospital is directly called a 'beacon of hope' without 'like' or 'as', so it is a metaphor.",
+  "evidence": "to serve as a beacon of hope for people with visual impairments",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q14",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'In a bid to taunt me further, a friend of mine went downstairs ...' As used in the novel, 'taunt' means to ...",
+  "options": {
+   "A": "praise",
+   "B": "protect",
+   "C": "provoke with mockery",
+   "D": "warn seriously"
+  },
+  "answer": "C",
+  "explanation": "His friends were laughing in jest and saying he could not approach the girl, so they were mocking him to provoke him.",
+  "evidence": "One of them said I could not approach her. In a bid to taunt me further",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q15",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'I glanced at her and saw that she was indifferent, as if she had wanted me to end the story.' The word 'indifferent' means ...",
+  "options": {
+   "A": "showing no interest",
+   "B": "very excited",
+   "C": "deeply angry",
+   "D": "completely confused"
+  },
+  "answer": "A",
+  "explanation": "Mrs Bunmi showed no interest in the girlfriend story and seemed to want it to end.",
+  "evidence": "I glanced at her and saw that she was indifferent, as if she had wanted me to end the story.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q16",
+  "type": "recall",
+  "difficulty": "hard",
+  "question": "In the analogy of the man who loves oranges but buys a seed that produces apples, the water represents ...",
+  "options": {
+   "A": "money",
+   "B": "beauty",
+   "C": "prayer",
+   "D": "love"
+  },
+  "answer": "D",
+  "explanation": "The text explains that the water depicts love, while the fruit represents other essential qualities.",
+  "evidence": "In this analogy, the water depicts love while the fruit represents other essential qualities.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q17",
+  "type": "setting",
+  "difficulty": "easy",
+  "question": "Where did Ade see the words attributed to Steve Jobs, 'Eat your food like medicine, so you don't eat medicines as food'?",
+  "options": {
+   "A": "At the prison gate",
+   "B": "At the cashier point of a supermarket",
+   "C": "In Mrs Bunmi's sitting room",
+   "D": "In Ade's hospital"
+  },
+  "answer": "B",
+  "explanation": "A circular template hanging from the ceiling at the supermarket's cashier point bore the words.",
+  "evidence": "At the cashier point where we stood to make payment for the goods, a circular template dangled from the ceiling.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q18",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "The young lady hawking drinks who approached their car at the traffic light turned out to be ...",
+  "options": {
+   "A": "Amaka",
+   "B": "Margret",
+   "C": "Simi",
+   "D": "Zani"
+  },
+  "answer": "C",
+  "explanation": "She recognised Ade, dropped her bowl of drinks and said she was Simi.",
+  "evidence": "She repeated, dropping her bowl of drinks onto the floor. 'It's me, Simi'.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q19",
+  "type": "inference",
+  "difficulty": "medium",
+  "question": "Why did Ade approach the beautiful girl in his secondary school?",
+  "options": {
+   "A": "To prove to his friends that he was brave",
+   "B": "To ask her for her phone number",
+   "C": "Because his mentor asked him to",
+   "D": "To help her with her studies"
+  },
+  "answer": "A",
+  "explanation": "His friends taunted him that he could not approach her, so he did it to prove his bravery.",
+  "evidence": "I approached the girl the next day in a bid to prove to my friends that I was brave.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q20",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Who discouraged Ade and challenged him to end his secondary school relationship?",
+  "options": {
+   "A": "Mrs Bunmi",
+   "B": "Uncle Deji",
+   "C": "Mr Fredrick",
+   "D": "His mentor"
+  },
+  "answer": "D",
+  "explanation": "Ade says he opened up to his mentor, who discouraged him and challenged him to end it.",
+  "evidence": "I opened up to my mentor about it. He discouraged me and challenged me to end the relationship.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q21",
+  "type": "theme",
+  "difficulty": "easy",
+  "question": "The major theme of the conversation in the car on the way to the prison is ...",
+  "options": {
+   "A": "corruption in society",
+   "B": "love and marriage",
+   "C": "drug addiction",
+   "D": "justice in the courts"
+  },
+  "answer": "B",
+  "explanation": "Most of the conversation is Mrs Bunmi's teaching on marriage, love and singlehood.",
+  "evidence": "Marriage was one topic my new mother always wanted to talk about",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q22",
+  "type": "theme",
+  "difficulty": "hard",
+  "question": "Mrs Bunmi preferred to call 'friends' influence' ...",
+  "options": {
+   "A": "the formative phase",
+   "B": "initial exposure",
+   "C": "environmental influence",
+   "D": "peer pressure"
+  },
+  "answer": "C",
+  "explanation": "She said the influence comes from everyone around us, not just friends, so she called it environmental influence.",
+  "evidence": "I will call it environmental influence as it is not limited to friends alone but also to everyone around us",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q23",
+  "type": "who_said",
+  "difficulty": "hard",
+  "question": "Who said 'Initial exposure' during the discussion on influence in the car?",
+  "options": {
+   "A": "Mr Nagoma",
+   "B": "Mrs Bunmi",
+   "C": "Ade",
+   "D": "Simi"
+  },
+  "answer": "A",
+  "explanation": "It was said by the person behind the steering wheel, and Mr Nagoma was the one driving the car.",
+  "evidence": "'Initial exposure'. Said the assistant lecturer behind the steering wheel.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q24",
+  "type": "inference",
+  "difficulty": "easy",
+  "question": "Why did Ade buy oranges from the young boy at the traffic light?",
+  "options": {
+   "A": "He was very thirsty",
+   "B": "Mrs Bunmi asked him to",
+   "C": "He needed vitamin C for digestion",
+   "D": "He was impressed by the boy's intelligence"
+  },
+  "answer": "D",
+  "explanation": "Ade did not crave the oranges; he bought them because the boy's clever advertising impressed him.",
+  "evidence": "I didn't crave it; I was only impressed by his intelligence.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH09-Q25",
+  "type": "sequence",
+  "difficulty": "hard",
+  "question": "Which of these events happened LAST in the chapter?",
+  "options": {
+   "A": "Ade told the story of his secondary school girlfriend",
+   "B": "They bought gift items at the supermarket",
+   "C": "Mrs Bunmi invited Simi to join the prison visit",
+   "D": "Ade bought oranges from a young hawker"
+  },
+  "answer": "C",
+  "explanation": "After Simi was recognised and brought into the car, Mrs Bunmi invited her to the prison visit just before the light changed.",
+  "evidence": "'Would you like to join us on our visit to the prison?' Mum asked Simi.",
+  "novel": "Wounds to Wings",
+  "chapter": 9,
+  "chapter_title": "The Four Letters of 'Love'"
+ },
+ {
+  "id": "WTW-CH10-Q01",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "What identification did Mr Nagoma present to the warden at the prison?",
+  "options": {
+   "A": "His driver's licence",
+   "B": "His professional ID card",
+   "C": "His international passport",
+   "D": "His voter's card"
+  },
+  "answer": "A",
+  "explanation": "Mr Nagoma stretched forward his driver's licence, while Ade gave his professional ID card.",
+  "evidence": "Mr Nagoma stretched forward his driver's license, while I handed over my professional ID card.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q02",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Who guided Ade and his family throughout their visit to the prison?",
+  "options": {
+   "A": "Officer Otche",
+   "B": "Officer Duke",
+   "C": "Barrister Jide",
+   "D": "Jimmy"
+  },
+  "answer": "B",
+  "explanation": "Officer Duke introduced himself and said he would guide them, and the tour began with him.",
+  "evidence": "'Officer Duke'. The other officer standing beside him added. 'I will be guiding you throughout your visit'.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q03",
+  "type": "inference",
+  "difficulty": "medium",
+  "question": "Why did Officer Duke instruct the visitors to remove all tins and cans from their gift items?",
+  "options": {
+   "A": "They contained alcohol",
+   "B": "They set off the metal detector",
+   "C": "Inmates could use them as weapons to injure one another",
+   "D": "Inmates were not allowed sweet drinks"
+  },
+  "answer": "C",
+  "explanation": "He explained that some inmates could use tins and cans as weapons against one another.",
+  "evidence": "He explained that they could be used as weapons by some inmates to injure one another.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q04",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "How many inmates were in the first cell room the visitors came to?",
+  "options": {
+   "A": "Two",
+   "B": "Three",
+   "C": "Five",
+   "D": "Four"
+  },
+  "answer": "D",
+  "explanation": "The first cell room held four young men in light blue shorts and shirts.",
+  "evidence": "The first cell room accommodated four guys in light blue shorts and shirts.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q05",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Who drew the artwork titled 'Home Away from Home'?",
+  "options": {
+   "A": "Tope",
+   "B": "Jimmy",
+   "C": "Emeka",
+   "D": "Bayo"
+  },
+  "answer": "B",
+  "explanation": "His cellmates chorused that Jimmy, 'the number one artist', drew it.",
+  "evidence": "'Jimmy, the number one artist'. The three of them chorused",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q06",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Jimmy was in prison because he was convicted of ...",
+  "options": {
+   "A": "drug trafficking",
+   "B": "armed robbery",
+   "C": "murder",
+   "D": "fraud"
+  },
+  "answer": "A",
+  "explanation": "Officer Duke said Jimmy was convicted of drug trafficking, specifically cocaine possession with intent to distribute.",
+  "evidence": "He was convicted of drug trafficking, particularly cocaine possession with the intent to distribute it.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q07",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "How long was Jimmy's prison sentence?",
+  "options": {
+   "A": "5 years",
+   "B": "10 years",
+   "C": "15 years",
+   "D": "20 years"
+  },
+  "answer": "C",
+  "explanation": "Officer Duke stated that Jimmy was sentenced to 15 years imprisonment.",
+  "evidence": "He was sentenced to 15 years imprisonment",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q08",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "Among the inmates in the first cell, the one described as having a great sense of humour was ...",
+  "options": {
+   "A": "Jimmy",
+   "B": "Bayo",
+   "C": "Tope",
+   "D": "Emeka"
+  },
+  "answer": "D",
+  "explanation": "The narrator introduces Emeka as the one with a great sense of humour; Bayo was reserved and Jimmy quiet.",
+  "evidence": "Emeka, the one with a great sense of humour",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q09",
+  "type": "character",
+  "difficulty": "easy",
+  "question": "Tope, one of the inmates, is described as ...",
+  "options": {
+   "A": "a towering figure with a gentle smile",
+   "B": "the quiet one among them",
+   "C": "a reserved individual",
+   "D": "a man with an unkempt afro"
+  },
+  "answer": "A",
+  "explanation": "Tope is introduced as a towering figure with a gentle smile who also had skills in fashion design.",
+  "evidence": "Tope, a towering figure with a gentle smile",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q10",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'You don't fight habit, you change habit'?",
+  "options": {
+   "A": "Mrs Bunmi",
+   "B": "Ade",
+   "C": "Officer Duke",
+   "D": "Mr Nagoma"
+  },
+  "answer": "B",
+  "explanation": "Ade said this to Jimmy while explaining why Jimmy's attempts to quit had failed.",
+  "evidence": "That's probably because you've tried to fight your habit, Jimmy, which you shouldn't do. You don't fight habit, you change habit",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q11",
+  "type": "who_said",
+  "difficulty": "hard",
+  "question": "An inmate quoted the words 'Freedom is never dear at any price. It is the breath of life'. Whose words were they?",
+  "options": {
+   "A": "John Lennon",
+   "B": "Norman Cousins",
+   "C": "Napoleon Hill",
+   "D": "Mahatma Gandhi"
+  },
+  "answer": "D",
+  "explanation": "The narrator says the inmate was quoting the words of Mahatma Gandhi.",
+  "evidence": "quoting the words of Mahatma Gandhi. 'Freedom is never dear at any price. It is the breath of life'.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q12",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'I failed my generation'?",
+  "options": {
+   "A": "Jimmy",
+   "B": "Bayo",
+   "C": "Jerry",
+   "D": "Officer Otche"
+  },
+  "answer": "C",
+  "explanation": "Jerry made this confession in tears when he recognised Ade from his prison cell.",
+  "evidence": "'I failed my generation'. Jerry confessed",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q13",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'We are here to offer our support and to remind you all that you're not forgotten'?",
+  "options": {
+   "A": "Mr Nagoma",
+   "B": "Ade",
+   "C": "Mrs Bunmi",
+   "D": "Simi"
+  },
+  "answer": "A",
+  "explanation": "Mr Nagoma spoke these words after Ade introduced the family to the inmates.",
+  "evidence": "'We are here to offer our support and to remind you all that you're not forgotten'. Said Mr Nagoma.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q14",
+  "type": "inference",
+  "difficulty": "medium",
+  "question": "What inspired Jimmy to draw the 'Home Away from Home' picture with an unlocking padlock?",
+  "options": {
+   "A": "A visit from his family",
+   "B": "Officer Duke's request",
+   "C": "A competition in the prison",
+   "D": "Being reminded that he would soon be leaving prison"
+  },
+  "answer": "D",
+  "explanation": "Jimmy said he drew it on the day he was reminded he would be released very soon, which explains the unlocking padlock.",
+  "evidence": "I drew it the day I was reminded that I would be leaving here next, very soon",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q15",
+  "type": "inference",
+  "difficulty": "hard",
+  "question": "According to Ade, one reason Jimmy kept falling back to cocaine was that he ...",
+  "options": {
+   "A": "had no family support",
+   "B": "focused only on what he wanted to change and kept mentioning the drug",
+   "C": "never tried to change his environment",
+   "D": "did not believe drugs were harmful"
+  },
+  "answer": "B",
+  "explanation": "Ade said Jimmy focused only on what he wanted to stop and kept pronouncing 'cocaine', so his brain kept getting the impulse.",
+  "evidence": "But you've only focused on what you want to change",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q16",
+  "type": "recall",
+  "difficulty": "hard",
+  "question": "Ade suggested exercise to replace Jimmy's cocaine habit because exercise can also lead to ...",
+  "options": {
+   "A": "weight loss",
+   "B": "better sleep",
+   "C": "dopamine production",
+   "D": "faster digestion"
+  },
+  "answer": "C",
+  "explanation": "Ade explained that one effect of prescribed cocaine is dopamine production, which exercise can also give.",
+  "evidence": "one of its positive effects, if prescribed, is dopamine production, which you can also derive from exercise.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q17",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "What did Ade advise Jimmy to do with the paper on which he wrote his negative thoughts?",
+  "options": {
+   "A": "Get rid of it, for example by burning it",
+   "B": "Read it aloud every day",
+   "C": "Give it to Officer Duke",
+   "D": "Keep it close to him"
+  },
+  "answer": "A",
+  "explanation": "Ade told him to get rid of the negative list, even by burning it, and keep only the positive list close.",
+  "evidence": "pick up the paper on which you wrote the list of negative thoughts and get rid of it. You can burn it.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q18",
+  "type": "figure_of_speech",
+  "difficulty": "medium",
+  "question": "'Our brain is a diligent worker' is an example of ...",
+  "options": {
+   "A": "simile",
+   "B": "hyperbole",
+   "C": "euphemism",
+   "D": "metaphor"
+  },
+  "answer": "D",
+  "explanation": "The brain is directly called a diligent worker without using 'like' or 'as', so it is a metaphor.",
+  "evidence": "Our brain is a diligent worker.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q19",
+  "type": "figure_of_speech",
+  "difficulty": "hard",
+  "question": "'When we have the right circle around us, we build a strong wall against distractions.' The figure of speech used here is ...",
+  "options": {
+   "A": "simile",
+   "B": "metaphor",
+   "C": "onomatopoeia",
+   "D": "alliteration"
+  },
+  "answer": "B",
+  "explanation": "Good company is directly described as a 'strong wall' that keeps distractions out, which is a metaphor.",
+  "evidence": "When we have the right circle around us, we build a strong wall against distractions",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q20",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'I think he's remorseful now', Mr Nagoma said of the prisoner. 'Remorseful' means ...",
+  "options": {
+   "A": "angry",
+   "B": "dangerous",
+   "C": "sorry for wrongdoing",
+   "D": "badly injured"
+  },
+  "answer": "C",
+  "explanation": "Mr Nagoma, with sympathy, meant that the prisoner now felt regret for his actions; Jerry soon confirms this with his tears.",
+  "evidence": "'I think he's remorseful now'. Mr Nagoma started, a mild expression of sympathy on his face.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q21",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'The mild frown on his face demonstrated how carefully he scrutinized them.' As used here, 'scrutinized' means ...",
+  "options": {
+   "A": "examined closely",
+   "B": "rejected",
+   "C": "signed",
+   "D": "returned quickly"
+  },
+  "answer": "A",
+  "explanation": "The officer looked at the IDs carefully, with a frown, before nodding, so he examined them closely.",
+  "evidence": "The mild frown on his face demonstrated how carefully he scrutinized them",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q22",
+  "type": "theme",
+  "difficulty": "easy",
+  "question": "Jerry's situation in prison mainly illustrates the theme of ...",
+  "options": {
+   "A": "the joy of friendship",
+   "B": "the importance of education",
+   "C": "love and marriage",
+   "D": "the consequences of greed"
+  },
+  "answer": "D",
+  "explanation": "Jerry admits he killed his potential because of greed and now faces trial with bullet wounds.",
+  "evidence": "I have killed my potential, all for the sake of my greed.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q23",
+  "type": "theme",
+  "difficulty": "medium",
+  "question": "As Ade walked past the inmates, he saw behind the rails 'great books yet to be published, songs yet to be produced'. This reflection points to the theme of ...",
+  "options": {
+   "A": "corruption in the prison",
+   "B": "wasted potential and lost freedom",
+   "C": "the danger of hawking",
+   "D": "the power of prayer"
+  },
+  "answer": "B",
+  "explanation": "Ade saw the inmates' dreams being denied time to grow because they had lost their freedom.",
+  "evidence": "I saw, not just souls behind those rails in the prison yard, but also vast dreams being deprived of time to explore.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q24",
+  "type": "setting",
+  "difficulty": "easy",
+  "question": "Where in the prison did the family find Jerry?",
+  "options": {
+   "A": "In the first cell with Jimmy",
+   "B": "In the prison clinic",
+   "C": "In a special holding centre for high-risk profiles",
+   "D": "At the checkpoint near the gate"
+  },
+  "answer": "C",
+  "explanation": "Jerry was in the last cell of a special wing for high-risk prisoners, where visits were limited to ten minutes.",
+  "evidence": "at a special holding centre. It was a wing for high-risk profiles",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH10-Q25",
+  "type": "recall",
+  "difficulty": "hard",
+  "question": "What was wrong with Jerry's left leg?",
+  "options": {
+   "A": "It was broken in a car crash",
+   "B": "It was bitten by a dog",
+   "C": "It was paralysed from birth",
+   "D": "It had been damaged by bullets"
+  },
+  "answer": "D",
+  "explanation": "His leg had circular scars and sutures from surgery to remove bullets.",
+  "evidence": "I saw that it seemed to have been damaged from the effects of bullets.",
+  "novel": "Wounds to Wings",
+  "chapter": 10,
+  "chapter_title": "The Cost of Freedom"
+ },
+ {
+  "id": "WTW-CH11-Q01",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Mrs Deji lost her sight because of ...",
+  "options": {
+   "A": "retinal detachment in both eyes",
+   "B": "glaucoma",
+   "C": "an accident at her shop",
+   "D": "a stroke"
+  },
+  "answer": "A",
+  "explanation": "Simi explains that a careless surgery caused retinal detachment in both of her mother's eyes.",
+  "evidence": "The doctor was so careless that she caused the detachment in both eyes",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q02",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Mrs Deji's first eye surgery was meant to treat ...",
+  "options": {
+   "A": "cataract",
+   "B": "Endophthalmitis",
+   "C": "short-sightedness",
+   "D": "laryngospasm"
+  },
+  "answer": "B",
+  "explanation": "She had a complicated surgery for Endophthalmitis, an infection-related eye condition.",
+  "evidence": "She had a complicated surgery for Endophthalmitis.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q03",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "How old was Mrs Deji at the time of the surgery?",
+  "options": {
+   "A": "45",
+   "B": "50",
+   "C": "62",
+   "D": "70"
+  },
+  "answer": "C",
+  "explanation": "She is described as the 62-year-old mother, and Ade presents her to the team as a 62-year-old woman.",
+  "evidence": "The 62-year-old mother lay in a deep sleep.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q04",
+  "type": "inference",
+  "difficulty": "medium",
+  "question": "Why did Mrs Deji's condition get worse over the months?",
+  "options": {
+   "A": "She refused to see any doctor",
+   "B": "Uncle Deji hid her medicine",
+   "C": "She went back to work too early",
+   "D": "The family could not afford the fee for a second surgery"
+  },
+  "answer": "D",
+  "explanation": "Simi says it worsened because they could not pay for a second surgery, and the delay reduced her chances.",
+  "evidence": "It has gotten worse over the past few months because we couldn't afford the fee for a second surgery.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q05",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "According to Simi, what was Uncle Deji now struggling with?",
+  "options": {
+   "A": "Addiction",
+   "B": "Blindness",
+   "C": "A court case",
+   "D": "Heart disease"
+  },
+  "answer": "A",
+  "explanation": "Simi tearfully says her dad is now struggling with addiction.",
+  "evidence": "'Dad is now struggling with addiction'. Simi continued",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q06",
+  "type": "recall",
+  "difficulty": "easy",
+  "question": "Where was David during his mother's illness?",
+  "options": {
+   "A": "In prison",
+   "B": "Out of the country on a scholarship",
+   "C": "Working in his mother's firm",
+   "D": "At home caring for his father"
+  },
+  "answer": "B",
+  "explanation": "Simi says David is abroad on a scholarship and has not called or texted the family.",
+  "evidence": "David is out of the country on a scholarship.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q07",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "Before the first surgery, what chance did the doctor give Mrs Deji of regaining her full vision?",
+  "options": {
+   "A": "30%",
+   "B": "40%",
+   "C": "60%",
+   "D": "90%"
+  },
+  "answer": "C",
+  "explanation": "The first doctor said there was a 60% chance of full vision and a 40% chance she would not regain it.",
+  "evidence": "the doctor told them there was a 60% chance of her regaining her full vision",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q08",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "What chance of vision restoration did Ade tell his surgical team they were looking at?",
+  "options": {
+   "A": "60%",
+   "B": "40%",
+   "C": "50%",
+   "D": "30%"
+  },
+  "answer": "D",
+  "explanation": "In the doctor's lounge, Ade told the physicians they were looking at a 30% chance.",
+  "evidence": "We are looking at a 30% chance of vision restoration",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q09",
+  "type": "recall",
+  "difficulty": "hard",
+  "question": "Which test did Ade carry out to confirm the state of Mrs Deji's eyes?",
+  "options": {
+   "A": "A B-scan ultrasound",
+   "B": "An X-ray",
+   "C": "A blood test",
+   "D": "An autopsy"
+  },
+  "answer": "A",
+  "explanation": "Ade conducted a B-scan ultrasound, which revealed complete retinal detachment in both eyes.",
+  "evidence": "I conducted a B-scan ultrasound test, which revealed complete retinal detachment in both eyes.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q10",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "In Ade's surgical team, Dr Ahmad was the ...",
+  "options": {
+   "A": "retina specialist",
+   "B": "anesthesiologist",
+   "C": "surgical nurse practitioner",
+   "D": "ophthalmologist who obtained consent"
+  },
+  "answer": "B",
+  "explanation": "Dr Ahmad is introduced as an anesthesiologist, and he later tailored the anaesthesia to the patient's needs.",
+  "evidence": "Next to him was Dr Ahmad, an anesthesiologist, scribbling notes in his notebook.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q11",
+  "type": "inference",
+  "difficulty": "hard",
+  "question": "Why did the Deji family believe that Dr Eze was the angel sent to them?",
+  "options": {
+   "A": "He paid for the surgery",
+   "B": "He was a family friend",
+   "C": "Ade made him handle patient education and consent while Ade kept away from the family",
+   "D": "He was the first doctor who treated Mrs Deji"
+  },
+  "answer": "C",
+  "explanation": "Ade kept his role secret and let Dr Eze deal with the family, so they credited Dr Eze.",
+  "evidence": "I had Dr Eze conduct the thorough patient education and obtain consent, while I stayed in touch with Simi and kept my engagement with the family to a minimum.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q12",
+  "type": "recall",
+  "difficulty": "hard",
+  "question": "How long did Mrs Deji's surgery last?",
+  "options": {
+   "A": "Two hours",
+   "B": "Three hours",
+   "C": "Four hours",
+   "D": "Five hours"
+  },
+  "answer": "D",
+  "explanation": "It was planned for four hours but took an extra hour, making five hours.",
+  "evidence": "The surgery took longer than expected, an extra hour beyond the four-hour plan",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q13",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who said: 'Simi, your mum is my mum, just as your dad is'?",
+  "options": {
+   "A": "Ade",
+   "B": "Mr Nagoma",
+   "C": "Dr Eze",
+   "D": "Mrs Bunmi"
+  },
+  "answer": "A",
+  "explanation": "Ade said this as he embraced Simi after she begged him to forgive her family.",
+  "evidence": "'Simi, your mum is my mum, just as your dad is'. I embraced her.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q14",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'Simi, my daughter. I'm better. Dr Eze has been good at what he does'?",
+  "options": {
+   "A": "Uncle Deji",
+   "B": "Mrs Deji",
+   "C": "A nurse",
+   "D": "Mrs Bunmi"
+  },
+  "answer": "B",
+  "explanation": "Mrs Deji said it in the corridor as she wrapped her hand around Simi after the surgery.",
+  "evidence": "Shortly, Mrs Deji wrapped her hand around Simi. 'Simi, my daughter. I'm better.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q15",
+  "type": "who_said",
+  "difficulty": "medium",
+  "question": "Who said: 'You are a transgenerational blessing to humanity, and this generation is blessed to have you'?",
+  "options": {
+   "A": "Mrs Bunmi",
+   "B": "Uncle Deji",
+   "C": "Mr Nagoma",
+   "D": "Dr Eze"
+  },
+  "answer": "C",
+  "explanation": "Mr Nagoma said this as he hugged Ade in the ward.",
+  "evidence": "Then, he hugged me. 'I love you, Ade. You are a transgenerational blessing to humanity",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q16",
+  "type": "who_said",
+  "difficulty": "easy",
+  "question": "Who cried out: 'I wish I had helped!'?",
+  "options": {
+   "A": "Simi",
+   "B": "Mrs Deji",
+   "C": "Jerry",
+   "D": "Uncle Deji"
+  },
+  "answer": "D",
+  "explanation": "Uncle Deji's voice echoed with these words as Ade went back to his office.",
+  "evidence": "'I wish I had helped!' Uncle Deji's voice echoed.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q17",
+  "type": "who_said",
+  "difficulty": "hard",
+  "question": "Who said: 'Bro Ade, please forgive us all'?",
+  "options": {
+   "A": "Simi",
+   "B": "Mrs Deji",
+   "C": "Uncle Deji",
+   "D": "David"
+  },
+  "answer": "A",
+  "explanation": "Simi fell to her knees in Ade's office and begged him to forgive her family and heal her mother.",
+  "evidence": "She fell to her knees, tears welling up in her eyes. 'Bro Ade, please forgive us all.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q18",
+  "type": "character",
+  "difficulty": "medium",
+  "question": "Ade's reply to Mrs Deji's apology shows that he is ...",
+  "options": {
+   "A": "proud and boastful",
+   "B": "forgiving and mature",
+   "C": "bitter but polite",
+   "D": "careless about the past"
+  },
+  "answer": "B",
+  "explanation": "Instead of blaming her, Ade told her she did not offend him and even thanked her for the pain as part of his growth.",
+  "evidence": "You didn't offend me. You acted according to your perspective. Maybe, if you knew better, you would have done better.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q19",
+  "type": "character",
+  "difficulty": "easy",
+  "question": "From her actions in the hospital, Simi can best be described as ...",
+  "options": {
+   "A": "careless",
+   "B": "jealous",
+   "C": "a devoted and anxious daughter",
+   "D": "a quiet stranger"
+  },
+  "answer": "C",
+  "explanation": "She listened for every sound, rushed to hold her mother's stretcher and knelt beside her in tears.",
+  "evidence": "She was so attuned to every sound that even the noise of the wheels and our footsteps caught her attention.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q20",
+  "type": "figure_of_speech",
+  "difficulty": "medium",
+  "question": "'As we walked into the operating room, I felt surrounded by extensions of myself.' The figure of speech used is ...",
+  "options": {
+   "A": "simile",
+   "B": "onomatopoeia",
+   "C": "litotes",
+   "D": "metaphor"
+  },
+  "answer": "D",
+  "explanation": "The team members are described directly as 'extensions' of Ade, an implied comparison without 'like' or 'as'.",
+  "evidence": "As we walked into the operating room, I felt surrounded by extensions of myself.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q21",
+  "type": "figure_of_speech",
+  "difficulty": "medium",
+  "question": "'The blanket was soaked with her tears' is an example of ...",
+  "options": {
+   "A": "hyperbole",
+   "B": "personification",
+   "C": "simile",
+   "D": "euphemism"
+  },
+  "answer": "A",
+  "explanation": "It exaggerates the amount of Simi's tears to show how heavily she was crying.",
+  "evidence": "The blanket was soaked with her tears.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q22",
+  "type": "vocabulary",
+  "difficulty": "medium",
+  "question": "'Her firm is currently being kept afloat by loans.' As used here, 'kept afloat' means ...",
+  "options": {
+   "A": "made very rich",
+   "B": "kept from collapsing",
+   "C": "moved to another place",
+   "D": "closed down"
+  },
+  "answer": "B",
+  "explanation": "The family was in financial trouble, so the loans were only keeping the firm from failing.",
+  "evidence": "It has drained us financially. Her firm is currently being kept afloat by loans.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q23",
+  "type": "vocabulary",
+  "difficulty": "easy",
+  "question": "'The management at her drink business left her bankrupt - she was duped.' The word 'duped' means ...",
+  "options": {
+   "A": "promoted",
+   "B": "praised",
+   "C": "cheated",
+   "D": "rescued"
+  },
+  "answer": "C",
+  "explanation": "Her managers deceived her and left her bankrupt, so she was cheated.",
+  "evidence": "The management at her drink business left her bankrupt - she was duped",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q24",
+  "type": "theme",
+  "difficulty": "easy",
+  "question": "The major theme in this chapter is ...",
+  "options": {
+   "A": "greed and crime",
+   "B": "love and marriage",
+   "C": "corruption in the courts",
+   "D": "forgiveness and reconciliation"
+  },
+  "answer": "D",
+  "explanation": "Ade forgives the family that rejected him, and his bond with Uncle Deji and Mrs Deji is restored.",
+  "evidence": "In that embrace, I felt our family bond come alive again.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ },
+ {
+  "id": "WTW-CH11-Q25",
+  "type": "theme",
+  "difficulty": "hard",
+  "question": "The chapter title 'Collision' best refers to ...",
+  "options": {
+   "A": "a road accident on the way to the hospital",
+   "B": "Ade's painful past meeting his present when Mrs Deji recognises him",
+   "C": "a quarrel between Simi and Uncle Deji",
+   "D": "a disagreement among the surgical team"
+  },
+  "answer": "B",
+  "explanation": "When Mrs Deji recognises Ade as her surgeon, he feels that the past and present have collided.",
+  "evidence": "This time, it felt as though the past and present had collided.",
+  "novel": "Wounds to Wings",
+  "chapter": 11,
+  "chapter_title": "Collision"
+ }
+]

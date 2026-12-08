@@ -1,0 +1,101 @@
+{
+ "text": "Agbara says, I'm powerful. I can do it in two days. So he goes to the gym, and waits.",
+ "duration": 5.155,
+ "words": [
+  {
+   "word": "Agbara",
+   "start": 0.0,
+   "end": 0.43
+  },
+  {
+   "word": "says,",
+   "start": 0.476,
+   "end": 0.743
+  },
+  {
+   "word": "I'm",
+   "start": 0.778,
+   "end": 0.964
+  },
+  {
+   "word": "powerful.",
+   "start": 1.045,
+   "end": 1.66
+  },
+  {
+   "word": "I",
+   "start": 1.73,
+   "end": 1.776
+  },
+  {
+   "word": "can",
+   "start": 1.858,
+   "end": 1.997
+  },
+  {
+   "word": "do",
+   "start": 2.055,
+   "end": 2.171
+  },
+  {
+   "word": "it",
+   "start": 2.241,
+   "end": 2.334
+  },
+  {
+   "word": "in",
+   "start": 2.403,
+   "end": 2.473
+  },
+  {
+   "word": "two",
+   "start": 2.531,
+   "end": 2.694
+  },
+  {
+   "word": "days.",
+   "start": 2.763,
+   "end": 3.135
+  },
+  {
+   "word": "So",
+   "start": 3.158,
+   "end": 3.309
+  },
+  {
+   "word": "he",
+   "start": 3.39,
+   "end": 3.448
+  },
+  {
+   "word": "goes",
+   "start": 3.518,
+   "end": 3.738
+  },
+  {
+   "word": "to",
+   "start": 3.773,
+   "end": 3.855
+  },
+  {
+   "word": "the",
+   "start": 3.924,
+   "end": 4.005
+  },
+  {
+   "word": "gym,",
+   "start": 4.063,
+   "end": 4.389
+  },
+  {
+   "word": "and",
+   "start": 4.447,
+   "end": 4.609
+  },
+  {
+   "word": "waits.",
+   "start": 4.69,
+   "end": 5.155
+  }
+ ]
+}

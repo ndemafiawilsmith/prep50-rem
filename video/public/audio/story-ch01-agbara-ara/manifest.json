@@ -1,0 +1,986 @@
+[
+ {
+  "id": "s1",
+  "visual": "title",
+  "text": "Story time from JAMB's new novel, Wounds to Wings. Chapter one.",
+  "audio": "audio/story-ch01-agbara-ara/s1.mp3",
+  "duration": 3.947,
+  "words": [
+   {
+    "word": "Story",
+    "start": 0.0,
+    "end": 0.557
+   },
+   {
+    "word": "time",
+    "start": 0.639,
+    "end": 0.836
+   },
+   {
+    "word": "from",
+    "start": 0.894,
+    "end": 1.08
+   },
+   {
+    "word": "JAMB's",
+    "start": 1.161,
+    "end": 1.463
+   },
+   {
+    "word": "new",
+    "start": 1.533,
+    "end": 1.672
+   },
+   {
+    "word": "novel,",
+    "start": 1.741,
+    "end": 2.125
+   },
+   {
+    "word": "Wounds",
+    "start": 2.241,
+    "end": 2.589
+   },
+   {
+    "word": "to",
+    "start": 2.647,
+    "end": 2.752
+   },
+   {
+    "word": "Wings.",
+    "start": 2.821,
+    "end": 3.181
+   },
+   {
+    "word": "Chapter",
+    "start": 3.251,
+    "end": 3.611
+   },
+   {
+    "word": "one.",
+    "start": 3.669,
+    "end": 3.947
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "visual": "setup",
+  "text": "Ade's dad tells a story. Two men, Agbara and Ara, must move ten blocks in ten days.",
+  "audio": "audio/story-ch01-agbara-ara/s2.mp3",
+  "duration": 6.13,
+  "words": [
+   {
+    "word": "Ade's",
+    "start": 0.0,
+    "end": 0.383
+   },
+   {
+    "word": "dad",
+    "start": 0.476,
+    "end": 0.673
+   },
+   {
+    "word": "tells",
+    "start": 0.708,
+    "end": 0.975
+   },
+   {
+    "word": "a",
+    "start": 1.033,
+    "end": 1.057
+   },
+   {
+    "word": "story.",
+    "start": 1.115,
+    "end": 1.579
+   },
+   {
+    "word": "Two",
+    "start": 1.962,
+    "end": 2.159
+   },
+   {
+    "word": "men,",
+    "start": 2.241,
+    "end": 2.543
+   },
+   {
+    "word": "Agbara",
+    "start": 2.612,
+    "end": 3.181
+   },
+   {
+    "word": "and",
+    "start": 3.251,
+    "end": 3.39
+   },
+   {
+    "word": "Ara,",
+    "start": 3.506,
+    "end": 3.924
+   },
+   {
+    "word": "must",
+    "start": 3.982,
+    "end": 4.191
+   },
+   {
+    "word": "move",
+    "start": 4.272,
+    "end": 4.528
+   },
+   {
+    "word": "ten",
+    "start": 4.574,
+    "end": 4.783
+   },
+   {
+    "word": "blocks",
+    "start": 4.853,
+    "end": 5.155
+   },
+   {
+    "word": "in",
+    "start": 5.201,
+    "end": 5.341
+   },
+   {
+    "word": "ten",
+    "start": 5.399,
+    "end": 5.619
+   },
+   {
+    "word": "days.",
+    "start": 5.7,
+    "end": 6.13
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "visual": "agbara",
+  "text": "Agbara says, I'm powerful. I can do it in two days. So he goes to the gym, and waits.",
+  "audio": "audio/story-ch01-agbara-ara/s3.mp3",
+  "duration": 5.155,
+  "words": [
+   {
+    "word": "Agbara",
+    "start": 0.0,
+    "end": 0.43
+   },
+   {
+    "word": "says,",
+    "start": 0.476,
+    "end": 0.743
+   },
+   {
+    "word": "I'm",
+    "start": 0.778,
+    "end": 0.964
+   },
+   {
+    "word": "powerful.",
+    "start": 1.045,
+    "end": 1.66
+   },
+   {
+    "word": "I",
+    "start": 1.73,
+    "end": 1.776
+   },
+   {
+    "word": "can",
+    "start": 1.858,
+    "end": 1.997
+   },
+   {
+    "word": "do",
+    "start": 2.055,
+    "end": 2.171
+   },
+   {
+    "word": "it",
+    "start": 2.241,
+    "end": 2.334
+   },
+   {
+    "word": "in",
+    "start": 2.403,
+    "end": 2.473
+   },
+   {
+    "word": "two",
+    "start": 2.531,
+    "end": 2.694
+   },
+   {
+    "word": "days.",
+    "start": 2.763,
+    "end": 3.135
+   },
+   {
+    "word": "So",
+    "start": 3.158,
+    "end": 3.309
+   },
+   {
+    "word": "he",
+    "start": 3.39,
+    "end": 3.448
+   },
+   {
+    "word": "goes",
+    "start": 3.518,
+    "end": 3.738
+   },
+   {
+    "word": "to",
+    "start": 3.773,
+    "end": 3.855
+   },
+   {
+    "word": "the",
+    "start": 3.924,
+    "end": 4.005
+   },
+   {
+    "word": "gym,",
+    "start": 4.063,
+    "end": 4.389
+   },
+   {
+    "word": "and",
+    "start": 4.447,
+    "end": 4.609
+   },
+   {
+    "word": "waits.",
+    "start": 4.69,
+    "end": 5.155
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "visual": "ara",
+  "text": "Ara says, I'm disciplined. One block. Every single day.",
+  "audio": "audio/story-ch01-agbara-ara/s4.mp3",
+  "duration": 3.158,
+  "words": [
+   {
+    "word": "Ara",
+    "start": 0.0,
+    "end": 0.279
+   },
+   {
+    "word": "says,",
+    "start": 0.348,
+    "end": 0.766
+   },
+   {
+    "word": "I'm",
+    "start": 0.789,
+    "end": 0.952
+   },
+   {
+    "word": "disciplined.",
+    "start": 1.01,
+    "end": 1.579
+   },
+   {
+    "word": "One",
+    "start": 1.649,
+    "end": 1.858
+   },
+   {
+    "word": "block.",
+    "start": 1.892,
+    "end": 2.218
+   },
+   {
+    "word": "Every",
+    "start": 2.252,
+    "end": 2.508
+   },
+   {
+    "word": "single",
+    "start": 2.543,
+    "end": 2.81
+   },
+   {
+    "word": "day.",
+    "start": 2.856,
+    "end": 3.158
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "visual": "day9",
+  "text": "On day nine, Agbara finally starts, carrying five blocks at once. On day ten, he grabs the last five, but halfway there, his strength fails him.",
+  "audio": "audio/story-ch01-agbara-ara/s5.mp3",
+  "duration": 8.731,
+  "words": [
+   {
+    "word": "On",
+    "start": 0.0,
+    "end": 0.197
+   },
+   {
+    "word": "day",
+    "start": 0.255,
+    "end": 0.418
+   },
+   {
+    "word": "nine,",
+    "start": 0.511,
+    "end": 0.778
+   },
+   {
+    "word": "Agbara",
+    "start": 0.813,
+    "end": 1.312
+   },
+   {
+    "word": "finally",
+    "start": 1.405,
+    "end": 1.834
+   },
+   {
+    "word": "starts,",
+    "start": 1.892,
+    "end": 2.252
+   },
+   {
+    "word": "carrying",
+    "start": 2.299,
+    "end": 2.694
+   },
+   {
+    "word": "five",
+    "start": 2.775,
+    "end": 3.065
+   },
+   {
+    "word": "blocks",
+    "start": 3.1,
+    "end": 3.402
+   },
+   {
+    "word": "at",
+    "start": 3.448,
+    "end": 3.576
+   },
+   {
+    "word": "once.",
+    "start": 3.692,
+    "end": 4.052
+   },
+   {
+    "word": "On",
+    "start": 4.122,
+    "end": 4.296
+   },
+   {
+    "word": "day",
+    "start": 4.354,
+    "end": 4.493
+   },
+   {
+    "word": "ten,",
+    "start": 4.609,
+    "end": 4.899
+   },
+   {
+    "word": "he",
+    "start": 4.934,
+    "end": 5.016
+   },
+   {
+    "word": "grabs",
+    "start": 5.085,
+    "end": 5.41
+   },
+   {
+    "word": "the",
+    "start": 5.457,
+    "end": 5.55
+   },
+   {
+    "word": "last",
+    "start": 5.608,
+    "end": 5.84
+   },
+   {
+    "word": "five,",
+    "start": 5.921,
+    "end": 6.246
+   },
+   {
+    "word": "but",
+    "start": 6.281,
+    "end": 6.49
+   },
+   {
+    "word": "halfway",
+    "start": 6.56,
+    "end": 7.012
+   },
+   {
+    "word": "there,",
+    "start": 7.07,
+    "end": 7.303
+   },
+   {
+    "word": "his",
+    "start": 7.349,
+    "end": 7.488
+   },
+   {
+    "word": "strength",
+    "start": 7.546,
+    "end": 8.022
+   },
+   {
+    "word": "fails",
+    "start": 8.092,
+    "end": 8.406
+   },
+   {
+    "word": "him.",
+    "start": 8.475,
+    "end": 8.731
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "visual": "reward",
+  "text": "Ara finishes on time and gets paid. By the time Agbara arrives, the consultant has already left.",
+  "audio": "audio/story-ch01-agbara-ara/s6.mp3",
+  "duration": 5.48,
+  "words": [
+   {
+    "word": "Ara",
+    "start": 0.0,
+    "end": 0.325
+   },
+   {
+    "word": "finishes",
+    "start": 0.383,
+    "end": 0.859
+   },
+   {
+    "word": "on",
+    "start": 0.975,
+    "end": 1.138
+   },
+   {
+    "word": "time",
+    "start": 1.207,
+    "end": 1.486
+   },
+   {
+    "word": "and",
+    "start": 1.533,
+    "end": 1.66
+   },
+   {
+    "word": "gets",
+    "start": 1.753,
+    "end": 1.962
+   },
+   {
+    "word": "paid.",
+    "start": 2.043,
+    "end": 2.287
+   },
+   {
+    "word": "By",
+    "start": 2.357,
+    "end": 2.485
+   },
+   {
+    "word": "the",
+    "start": 2.531,
+    "end": 2.601
+   },
+   {
+    "word": "time",
+    "start": 2.647,
+    "end": 2.879
+   },
+   {
+    "word": "Agbara",
+    "start": 2.926,
+    "end": 3.344
+   },
+   {
+    "word": "arrives,",
+    "start": 3.39,
+    "end": 3.82
+   },
+   {
+    "word": "the",
+    "start": 3.855,
+    "end": 3.959
+   },
+   {
+    "word": "consultant",
+    "start": 4.017,
+    "end": 4.563
+   },
+   {
+    "word": "has",
+    "start": 4.609,
+    "end": 4.725
+   },
+   {
+    "word": "already",
+    "start": 4.783,
+    "end": 5.132
+   },
+   {
+    "word": "left.",
+    "start": 5.178,
+    "end": 5.48
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "visual": "twist",
+  "text": "Then another contractor offers double pay to move just two blocks. Kind Ara lets Agbara take it, but Agbara is too tired. So Ara does it.",
+  "audio": "audio/story-ch01-agbara-ara/s7.mp3",
+  "duration": 8.731,
+  "words": [
+   {
+    "word": "Then",
+    "start": 0.0,
+    "end": 0.244
+   },
+   {
+    "word": "another",
+    "start": 0.313,
+    "end": 0.65
+   },
+   {
+    "word": "contractor",
+    "start": 0.708,
+    "end": 1.289
+   },
+   {
+    "word": "offers",
+    "start": 1.405,
+    "end": 1.8
+   },
+   {
+    "word": "double",
+    "start": 1.892,
+    "end": 2.218
+   },
+   {
+    "word": "pay",
+    "start": 2.276,
+    "end": 2.519
+   },
+   {
+    "word": "to",
+    "start": 2.635,
+    "end": 2.763
+   },
+   {
+    "word": "move",
+    "start": 2.856,
+    "end": 3.181
+   },
+   {
+    "word": "just",
+    "start": 3.251,
+    "end": 3.518
+   },
+   {
+    "word": "two",
+    "start": 3.576,
+    "end": 3.773
+   },
+   {
+    "word": "blocks.",
+    "start": 3.843,
+    "end": 4.331
+   },
+   {
+    "word": "Kind",
+    "start": 4.365,
+    "end": 4.644
+   },
+   {
+    "word": "Ara",
+    "start": 4.714,
+    "end": 4.865
+   },
+   {
+    "word": "lets",
+    "start": 4.957,
+    "end": 5.155
+   },
+   {
+    "word": "Agbara",
+    "start": 5.213,
+    "end": 5.619
+   },
+   {
+    "word": "take",
+    "start": 5.689,
+    "end": 5.944
+   },
+   {
+    "word": "it,",
+    "start": 5.991,
+    "end": 6.153
+   },
+   {
+    "word": "but",
+    "start": 6.2,
+    "end": 6.385
+   },
+   {
+    "word": "Agbara",
+    "start": 6.455,
+    "end": 6.803
+   },
+   {
+    "word": "is",
+    "start": 6.838,
+    "end": 6.943
+   },
+   {
+    "word": "too",
+    "start": 7.012,
+    "end": 7.175
+   },
+   {
+    "word": "tired.",
+    "start": 7.245,
+    "end": 7.663
+   },
+   {
+    "word": "So",
+    "start": 7.709,
+    "end": 7.906
+   },
+   {
+    "word": "Ara",
+    "start": 7.988,
+    "end": 8.208
+   },
+   {
+    "word": "does",
+    "start": 8.278,
+    "end": 8.44
+   },
+   {
+    "word": "it.",
+    "start": 8.499,
+    "end": 8.731
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "visual": "lesson",
+  "text": "The lesson? Hard work is doing the right thing, at the right time.",
+  "audio": "audio/story-ch01-agbara-ara/s8.mp3",
+  "duration": 3.204,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.151
+   },
+   {
+    "word": "lesson?",
+    "start": 0.209,
+    "end": 0.615
+   },
+   {
+    "word": "Hard",
+    "start": 0.673,
+    "end": 0.894
+   },
+   {
+    "word": "work",
+    "start": 0.952,
+    "end": 1.184
+   },
+   {
+    "word": "is",
+    "start": 1.265,
+    "end": 1.393
+   },
+   {
+    "word": "doing",
+    "start": 1.463,
+    "end": 1.707
+   },
+   {
+    "word": "the",
+    "start": 1.765,
+    "end": 1.834
+   },
+   {
+    "word": "right",
+    "start": 1.904,
+    "end": 2.101
+   },
+   {
+    "word": "thing,",
+    "start": 2.136,
+    "end": 2.38
+   },
+   {
+    "word": "at",
+    "start": 2.403,
+    "end": 2.508
+   },
+   {
+    "word": "the",
+    "start": 2.554,
+    "end": 2.624
+   },
+   {
+    "word": "right",
+    "start": 2.682,
+    "end": 2.868
+   },
+   {
+    "word": "time.",
+    "start": 2.902,
+    "end": 3.204
+   }
+  ]
+ },
+ {
+  "id": "s9",
+  "visual": "question",
+  "text": "Now, JAMB could ask you this. In the story told by Ade's father, who moved one block each day?",
+  "audio": "audio/story-ch01-agbara-ara/s9.mp3",
+  "duration": 4.923,
+  "words": [
+   {
+    "word": "Now,",
+    "start": 0.0,
+    "end": 0.267
+   },
+   {
+    "word": "JAMB",
+    "start": 0.313,
+    "end": 0.615
+   },
+   {
+    "word": "could",
+    "start": 0.731,
+    "end": 0.929
+   },
+   {
+    "word": "ask",
+    "start": 0.987,
+    "end": 1.196
+   },
+   {
+    "word": "you",
+    "start": 1.231,
+    "end": 1.312
+   },
+   {
+    "word": "this.",
+    "start": 1.358,
+    "end": 1.567
+   },
+   {
+    "word": "In",
+    "start": 1.591,
+    "end": 1.695
+   },
+   {
+    "word": "the",
+    "start": 1.73,
+    "end": 1.8
+   },
+   {
+    "word": "story",
+    "start": 1.858,
+    "end": 2.148
+   },
+   {
+    "word": "told",
+    "start": 2.194,
+    "end": 2.415
+   },
+   {
+    "word": "by",
+    "start": 2.45,
+    "end": 2.577
+   },
+   {
+    "word": "Ade's",
+    "start": 2.659,
+    "end": 2.949
+   },
+   {
+    "word": "father,",
+    "start": 2.995,
+    "end": 3.425
+   },
+   {
+    "word": "who",
+    "start": 3.448,
+    "end": 3.553
+   },
+   {
+    "word": "moved",
+    "start": 3.622,
+    "end": 3.82
+   },
+   {
+    "word": "one",
+    "start": 3.878,
+    "end": 4.017
+   },
+   {
+    "word": "block",
+    "start": 4.04,
+    "end": 4.284
+   },
+   {
+    "word": "each",
+    "start": 4.365,
+    "end": 4.563
+   },
+   {
+    "word": "day?",
+    "start": 4.632,
+    "end": 4.923
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "visual": "answer",
+  "text": "The answer is C. Ara.",
+  "audio": "audio/story-ch01-agbara-ara/s10.mp3",
+  "duration": 1.95,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.163
+   },
+   {
+    "word": "answer",
+    "start": 0.232,
+    "end": 0.499
+   },
+   {
+    "word": "is",
+    "start": 0.569,
+    "end": 0.673
+   },
+   {
+    "word": "C.",
+    "start": 0.789,
+    "end": 1.184
+   },
+   {
+    "word": "Ara.",
+    "start": 1.335,
+    "end": 1.95
+   }
+  ]
+ },
+ {
+  "id": "s11",
+  "visual": "cta",
+  "text": "Get twenty-five practice questions for every chapter on the Prep50 app. Prep50. Leading you through!",
+  "audio": "audio/story-ch01-agbara-ara/s11.mp3",
+  "duration": 6.13,
+  "words": [
+   {
+    "word": "Get",
+    "start": 0.0,
+    "end": 0.221
+   },
+   {
+    "word": "twenty-five",
+    "start": 0.244,
+    "end": 0.917
+   },
+   {
+    "word": "practice",
+    "start": 1.033,
+    "end": 1.474
+   },
+   {
+    "word": "questions",
+    "start": 1.521,
+    "end": 1.974
+   },
+   {
+    "word": "for",
+    "start": 2.032,
+    "end": 2.171
+   },
+   {
+    "word": "every",
+    "start": 2.218,
+    "end": 2.415
+   },
+   {
+    "word": "chapter",
+    "start": 2.461,
+    "end": 2.856
+   },
+   {
+    "word": "on",
+    "start": 2.937,
+    "end": 3.077
+   },
+   {
+    "word": "the",
+    "start": 3.111,
+    "end": 3.181
+   },
+   {
+    "word": "Prep50",
+    "start": 3.251,
+    "end": 3.82
+   },
+   {
+    "word": "app.",
+    "start": 3.936,
+    "end": 4.203
+   },
+   {
+    "word": "Prep50.",
+    "start": 4.249,
+    "end": 5.062
+   },
+   {
+    "word": "Leading",
+    "start": 5.097,
+    "end": 5.41
+   },
+   {
+    "word": "you",
+    "start": 5.457,
+    "end": 5.538
+   },
+   {
+    "word": "through!",
+    "start": 5.596,
+    "end": 6.13
+   }
+  ]
+ }
+]
