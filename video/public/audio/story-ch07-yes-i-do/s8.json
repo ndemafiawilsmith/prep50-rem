@@ -1,0 +1,49 @@
+{
+ "key": [
+  "The answer is B. portable Nokia mobile phone.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 2.694,
+ "words": [
+  {
+   "word": "The",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "word": "answer",
+   "start": 0.209,
+   "end": 0.464
+  },
+  {
+   "word": "is",
+   "start": 0.522,
+   "end": 0.592
+  },
+  {
+   "word": "B.",
+   "start": 0.65,
+   "end": 0.766
+  },
+  {
+   "word": "portable",
+   "start": 0.801,
+   "end": 1.242
+  },
+  {
+   "word": "Nokia",
+   "start": 1.277,
+   "end": 1.579
+  },
+  {
+   "word": "mobile",
+   "start": 1.625,
+   "end": 1.962
+  },
+  {
+   "word": "phone.",
+   "start": 1.985,
+   "end": 2.694
+  }
+ ]
+}

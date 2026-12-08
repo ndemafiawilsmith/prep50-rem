@@ -1,0 +1,954 @@
+[
+ {
+  "id": "s1",
+  "visual": "story-hook",
+  "card": "The courtroom twist",
+  "text": "A homeless boy stood up in a courtroom and changed everything. Story time, from JAMB's new novel, Wounds to Wings.",
+  "chapter": 7,
+  "chapterTitle": "The Verdict",
+  "audio": "audio/story-ch07-yes-i-do/s1.mp3",
+  "duration": 8.545,
+  "words": [
+   {
+    "word": "A",
+    "start": 0.0,
+    "end": 0.081
+   },
+   {
+    "word": "homeless",
+    "start": 0.174,
+    "end": 0.499
+   },
+   {
+    "word": "boy",
+    "start": 0.569,
+    "end": 0.755
+   },
+   {
+    "word": "stood",
+    "start": 0.801,
+    "end": 1.022
+   },
+   {
+    "word": "up",
+    "start": 1.068,
+    "end": 1.173
+   },
+   {
+    "word": "in",
+    "start": 1.242,
+    "end": 1.312
+   },
+   {
+    "word": "a",
+    "start": 1.37,
+    "end": 1.405
+   },
+   {
+    "word": "courtroom",
+    "start": 1.474,
+    "end": 1.985
+   },
+   {
+    "word": "and",
+    "start": 2.264,
+    "end": 2.473
+   },
+   {
+    "word": "changed",
+    "start": 2.531,
+    "end": 2.926
+   },
+   {
+    "word": "everything.",
+    "start": 2.984,
+    "end": 3.622
+   },
+   {
+    "word": "Story",
+    "start": 3.866,
+    "end": 4.214
+   },
+   {
+    "word": "time,",
+    "start": 4.272,
+    "end": 4.644
+   },
+   {
+    "word": "from",
+    "start": 4.969,
+    "end": 5.143
+   },
+   {
+    "word": "JAMB's",
+    "start": 5.224,
+    "end": 5.573
+   },
+   {
+    "word": "new",
+    "start": 5.654,
+    "end": 5.77
+   },
+   {
+    "word": "novel,",
+    "start": 5.84,
+    "end": 6.455
+   },
+   {
+    "word": "Wounds",
+    "start": 6.78,
+    "end": 7.198
+   },
+   {
+    "word": "to",
+    "start": 7.268,
+    "end": 7.407
+   },
+   {
+    "word": "Wings.",
+    "start": 7.5,
+    "end": 8.545
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "visual": "beat",
+  "beat": 0,
+  "style": "card",
+  "card": "On trial for murder",
+  "text": "Mrs Bunmi is on trial for murder. The lawyers are done, and it looks like she will lose.",
+  "chapter": 7,
+  "chapterTitle": "The Verdict",
+  "audio": "audio/story-ch07-yes-i-do/s2.mp3",
+  "duration": 5.387,
+  "words": [
+   {
+    "word": "Mrs",
+    "start": 0.0,
+    "end": 0.337
+   },
+   {
+    "word": "Bunmi",
+    "start": 0.395,
+    "end": 0.685
+   },
+   {
+    "word": "is",
+    "start": 0.743,
+    "end": 0.813
+   },
+   {
+    "word": "on",
+    "start": 0.871,
+    "end": 0.94
+   },
+   {
+    "word": "trial",
+    "start": 0.998,
+    "end": 1.289
+   },
+   {
+    "word": "for",
+    "start": 1.347,
+    "end": 1.463
+   },
+   {
+    "word": "murder.",
+    "start": 1.521,
+    "end": 2.02
+   },
+   {
+    "word": "The",
+    "start": 2.345,
+    "end": 2.485
+   },
+   {
+    "word": "lawyers",
+    "start": 2.543,
+    "end": 2.879
+   },
+   {
+    "word": "are",
+    "start": 2.926,
+    "end": 3.077
+   },
+   {
+    "word": "done,",
+    "start": 3.135,
+    "end": 3.425
+   },
+   {
+    "word": "and",
+    "start": 3.448,
+    "end": 3.553
+   },
+   {
+    "word": "it",
+    "start": 3.611,
+    "end": 3.669
+   },
+   {
+    "word": "looks",
+    "start": 3.704,
+    "end": 3.878
+   },
+   {
+    "word": "like",
+    "start": 3.913,
+    "end": 4.063
+   },
+   {
+    "word": "she",
+    "start": 4.087,
+    "end": 4.18
+   },
+   {
+    "word": "will",
+    "start": 4.226,
+    "end": 4.365
+   },
+   {
+    "word": "lose.",
+    "start": 4.423,
+    "end": 5.387
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "visual": "beat",
+  "beat": 1,
+  "style": "quote",
+  "card": "Does anyone from relatives or friends have anything to say?",
+  "speaker": "The judge",
+  "text": "The judge asks, Does anyone from relatives or friends have anything to say? Across the room, Mr Dominic is trying hard to hide his smile.",
+  "chapter": 7,
+  "chapterTitle": "The Verdict",
+  "audio": "audio/story-ch07-yes-i-do/s3.mp3",
+  "duration": 8.591,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.186
+   },
+   {
+    "word": "judge",
+    "start": 0.244,
+    "end": 0.464
+   },
+   {
+    "word": "asks,",
+    "start": 0.511,
+    "end": 1.057
+   },
+   {
+    "word": "Does",
+    "start": 1.265,
+    "end": 1.474
+   },
+   {
+    "word": "anyone",
+    "start": 1.521,
+    "end": 1.869
+   },
+   {
+    "word": "from",
+    "start": 1.904,
+    "end": 2.067
+   },
+   {
+    "word": "relatives",
+    "start": 2.125,
+    "end": 2.566
+   },
+   {
+    "word": "or",
+    "start": 2.612,
+    "end": 2.682
+   },
+   {
+    "word": "friends",
+    "start": 2.752,
+    "end": 3.088
+   },
+   {
+    "word": "have",
+    "start": 3.262,
+    "end": 3.471
+   },
+   {
+    "word": "anything",
+    "start": 3.506,
+    "end": 3.831
+   },
+   {
+    "word": "to",
+    "start": 3.889,
+    "end": 3.947
+   },
+   {
+    "word": "say?",
+    "start": 4.017,
+    "end": 4.377
+   },
+   {
+    "word": "Across",
+    "start": 4.702,
+    "end": 5.074
+   },
+   {
+    "word": "the",
+    "start": 5.108,
+    "end": 5.178
+   },
+   {
+    "word": "room,",
+    "start": 5.236,
+    "end": 5.596
+   },
+   {
+    "word": "Mr",
+    "start": 5.77,
+    "end": 6.026
+   },
+   {
+    "word": "Dominic",
+    "start": 6.072,
+    "end": 6.478
+   },
+   {
+    "word": "is",
+    "start": 6.536,
+    "end": 6.618
+   },
+   {
+    "word": "trying",
+    "start": 6.664,
+    "end": 6.92
+   },
+   {
+    "word": "hard",
+    "start": 7.001,
+    "end": 7.198
+   },
+   {
+    "word": "to",
+    "start": 7.233,
+    "end": 7.291
+   },
+   {
+    "word": "hide",
+    "start": 7.372,
+    "end": 7.581
+   },
+   {
+    "word": "his",
+    "start": 7.616,
+    "end": 7.732
+   },
+   {
+    "word": "smile.",
+    "start": 7.755,
+    "end": 8.591
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "visual": "beat",
+  "beat": 2,
+  "style": "stamp",
+  "card": "YES, I DO!",
+  "text": "Then Ade springs up. Yes, I do! Every head turns. Who is he?",
+  "chapter": 7,
+  "chapterTitle": "The Verdict",
+  "audio": "audio/story-ch07-yes-i-do/s4.mp3",
+  "duration": 4.412,
+  "words": [
+   {
+    "word": "Then",
+    "start": 0.0,
+    "end": 0.29
+   },
+   {
+    "word": "Ade",
+    "start": 0.372,
+    "end": 0.65
+   },
+   {
+    "word": "springs",
+    "start": 0.673,
+    "end": 1.022
+   },
+   {
+    "word": "up.",
+    "start": 1.08,
+    "end": 1.382
+   },
+   {
+    "word": "Yes,",
+    "start": 1.416,
+    "end": 1.683
+   },
+   {
+    "word": "I",
+    "start": 1.73,
+    "end": 1.776
+   },
+   {
+    "word": "do!",
+    "start": 1.892,
+    "end": 2.218
+   },
+   {
+    "word": "Every",
+    "start": 2.426,
+    "end": 2.717
+   },
+   {
+    "word": "head",
+    "start": 2.763,
+    "end": 2.926
+   },
+   {
+    "word": "turns.",
+    "start": 2.972,
+    "end": 3.367
+   },
+   {
+    "word": "Who",
+    "start": 3.39,
+    "end": 3.541
+   },
+   {
+    "word": "is",
+    "start": 3.622,
+    "end": 3.715
+   },
+   {
+    "word": "he?",
+    "start": 3.785,
+    "end": 4.412
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "visual": "beat",
+  "beat": 3,
+  "style": "quote",
+  "card": "Your Honour, Mrs Bunmi Akintunde is innocent.",
+  "speaker": "Ade",
+  "text": "Your Honour, Mrs Bunmi Akintunde is innocent. He takes the oath, and the bailiff plays his voice recording, Mr Dominic's own words, caught on the night Ade slept at the hotel gate.",
+  "chapter": 7,
+  "chapterTitle": "The Verdict",
+  "audio": "audio/story-ch07-yes-i-do/s5.mp3",
+  "duration": 12.26,
+  "words": [
+   {
+    "word": "Your",
+    "start": 0.0,
+    "end": 0.232
+   },
+   {
+    "word": "Honour,",
+    "start": 0.279,
+    "end": 0.766
+   },
+   {
+    "word": "Mrs",
+    "start": 1.01,
+    "end": 1.289
+   },
+   {
+    "word": "Bunmi",
+    "start": 1.37,
+    "end": 1.672
+   },
+   {
+    "word": "Akintunde",
+    "start": 1.73,
+    "end": 2.357
+   },
+   {
+    "word": "is",
+    "start": 2.682,
+    "end": 2.879
+   },
+   {
+    "word": "innocent.",
+    "start": 2.949,
+    "end": 3.646
+   },
+   {
+    "word": "He",
+    "start": 3.971,
+    "end": 4.098
+   },
+   {
+    "word": "takes",
+    "start": 4.156,
+    "end": 4.377
+   },
+   {
+    "word": "the",
+    "start": 4.412,
+    "end": 4.505
+   },
+   {
+    "word": "oath,",
+    "start": 4.586,
+    "end": 4.946
+   },
+   {
+    "word": "and",
+    "start": 5.19,
+    "end": 5.352
+   },
+   {
+    "word": "the",
+    "start": 5.399,
+    "end": 5.468
+   },
+   {
+    "word": "bailiff",
+    "start": 5.538,
+    "end": 5.863
+   },
+   {
+    "word": "plays",
+    "start": 5.909,
+    "end": 6.142
+   },
+   {
+    "word": "his",
+    "start": 6.2,
+    "end": 6.316
+   },
+   {
+    "word": "voice",
+    "start": 6.374,
+    "end": 6.606
+   },
+   {
+    "word": "recording,",
+    "start": 6.641,
+    "end": 7.326
+   },
+   {
+    "word": "Mr",
+    "start": 7.605,
+    "end": 7.895
+   },
+   {
+    "word": "Dominic's",
+    "start": 7.941,
+    "end": 8.394
+   },
+   {
+    "word": "own",
+    "start": 8.452,
+    "end": 8.603
+   },
+   {
+    "word": "words,",
+    "start": 8.661,
+    "end": 9.183
+   },
+   {
+    "word": "caught",
+    "start": 9.462,
+    "end": 9.659
+   },
+   {
+    "word": "on",
+    "start": 9.718,
+    "end": 9.787
+   },
+   {
+    "word": "the",
+    "start": 9.822,
+    "end": 9.903
+   },
+   {
+    "word": "night",
+    "start": 9.973,
+    "end": 10.17
+   },
+   {
+    "word": "Ade",
+    "start": 10.24,
+    "end": 10.484
+   },
+   {
+    "word": "slept",
+    "start": 10.519,
+    "end": 10.82
+   },
+   {
+    "word": "at",
+    "start": 10.867,
+    "end": 10.948
+   },
+   {
+    "word": "the",
+    "start": 10.983,
+    "end": 11.053
+   },
+   {
+    "word": "hotel",
+    "start": 11.111,
+    "end": 11.389
+   },
+   {
+    "word": "gate.",
+    "start": 11.471,
+    "end": 12.26
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "visual": "beat",
+  "beat": 4,
+  "style": "big",
+  "card": "VICTORY!",
+  "text": "The room explodes. Mr Dominic clenches his fist in shame. The gavel falls. Victory, at last.",
+  "chapter": 7,
+  "chapterTitle": "The Verdict",
+  "audio": "audio/story-ch07-yes-i-do/s6.mp3",
+  "duration": 7.988,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.174
+   },
+   {
+    "word": "room",
+    "start": 0.244,
+    "end": 0.43
+   },
+   {
+    "word": "explodes.",
+    "start": 0.522,
+    "end": 1.347
+   },
+   {
+    "word": "Mr",
+    "start": 1.672,
+    "end": 1.916
+   },
+   {
+    "word": "Dominic",
+    "start": 1.962,
+    "end": 2.38
+   },
+   {
+    "word": "clenches",
+    "start": 2.496,
+    "end": 2.984
+   },
+   {
+    "word": "his",
+    "start": 3.053,
+    "end": 3.181
+   },
+   {
+    "word": "fist",
+    "start": 3.239,
+    "end": 3.518
+   },
+   {
+    "word": "in",
+    "start": 3.564,
+    "end": 3.657
+   },
+   {
+    "word": "shame.",
+    "start": 3.727,
+    "end": 4.168
+   },
+   {
+    "word": "The",
+    "start": 4.412,
+    "end": 4.528
+   },
+   {
+    "word": "gavel",
+    "start": 4.598,
+    "end": 4.888
+   },
+   {
+    "word": "falls.",
+    "start": 4.957,
+    "end": 5.468
+   },
+   {
+    "word": "Victory,",
+    "start": 5.909,
+    "end": 6.56
+   },
+   {
+    "word": "at",
+    "start": 6.803,
+    "end": 6.943
+   },
+   {
+    "word": "last.",
+    "start": 7.024,
+    "end": 7.988
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "visual": "quiz-q",
+  "quiz": {
+   "question": "Ade's recording of Mr Dominic's conversation was on his ...",
+   "options": {
+    "A": "laptop",
+    "B": "portable Nokia mobile phone",
+    "C": "tape recorder",
+    "D": "Mr Nagoma's phone"
+   },
+   "answer": "B"
+  },
+  "chapter": 7,
+  "chapterTitle": "The Verdict",
+  "text": "Now, JAMB could ask you this. Ade's recording of Mr Dominic's conversation was on his what?",
+  "audio": "audio/story-ch07-yes-i-do/s7.mp3",
+  "duration": 6.13,
+  "words": [
+   {
+    "word": "Now,",
+    "start": 0.0,
+    "end": 0.186
+   },
+   {
+    "word": "JAMB",
+    "start": 0.221,
+    "end": 0.406
+   },
+   {
+    "word": "could",
+    "start": 0.43,
+    "end": 0.58
+   },
+   {
+    "word": "ask",
+    "start": 0.627,
+    "end": 0.836
+   },
+   {
+    "word": "you",
+    "start": 0.882,
+    "end": 0.975
+   },
+   {
+    "word": "this.",
+    "start": 1.022,
+    "end": 1.463
+   },
+   {
+    "word": "Ade's",
+    "start": 1.707,
+    "end": 2.078
+   },
+   {
+    "word": "recording",
+    "start": 2.136,
+    "end": 2.624
+   },
+   {
+    "word": "of",
+    "start": 2.682,
+    "end": 2.752
+   },
+   {
+    "word": "Mr",
+    "start": 2.821,
+    "end": 3.077
+   },
+   {
+    "word": "Dominic's",
+    "start": 3.135,
+    "end": 3.587
+   },
+   {
+    "word": "conversation",
+    "start": 3.622,
+    "end": 4.272
+   },
+   {
+    "word": "was",
+    "start": 4.598,
+    "end": 4.783
+   },
+   {
+    "word": "on",
+    "start": 4.853,
+    "end": 4.946
+   },
+   {
+    "word": "his",
+    "start": 5.016,
+    "end": 5.178
+   },
+   {
+    "word": "what?",
+    "start": 5.329,
+    "end": 6.13
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "visual": "quiz-a",
+  "quiz": {
+   "question": "Ade's recording of Mr Dominic's conversation was on his ...",
+   "options": {
+    "A": "laptop",
+    "B": "portable Nokia mobile phone",
+    "C": "tape recorder",
+    "D": "Mr Nagoma's phone"
+   },
+   "answer": "B"
+  },
+  "chapter": 7,
+  "chapterTitle": "The Verdict",
+  "text": "The answer is B. portable Nokia mobile phone.",
+  "audio": "audio/story-ch07-yes-i-do/s8.mp3",
+  "duration": 2.694,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.151
+   },
+   {
+    "word": "answer",
+    "start": 0.209,
+    "end": 0.464
+   },
+   {
+    "word": "is",
+    "start": 0.522,
+    "end": 0.592
+   },
+   {
+    "word": "B.",
+    "start": 0.65,
+    "end": 0.766
+   },
+   {
+    "word": "portable",
+    "start": 0.801,
+    "end": 1.242
+   },
+   {
+    "word": "Nokia",
+    "start": 1.277,
+    "end": 1.579
+   },
+   {
+    "word": "mobile",
+    "start": 1.625,
+    "end": 1.962
+   },
+   {
+    "word": "phone.",
+    "start": 1.985,
+    "end": 2.694
+   }
+  ]
+ },
+ {
+  "id": "s9",
+  "visual": "cta",
+  "line1": "25 questions per chapter",
+  "line2": "Download Prep50",
+  "text": "Get twenty-five practice questions for every chapter on the Prep50 app. Prep50. Leading you through!",
+  "audio": "audio/story-ch07-yes-i-do/s9.mp3",
+  "duration": 6.594,
+  "words": [
+   {
+    "word": "Get",
+    "start": 0.0,
+    "end": 0.221
+   },
+   {
+    "word": "twenty-five",
+    "start": 0.267,
+    "end": 0.848
+   },
+   {
+    "word": "practice",
+    "start": 0.894,
+    "end": 1.289
+   },
+   {
+    "word": "questions",
+    "start": 1.324,
+    "end": 1.741
+   },
+   {
+    "word": "for",
+    "start": 1.8,
+    "end": 1.939
+   },
+   {
+    "word": "every",
+    "start": 1.997,
+    "end": 2.218
+   },
+   {
+    "word": "chapter",
+    "start": 2.264,
+    "end": 2.589
+   },
+   {
+    "word": "on",
+    "start": 2.635,
+    "end": 2.705
+   },
+   {
+    "word": "the",
+    "start": 2.74,
+    "end": 2.81
+   },
+   {
+    "word": "Prep50",
+    "start": 2.868,
+    "end": 3.413
+   },
+   {
+    "word": "app.",
+    "start": 3.529,
+    "end": 3.878
+   },
+   {
+    "word": "Prep50.",
+    "start": 4.261,
+    "end": 5.016
+   },
+   {
+    "word": "Leading",
+    "start": 5.457,
+    "end": 5.793
+   },
+   {
+    "word": "you",
+    "start": 5.851,
+    "end": 5.944
+   },
+   {
+    "word": "through!",
+    "start": 6.002,
+    "end": 6.594
+   }
+  ]
+ }
+]

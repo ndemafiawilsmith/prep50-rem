@@ -1,0 +1,89 @@
+{
+ "key": [
+  "The room explodes. Mr Dominic clenches his fist in shame. The gavel falls. Victory, at last.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 7.988,
+ "words": [
+  {
+   "word": "The",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "word": "room",
+   "start": 0.244,
+   "end": 0.43
+  },
+  {
+   "word": "explodes.",
+   "start": 0.522,
+   "end": 1.347
+  },
+  {
+   "word": "Mr",
+   "start": 1.672,
+   "end": 1.916
+  },
+  {
+   "word": "Dominic",
+   "start": 1.962,
+   "end": 2.38
+  },
+  {
+   "word": "clenches",
+   "start": 2.496,
+   "end": 2.984
+  },
+  {
+   "word": "his",
+   "start": 3.053,
+   "end": 3.181
+  },
+  {
+   "word": "fist",
+   "start": 3.239,
+   "end": 3.518
+  },
+  {
+   "word": "in",
+   "start": 3.564,
+   "end": 3.657
+  },
+  {
+   "word": "shame.",
+   "start": 3.727,
+   "end": 4.168
+  },
+  {
+   "word": "The",
+   "start": 4.412,
+   "end": 4.528
+  },
+  {
+   "word": "gavel",
+   "start": 4.598,
+   "end": 4.888
+  },
+  {
+   "word": "falls.",
+   "start": 4.957,
+   "end": 5.468
+  },
+  {
+   "word": "Victory,",
+   "start": 5.909,
+   "end": 6.56
+  },
+  {
+   "word": "at",
+   "start": 6.803,
+   "end": 6.943
+  },
+  {
+   "word": "last.",
+   "start": 7.024,
+   "end": 7.988
+  }
+ ]
+}

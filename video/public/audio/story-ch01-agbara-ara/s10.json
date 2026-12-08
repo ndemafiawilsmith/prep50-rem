@@ -1,0 +1,34 @@
+{
+ "key": [
+  "The answer is C. Ara.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 2.136,
+ "words": [
+  {
+   "word": "The",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "word": "answer",
+   "start": 0.267,
+   "end": 0.627
+  },
+  {
+   "word": "is",
+   "start": 0.697,
+   "end": 0.778
+  },
+  {
+   "word": "C.",
+   "start": 0.987,
+   "end": 1.254
+  },
+  {
+   "word": "Ara.",
+   "start": 1.289,
+   "end": 2.136
+  }
+ ]
+}

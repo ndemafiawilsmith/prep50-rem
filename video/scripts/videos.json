@@ -1,0 +1,28 @@
+{
+  "voice_id": "HxtSj8afoLyuiTlf3fcY", "voice_name": "Lumina (young Nigerian female, ElevenLabs library)",
+  "model_id": "eleven_multilingual_v2",
+  "videos": {
+    "novel-switch": [
+      {"id": "s1", "visual": "lekki", "text": "Still reading The Lekki Headmaster for JAMB?"},
+      {"id": "s2", "visual": "lekki-x", "text": "Stop. You might be preparing with the wrong book."},
+      {"id": "s3", "visual": "wings", "text": "JAMB has a new novel for the twenty twenty-seven UTME. Wounds to Wings, by Samuel Adekoya."},
+      {"id": "s4", "visual": "versus", "text": "Your Use of English novel questions will come from this book. Not Lekki Headmaster."},
+      {"id": "s5", "visual": "plot", "text": "It's the story of Ade. He scores eight A's in WAEC, and the trip to celebrate turns into the worst day of his life."},
+      {"id": "s6", "visual": "features", "text": "Don't panic. On Prep50, we're breaking down every chapter. Summaries, story time, and practice questions, set just like JAMB."},
+      {"id": "s7", "visual": "cta", "text": "Download Prep50 today. Prep50. Leading you through!"}
+    ],
+    "story-ch01-agbara-ara": [
+      {"id": "s1", "visual": "title", "text": "Story time from JAMB's new novel, Wounds to Wings. Chapter one."},
+      {"id": "s2", "visual": "setup", "text": "Ade's dad tells a story. Two men, Agbara and Ara, must move ten blocks in ten days."},
+      {"id": "s3", "visual": "agbara", "text": "Agbara says, I'm powerful. I can do it in two days. So he goes to the gym, and waits."},
+      {"id": "s4", "visual": "ara", "text": "Ara says, I'm disciplined. One block. Every single day."},
+      {"id": "s5", "visual": "day9", "text": "On day nine, Agbara finally starts, carrying five blocks at once. On day ten, he grabs the last five, but halfway there, his strength fails him."},
+      {"id": "s6", "visual": "reward", "text": "Ara finishes on time and gets paid. By the time Agbara arrives, the consultant has already left."},
+      {"id": "s7", "visual": "twist", "text": "Then another contractor offers double pay to move just two blocks. Kind Ara lets Agbara take it, but Agbara is too tired. So Ara does it."},
+      {"id": "s8", "visual": "lesson", "text": "The lesson? Hard work is doing the right thing, at the right time."},
+      {"id": "s9", "visual": "question", "text": "Now, JAMB could ask you this. In the story told by Ade's father, who moved one block each day?"},
+      {"id": "s10", "visual": "answer", "text": "The answer is C. Ara."},
+      {"id": "s11", "visual": "cta", "text": "Get twenty-five practice questions for every chapter on the Prep50 app. Prep50. Leading you through!"}
+    ]
+  }
+}

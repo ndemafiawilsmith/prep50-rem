@@ -1,0 +1,44 @@
+{
+ "key": [
+  "The answer is D. Forty-six thousand naira.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 2.461,
+ "words": [
+  {
+   "word": "The",
+   "start": 0.0,
+   "end": 0.128
+  },
+  {
+   "word": "answer",
+   "start": 0.186,
+   "end": 0.488
+  },
+  {
+   "word": "is",
+   "start": 0.546,
+   "end": 0.627
+  },
+  {
+   "word": "D.",
+   "start": 0.697,
+   "end": 0.824
+  },
+  {
+   "word": "Forty-six",
+   "start": 0.871,
+   "end": 1.324
+  },
+  {
+   "word": "thousand",
+   "start": 1.37,
+   "end": 1.73
+  },
+  {
+   "word": "naira.",
+   "start": 1.8,
+   "end": 2.461
+  }
+ ]
+}

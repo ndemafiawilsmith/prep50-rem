@@ -1,0 +1,64 @@
+{
+ "key": [
+  "Story time from JAMB's new novel, Wounds to Wings. Chapter one.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 4.598,
+ "words": [
+  {
+   "word": "Story",
+   "start": 0.0,
+   "end": 0.372
+  },
+  {
+   "word": "time",
+   "start": 0.43,
+   "end": 0.627
+  },
+  {
+   "word": "from",
+   "start": 0.65,
+   "end": 0.789
+  },
+  {
+   "word": "JAMB's",
+   "start": 0.848,
+   "end": 1.149
+  },
+  {
+   "word": "new",
+   "start": 1.184,
+   "end": 1.289
+  },
+  {
+   "word": "novel,",
+   "start": 1.335,
+   "end": 1.8
+  },
+  {
+   "word": "Wounds",
+   "start": 2.009,
+   "end": 2.322
+  },
+  {
+   "word": "to",
+   "start": 2.368,
+   "end": 2.461
+  },
+  {
+   "word": "Wings.",
+   "start": 2.531,
+   "end": 3.065
+  },
+  {
+   "word": "Chapter",
+   "start": 3.239,
+   "end": 3.599
+  },
+  {
+   "word": "one.",
+   "start": 3.68,
+   "end": 4.598
+  }
+ ]
+}

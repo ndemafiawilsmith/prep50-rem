@@ -1,0 +1,276 @@
+{
+ "_note": "Story-time videos. Each becomes: hook → beats → likely JAMB question (countdown) → answer → Prep50 outro. Beat styles: big | card | quote | stamp. Spoken text is checked against the book; quotes are verbatim.",
+ "stories": [
+  {
+   "id": "story-ch01-zoo-trip",
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "hook": "He got eight A's in WAEC. The reward trip changed his life forever.",
+   "hookCard": "8 A's in WAEC… then this happened",
+   "beats": [
+    {
+     "style": "big",
+     "card": "8 A's + 1 B",
+     "text": "Ade just smashed his WAEC. Eight A's and one B, exactly as he promised his dad."
+    },
+    {
+     "style": "card",
+     "card": "A reward trip to the zoo",
+     "text": "So Dad plans a treat. A Monday morning trip to the zoo. Dad is driving, Uncle Deji is beside him. Everybody is happy."
+    },
+    {
+     "style": "stamp",
+     "card": "SEIZURE",
+     "text": "Then, out of nowhere, Dad's eyes widen. His face goes stiff, like he wants to scream but can't. His hands start fumbling at the steering."
+    },
+    {
+     "style": "quote",
+     "card": "He's choking, please!",
+     "speaker": "Uncle Deji",
+     "text": "Uncle Deji grabs the wheel, switches seats, and races to the hospital, shouting, He's choking, please!"
+    },
+    {
+     "style": "quote",
+     "card": "Daddy, you are not dying!",
+     "speaker": "Ade",
+     "text": "Ade fights back his tears. Daddy, you are not dying! His father looks at him. He wants to speak, but no words come out. Only tears."
+    }
+   ],
+   "question": "How many A's did Ade get in his WAEC examination?",
+   "options": {
+    "A": "Nine",
+    "B": "Seven",
+    "C": "Eight",
+    "D": "Six"
+   },
+   "answer": "C",
+   "questionId": "WTW-CH01-Q01"
+  },
+  {
+   "id": "story-ch02-blind-drummer",
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "hook": "He reached out to shake the drummer's hand. Then his dad whispered the truth.",
+   "hookCard": "The drummer with a secret",
+   "beats": [
+    {
+     "style": "card",
+     "card": "The talent hunt",
+     "text": "Ade's dad takes him to a talent hunt at his company. One act steals the show. A drummer. Smooth. Calm. Stylish."
+    },
+    {
+     "style": "quote",
+     "card": "He knows not just how to beat the drum, but also when exactly to stop.",
+     "speaker": "The drummer's assistant",
+     "text": "His assistant says, He knows not just how to beat the drum, but also when exactly to stop."
+    },
+    {
+     "style": "quote",
+     "card": "He can't see that.",
+     "speaker": "The drummer's assistant",
+     "text": "As they leave, Ade stretches out his hand for a handshake. The assistant smiles, shakes his head, and says, He can't see that."
+    },
+    {
+     "style": "stamp",
+     "card": "BLIND",
+     "text": "Then Dad whispers, He is blind. Behind those dark goggles, the drummer couldn't see a thing."
+    },
+    {
+     "style": "big",
+     "card": "Dream: eye doctor",
+     "text": "He wasn't born blind. His eye illness just wasn't diagnosed early. That day, Ade's dream of becoming an eye doctor catches fire."
+    }
+   ],
+   "question": "Who said: 'He knows not just how to beat the drum, but also when exactly to stop'?",
+   "spokenQuestion": "Who said: He knows not just how to beat the drum, but also when exactly to stop?",
+   "options": {
+    "A": "Ade's father",
+    "B": "The drummer's assistant",
+    "C": "Ade",
+    "D": "The drummer himself"
+   },
+   "answer": "B",
+   "questionId": "WTW-CH02-Q03"
+  },
+  {
+   "id": "story-ch03-receipt",
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "hook": "Two months of hard work. Payday came. She handed him a receipt.",
+   "hookCard": "Payday… or not?",
+   "beats": [
+    {
+     "style": "card",
+     "card": "2 months of hard work",
+     "text": "For two months, Ade works in his aunt's drinks shop, and sells drinks on the street at night. All to buy a laptop for his graphic design training."
+    },
+    {
+     "style": "card",
+     "card": "Payday!",
+     "text": "Payday finally comes. He and his cousin Simi walk into Mrs Deji's office."
+    },
+    {
+     "style": "big",
+     "card": "N46,000",
+     "text": "She sends them to fetch a paper from her car boot, then asks Ade to read it out. Forty-six thousand naira, ma."
+    },
+    {
+     "style": "quote",
+     "card": "So, those foodstuffs, they are yours. I added to your pay and purchased them.",
+     "speaker": "Mrs Deji",
+     "text": "Then she drops it. So, those foodstuffs, they are yours. I added to your pay and purchased them."
+    },
+    {
+     "style": "stamp",
+     "card": "DREAM CRUSHED",
+     "text": "Simi gasps. What? Mummy! Ade's eyes fill with tears. He doesn't say a word. His laptop dream, crushed by cartons of noodles."
+    }
+   ],
+   "question": "What amount was written on the receipt Ade read in Mrs Deji's office?",
+   "options": {
+    "A": "Thirty thousand naira",
+    "B": "Thirty-nine thousand naira",
+    "C": "Fifty thousand naira",
+    "D": "Forty-six thousand naira"
+   },
+   "answer": "D",
+   "questionId": "WTW-CH03-Q14"
+  },
+  {
+   "id": "story-ch04-powder-in-bag",
+   "chapter": 4,
+   "chapterTitle": "Reasons and Reality",
+   "hook": "His aunt lost her necklace. Somehow, cocaine turned up in his bag.",
+   "hookCard": "Framed?",
+   "beats": [
+    {
+     "style": "card",
+     "card": "Golden necklace: MISSING",
+     "text": "Life is finally calm for Ade. Then, one Monday morning, Mrs Deji screams. Her golden necklace is missing."
+    },
+    {
+     "style": "card",
+     "card": "Bring out your bags!",
+     "text": "She searches the whole house, then orders Ade and David to bring out their bags."
+    },
+    {
+     "style": "quote",
+     "card": "I found it in your bag, Ade.",
+     "speaker": "Mrs Deji",
+     "text": "Then she shouts. White powder spills on the floor. I found it in your bag, Ade. David cries, Mom, it's cocaine!"
+    },
+    {
+     "style": "quote",
+     "card": "I don't take drugs, sir, I wasn't brought up that way.",
+     "speaker": "Ade",
+     "text": "Ade falls to his knees. I don't take drugs, sir, I wasn't brought up that way. But his uncle picks up his phone. NDLEA people would be here right away!"
+    },
+    {
+     "style": "stamp",
+     "card": "THROWN OUT",
+     "text": "Mrs Deji snatches the phone. Let's send him out instead. Ade wraps his arms around her foot and begs. She kicks his hand off. You'd better pack your loads and leave."
+    }
+   ],
+   "question": "What item did Mrs Deji claim was missing on the Monday morning?",
+   "options": {
+    "A": "Her car key",
+    "B": "Her wristwatch",
+    "C": "Her money",
+    "D": "Her golden necklace"
+   },
+   "answer": "D",
+   "questionId": "WTW-CH04-Q23"
+  },
+  {
+   "id": "story-ch05-dinner-with-a-gun",
+   "chapter": 5,
+   "chapterTitle": "Through the Milestone",
+   "hook": "His best friend saved him from the street. Then he put a gun to his head.",
+   "hookCard": "Friend or enemy?",
+   "beats": [
+    {
+     "style": "card",
+     "card": "Thrown out. Hungry. Alone.",
+     "text": "Ade has just been thrown out of his uncle's house. Dusty, hungry, nowhere to sleep. Then a Honda with tinted windows blocks his path. It's Jerry, his old school friend."
+    },
+    {
+     "style": "big",
+     "card": "A room. A shower. Spaghetti.",
+     "text": "Jerry takes him home. A room, a shower, and a plate of spaghetti. It feels like a fresh start."
+    },
+    {
+     "style": "quote",
+     "card": "You might not miss any target when you handle a gun, Ade.",
+     "speaker": "Jerry",
+     "text": "Then Jerry talks business. He reminds Ade that he always came first in throwing javelin. You might not miss any target when you handle a gun, Ade."
+    },
+    {
+     "style": "stamp",
+     "card": "A GUN",
+     "text": "Ade refuses and grabs his bag to run. Two guys block the door. Then something cold touches the back of his head."
+    },
+    {
+     "style": "quote",
+     "card": "Set him free. Let him go.",
+     "speaker": "A voice in the room",
+     "text": "Jerry just sits there, unmoved. Then a voice says, Set him free. Let him go. And Ade runs."
+    }
+   ],
+   "question": "Why did Jerry remind Ade that he always came first in throwing javelin?",
+   "options": {
+    "A": "To invite him to a sports competition",
+    "B": "To suggest he would be good with a gun",
+    "C": "To praise him for his WAEC results",
+    "D": "To ask him to coach his loyal guys"
+   },
+   "answer": "B",
+   "questionId": "WTW-CH05-Q17"
+  },
+  {
+   "id": "story-ch07-yes-i-do",
+   "chapter": 7,
+   "chapterTitle": "The Verdict",
+   "hook": "A homeless boy stood up in a courtroom and changed everything.",
+   "hookCard": "The courtroom twist",
+   "beats": [
+    {
+     "style": "card",
+     "card": "On trial for murder",
+     "text": "Mrs Bunmi is on trial for murder. The lawyers are done, and it looks like she will lose."
+    },
+    {
+     "style": "quote",
+     "card": "Does anyone from relatives or friends have anything to say?",
+     "speaker": "The judge",
+     "text": "The judge asks, Does anyone from relatives or friends have anything to say? Across the room, Mr Dominic is trying hard to hide his smile."
+    },
+    {
+     "style": "stamp",
+     "card": "YES, I DO!",
+     "text": "Then Ade springs up. Yes, I do! Every head turns. Who is he?"
+    },
+    {
+     "style": "quote",
+     "card": "Your Honour, Mrs Bunmi Akintunde is innocent.",
+     "speaker": "Ade",
+     "text": "Your Honour, Mrs Bunmi Akintunde is innocent. He takes the oath, and the bailiff plays his voice recording, Mr Dominic's own words, caught on the night Ade slept at the hotel gate."
+    },
+    {
+     "style": "big",
+     "card": "VICTORY!",
+     "text": "The room explodes. Mr Dominic clenches his fist in shame. The gavel falls. Victory, at last."
+    }
+   ],
+   "question": "Ade's recording of Mr Dominic's conversation was on his ...",
+   "spokenQuestion": "Ade's recording of Mr Dominic's conversation was on his what?",
+   "options": {
+    "A": "laptop",
+    "B": "portable Nokia mobile phone",
+    "C": "tape recorder",
+    "D": "Mr Nagoma's phone"
+   },
+   "answer": "B",
+   "questionId": "WTW-CH07-Q18"
+  }
+ ]
+}

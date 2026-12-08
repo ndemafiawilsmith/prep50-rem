@@ -1,0 +1,545 @@
+[
+ {
+  "id": "s1",
+  "visual": "lekki",
+  "text": "Still reading The Lekki Headmaster for JAMB?",
+  "audio": "audio/novel-switch/s1.mp3",
+  "duration": 2.833,
+  "words": [
+   {
+    "word": "Still",
+    "start": 0.0,
+    "end": 0.29
+   },
+   {
+    "word": "reading",
+    "start": 0.372,
+    "end": 0.673
+   },
+   {
+    "word": "The",
+    "start": 0.72,
+    "end": 0.789
+   },
+   {
+    "word": "Lekki",
+    "start": 0.859,
+    "end": 1.149
+   },
+   {
+    "word": "Headmaster",
+    "start": 1.207,
+    "end": 1.741
+   },
+   {
+    "word": "for",
+    "start": 1.788,
+    "end": 1.904
+   },
+   {
+    "word": "JAMB?",
+    "start": 1.962,
+    "end": 2.833
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "visual": "lekki-x",
+  "text": "Stop. You might be preparing with the wrong book.",
+  "audio": "audio/novel-switch/s2.mp3",
+  "duration": 3.065,
+  "words": [
+   {
+    "word": "Stop.",
+    "start": 0.0,
+    "end": 0.43
+   },
+   {
+    "word": "You",
+    "start": 0.813,
+    "end": 0.929
+   },
+   {
+    "word": "might",
+    "start": 0.987,
+    "end": 1.138
+   },
+   {
+    "word": "be",
+    "start": 1.184,
+    "end": 1.265
+   },
+   {
+    "word": "preparing",
+    "start": 1.312,
+    "end": 1.741
+   },
+   {
+    "word": "with",
+    "start": 1.788,
+    "end": 1.916
+   },
+   {
+    "word": "the",
+    "start": 1.939,
+    "end": 2.009
+   },
+   {
+    "word": "wrong",
+    "start": 2.043,
+    "end": 2.264
+   },
+   {
+    "word": "book.",
+    "start": 2.345,
+    "end": 3.065
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "visual": "wings",
+  "text": "JAMB has a new novel for the twenty twenty-seven UTME. Wounds to Wings, by Samuel Adekoya.",
+  "audio": "audio/novel-switch/s3.mp3",
+  "duration": 7.105,
+  "words": [
+   {
+    "word": "JAMB",
+    "start": 0.0,
+    "end": 0.279
+   },
+   {
+    "word": "has",
+    "start": 0.348,
+    "end": 0.499
+   },
+   {
+    "word": "a",
+    "start": 0.546,
+    "end": 0.569
+   },
+   {
+    "word": "new",
+    "start": 0.639,
+    "end": 0.789
+   },
+   {
+    "word": "novel",
+    "start": 0.848,
+    "end": 1.149
+   },
+   {
+    "word": "for",
+    "start": 1.231,
+    "end": 1.393
+   },
+   {
+    "word": "the",
+    "start": 1.44,
+    "end": 1.521
+   },
+   {
+    "word": "twenty",
+    "start": 1.556,
+    "end": 1.869
+   },
+   {
+    "word": "twenty-seven",
+    "start": 1.916,
+    "end": 2.624
+   },
+   {
+    "word": "UTME.",
+    "start": 2.717,
+    "end": 4.098
+   },
+   {
+    "word": "Wounds",
+    "start": 4.145,
+    "end": 4.4
+   },
+   {
+    "word": "to",
+    "start": 4.447,
+    "end": 4.551
+   },
+   {
+    "word": "Wings,",
+    "start": 4.621,
+    "end": 5.062
+   },
+   {
+    "word": "by",
+    "start": 5.236,
+    "end": 5.387
+   },
+   {
+    "word": "Samuel",
+    "start": 5.433,
+    "end": 5.793
+   },
+   {
+    "word": "Adekoya.",
+    "start": 5.875,
+    "end": 7.105
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "visual": "versus",
+  "text": "Your Use of English novel questions will come from this book. Not Lekki Headmaster.",
+  "audio": "audio/novel-switch/s4.mp3",
+  "duration": 4.69,
+  "words": [
+   {
+    "word": "Your",
+    "start": 0.0,
+    "end": 0.186
+   },
+   {
+    "word": "Use",
+    "start": 0.244,
+    "end": 0.418
+   },
+   {
+    "word": "of",
+    "start": 0.441,
+    "end": 0.511
+   },
+   {
+    "word": "English",
+    "start": 0.569,
+    "end": 0.813
+   },
+   {
+    "word": "novel",
+    "start": 0.871,
+    "end": 1.091
+   },
+   {
+    "word": "questions",
+    "start": 1.149,
+    "end": 1.614
+   },
+   {
+    "word": "will",
+    "start": 1.649,
+    "end": 1.788
+   },
+   {
+    "word": "come",
+    "start": 1.834,
+    "end": 1.974
+   },
+   {
+    "word": "from",
+    "start": 1.997,
+    "end": 2.136
+   },
+   {
+    "word": "this",
+    "start": 2.183,
+    "end": 2.31
+   },
+   {
+    "word": "book.",
+    "start": 2.38,
+    "end": 2.682
+   },
+   {
+    "word": "Not",
+    "start": 3.065,
+    "end": 3.262
+   },
+   {
+    "word": "Lekki",
+    "start": 3.332,
+    "end": 3.587
+   },
+   {
+    "word": "Headmaster.",
+    "start": 3.634,
+    "end": 4.69
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "visual": "plot",
+  "text": "It's the story of Ade. He scores eight A's in WAEC, and the trip to celebrate turns into the worst day of his life.",
+  "audio": "audio/novel-switch/s5.mp3",
+  "duration": 7.198,
+  "words": [
+   {
+    "word": "It's",
+    "start": 0.0,
+    "end": 0.209
+   },
+   {
+    "word": "the",
+    "start": 0.232,
+    "end": 0.302
+   },
+   {
+    "word": "story",
+    "start": 0.348,
+    "end": 0.673
+   },
+   {
+    "word": "of",
+    "start": 0.731,
+    "end": 0.789
+   },
+   {
+    "word": "Ade.",
+    "start": 0.871,
+    "end": 1.324
+   },
+   {
+    "word": "He",
+    "start": 1.649,
+    "end": 1.788
+   },
+   {
+    "word": "scores",
+    "start": 1.834,
+    "end": 2.183
+   },
+   {
+    "word": "eight",
+    "start": 2.299,
+    "end": 2.543
+   },
+   {
+    "word": "A's",
+    "start": 2.612,
+    "end": 2.821
+   },
+   {
+    "word": "in",
+    "start": 2.891,
+    "end": 2.961
+   },
+   {
+    "word": "WAEC,",
+    "start": 3.053,
+    "end": 3.796
+   },
+   {
+    "word": "and",
+    "start": 4.005,
+    "end": 4.145
+   },
+   {
+    "word": "the",
+    "start": 4.18,
+    "end": 4.249
+   },
+   {
+    "word": "trip",
+    "start": 4.284,
+    "end": 4.493
+   },
+   {
+    "word": "to",
+    "start": 4.551,
+    "end": 4.609
+   },
+   {
+    "word": "celebrate",
+    "start": 4.667,
+    "end": 5.143
+   },
+   {
+    "word": "turns",
+    "start": 5.166,
+    "end": 5.41
+   },
+   {
+    "word": "into",
+    "start": 5.445,
+    "end": 5.619
+   },
+   {
+    "word": "the",
+    "start": 5.689,
+    "end": 5.759
+   },
+   {
+    "word": "worst",
+    "start": 5.805,
+    "end": 6.037
+   },
+   {
+    "word": "day",
+    "start": 6.084,
+    "end": 6.223
+   },
+   {
+    "word": "of",
+    "start": 6.269,
+    "end": 6.316
+   },
+   {
+    "word": "his",
+    "start": 6.374,
+    "end": 6.49
+   },
+   {
+    "word": "life.",
+    "start": 6.548,
+    "end": 7.198
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "visual": "features",
+  "text": "Don't panic. On Prep50, we're breaking down every chapter. Summaries, story time, and practice questions, set just like JAMB.",
+  "audio": "audio/novel-switch/s6.mp3",
+  "duration": 8.916,
+  "words": [
+   {
+    "word": "Don't",
+    "start": 0.0,
+    "end": 0.267
+   },
+   {
+    "word": "panic.",
+    "start": 0.36,
+    "end": 0.917
+   },
+   {
+    "word": "On",
+    "start": 1.242,
+    "end": 1.428
+   },
+   {
+    "word": "Prep50,",
+    "start": 1.486,
+    "end": 2.09
+   },
+   {
+    "word": "we're",
+    "start": 2.334,
+    "end": 2.519
+   },
+   {
+    "word": "breaking",
+    "start": 2.543,
+    "end": 2.844
+   },
+   {
+    "word": "down",
+    "start": 2.902,
+    "end": 3.1
+   },
+   {
+    "word": "every",
+    "start": 3.17,
+    "end": 3.413
+   },
+   {
+    "word": "chapter.",
+    "start": 3.46,
+    "end": 4.122
+   },
+   {
+    "word": "Summaries,",
+    "start": 4.563,
+    "end": 5.248
+   },
+   {
+    "word": "story",
+    "start": 5.329,
+    "end": 5.689
+   },
+   {
+    "word": "time,",
+    "start": 5.735,
+    "end": 6.014
+   },
+   {
+    "word": "and",
+    "start": 6.037,
+    "end": 6.118
+   },
+   {
+    "word": "practice",
+    "start": 6.165,
+    "end": 6.536
+   },
+   {
+    "word": "questions,",
+    "start": 6.56,
+    "end": 7.279
+   },
+   {
+    "word": "set",
+    "start": 7.488,
+    "end": 7.709
+   },
+   {
+    "word": "just",
+    "start": 7.755,
+    "end": 7.906
+   },
+   {
+    "word": "like",
+    "start": 7.953,
+    "end": 8.127
+   },
+   {
+    "word": "JAMB.",
+    "start": 8.173,
+    "end": 8.916
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "visual": "cta",
+  "text": "Download Prep50 today. Prep50. Leading you through!",
+  "audio": "audio/novel-switch/s7.mp3",
+  "duration": 4.226,
+  "words": [
+   {
+    "word": "Download",
+    "start": 0.0,
+    "end": 0.464
+   },
+   {
+    "word": "Prep50",
+    "start": 0.522,
+    "end": 1.057
+   },
+   {
+    "word": "today.",
+    "start": 1.173,
+    "end": 1.625
+   },
+   {
+    "word": "Prep50.",
+    "start": 1.904,
+    "end": 2.705
+   },
+   {
+    "word": "Leading",
+    "start": 3.216,
+    "end": 3.506
+   },
+   {
+    "word": "you",
+    "start": 3.576,
+    "end": 3.657
+   },
+   {
+    "word": "through!",
+    "start": 3.692,
+    "end": 4.226
+   }
+  ]
+ }
+]
