@@ -11,29 +11,49 @@
     {
      "style": "big",
      "card": "8 A's + 1 B",
-     "text": "Ade just smashed his WAEC. Eight A's and one B, exactly as he promised his dad."
+     "text": "Ade just smashed his WAEC. Eight A's and one B, exactly as he promised his dad.",
+     "icon": "hundred",
+     "sfx": [
+      "reveal-shimmer"
+     ]
     },
     {
      "style": "card",
      "card": "A reward trip to the zoo",
-     "text": "So Dad plans a treat. A Monday morning trip to the zoo. Dad is driving, Uncle Deji is beside him. Everybody is happy."
+     "text": "So Dad plans a treat. A Monday morning trip to the zoo. Dad is driving, Uncle Deji is beside him. Everybody is happy.",
+     "icon": "car",
+     "sfx": [
+      "whoosh-soft"
+     ]
     },
     {
      "style": "stamp",
      "card": "SEIZURE",
-     "text": "Then, out of nowhere, Dad's eyes widen. His face goes stiff, like he wants to scream but can't. His hands start fumbling at the steering."
+     "text": "Then, out of nowhere, Dad's eyes widen. His face goes stiff, like he wants to scream but can't. His hands start fumbling at the steering.",
+     "icon": "screaming",
+     "sfx": [
+      "tyre-screech"
+     ]
     },
     {
      "style": "quote",
      "card": "He's choking, please!",
      "speaker": "Uncle Deji",
-     "text": "Uncle Deji grabs the wheel, switches seats, and races to the hospital, shouting, He's choking, please!"
+     "text": "Uncle Deji grabs the wheel, switches seats, and races to the hospital, shouting, He's choking, please!",
+     "icon": "ambulance",
+     "sfx": [
+      "heart-monitor"
+     ]
     },
     {
      "style": "quote",
      "card": "Daddy, you are not dying!",
      "speaker": "Ade",
-     "text": "Ade fights back his tears. Daddy, you are not dying! His father looks at him. He wants to speak, but no words come out. Only tears."
+     "text": "Ade fights back his tears. Daddy, you are not dying! His father looks at him. He wants to speak, but no words come out. Only tears.",
+     "icon": "crying",
+     "sfx": [
+      "heartbeat"
+     ]
     }
    ],
    "question": "How many A's did Ade get in his WAEC examination?",
@@ -44,7 +64,9 @@
     "D": "Six"
    },
    "answer": "C",
-   "questionId": "WTW-CH01-Q01"
+   "questionId": "WTW-CH01-Q01",
+   "music": "drama-tension",
+   "hookIcon": "graduation-cap"
   },
   {
    "id": "story-ch02-blind-drummer",
@@ -56,29 +78,49 @@
     {
      "style": "card",
      "card": "The talent hunt",
-     "text": "Ade's dad takes him to a talent hunt at his company. One act steals the show. A drummer. Smooth. Calm. Stylish."
+     "text": "Ade's dad takes him to a talent hunt at his company. One act steals the show. A drummer. Smooth. Calm. Stylish.",
+     "icon": "drum",
+     "sfx": [
+      "drum-roll"
+     ]
     },
     {
      "style": "quote",
      "card": "He knows not just how to beat the drum, but also when exactly to stop.",
      "speaker": "The drummer's assistant",
-     "text": "His assistant says, He knows not just how to beat the drum, but also when exactly to stop."
+     "text": "His assistant says, He knows not just how to beat the drum, but also when exactly to stop.",
+     "icon": "musical-notes",
+     "sfx": [
+      "pop"
+     ]
     },
     {
      "style": "quote",
      "card": "He can't see that.",
      "speaker": "The drummer's assistant",
-     "text": "As they leave, Ade stretches out his hand for a handshake. The assistant smiles, shakes his head, and says, He can't see that."
+     "text": "As they leave, Ade stretches out his hand for a handshake. The assistant smiles, shakes his head, and says, He can't see that.",
+     "icon": "raised-hand",
+     "sfx": [
+      "whoosh-soft"
+     ]
     },
     {
      "style": "stamp",
      "card": "BLIND",
-     "text": "Then Dad whispers, He is blind. Behind those dark goggles, the drummer couldn't see a thing."
+     "text": "Then Dad whispers, He is blind. Behind those dark goggles, the drummer couldn't see a thing.",
+     "icon": "sunglasses",
+     "sfx": [
+      "impact-hit"
+     ]
     },
     {
      "style": "big",
      "card": "Dream: eye doctor",
-     "text": "He wasn't born blind. His eye illness just wasn't diagnosed early. That day, Ade's dream of becoming an eye doctor catches fire."
+     "text": "He wasn't born blind. His eye illness just wasn't diagnosed early. That day, Ade's dream of becoming an eye doctor catches fire.",
+     "icon": "eye",
+     "sfx": [
+      "reveal-shimmer"
+     ]
     }
    ],
    "question": "Who said: 'He knows not just how to beat the drum, but also when exactly to stop'?",
@@ -90,7 +132,9 @@
     "D": "The drummer himself"
    },
    "answer": "B",
-   "questionId": "WTW-CH02-Q03"
+   "questionId": "WTW-CH02-Q03",
+   "music": "story-emotional",
+   "hookIcon": "drum"
   },
   {
    "id": "story-ch03-receipt",
@@ -102,28 +146,49 @@
     {
      "style": "card",
      "card": "2 months of hard work",
-     "text": "For two months, Ade works in his aunt's drinks shop, and sells drinks on the street at night. All to buy a laptop for his graphic design training."
+     "text": "For two months, Ade works in his aunt's drinks shop, and sells drinks on the street at night. All to buy a laptop for his graphic design training.",
+     "icon": "laptop",
+     "sfx": [
+      "whoosh-soft"
+     ]
     },
     {
      "style": "card",
      "card": "Payday!",
-     "text": "Payday finally comes. He and his cousin Simi walk into Mrs Deji's office."
+     "text": "Payday finally comes. He and his cousin Simi walk into Mrs Deji's office.",
+     "icon": "money-bag",
+     "sfx": [
+      "cash"
+     ]
     },
     {
      "style": "big",
      "card": "N46,000",
-     "text": "She sends them to fetch a paper from her car boot, then asks Ade to read it out. Forty-six thousand naira, ma."
+     "text": "She sends them to fetch a paper from her car boot, then asks Ade to read it out. Forty-six thousand naira, ma.",
+     "icon": "receipt",
+     "sfx": [
+      "paper-rustle"
+     ]
     },
     {
      "style": "quote",
      "card": "So, those foodstuffs, they are yours. I added to your pay and purchased them.",
      "speaker": "Mrs Deji",
-     "text": "Then she drops it. So, those foodstuffs, they are yours. I added to your pay and purchased them."
+     "text": "Then she drops it. So, those foodstuffs, they are yours. I added to your pay and purchased them.",
+     "icon": "noodles",
+     "sfx": [
+      "impact-hit"
+     ]
     },
     {
      "style": "stamp",
      "card": "DREAM CRUSHED",
-     "text": "Simi gasps. What? Mummy! Ade's eyes fill with tears. He doesn't say a word. His laptop dream, crushed by cartons of noodles."
+     "text": "Simi gasps. What? Mummy! Ade's eyes fill with tears. He doesn't say a word. His laptop dream, crushed by cartons of noodles.",
+     "icon": "broken-heart",
+     "sfx": [
+      "gasp",
+      "sad-piano"
+     ]
     }
    ],
    "question": "What amount was written on the receipt Ade read in Mrs Deji's office?",
@@ -134,7 +199,9 @@
     "D": "Forty-six thousand naira"
    },
    "answer": "D",
-   "questionId": "WTW-CH03-Q14"
+   "questionId": "WTW-CH03-Q14",
+   "music": "story-emotional",
+   "hookIcon": "receipt"
   },
   {
    "id": "story-ch04-powder-in-bag",
@@ -146,29 +213,49 @@
     {
      "style": "card",
      "card": "Golden necklace: MISSING",
-     "text": "Life is finally calm for Ade. Then, one Monday morning, Mrs Deji screams. Her golden necklace is missing."
+     "text": "Life is finally calm for Ade. Then, one Monday morning, Mrs Deji screams. Her golden necklace is missing.",
+     "icon": "gem",
+     "sfx": [
+      "gasp"
+     ]
     },
     {
      "style": "card",
      "card": "Bring out your bags!",
-     "text": "She searches the whole house, then orders Ade and David to bring out their bags."
+     "text": "She searches the whole house, then orders Ade and David to bring out their bags.",
+     "icon": "backpack",
+     "sfx": [
+      "whoosh-heavy"
+     ]
     },
     {
      "style": "quote",
      "card": "I found it in your bag, Ade.",
      "speaker": "Mrs Deji",
-     "text": "Then she shouts. White powder spills on the floor. I found it in your bag, Ade. David cries, Mom, it's cocaine!"
+     "text": "Then she shouts. White powder spills on the floor. I found it in your bag, Ade. David cries, Mom, it's cocaine!",
+     "icon": "warning",
+     "sfx": [
+      "impact-hit"
+     ]
     },
     {
      "style": "quote",
      "card": "I don't take drugs, sir, I wasn't brought up that way.",
      "speaker": "Ade",
-     "text": "Ade falls to his knees. I don't take drugs, sir, I wasn't brought up that way. But his uncle picks up his phone. NDLEA people would be here right away!"
+     "text": "Ade falls to his knees. I don't take drugs, sir, I wasn't brought up that way. But his uncle picks up his phone. NDLEA people would be here right away!",
+     "icon": "police-car",
+     "sfx": [
+      "phone-vibrate"
+     ]
     },
     {
      "style": "stamp",
      "card": "THROWN OUT",
-     "text": "Mrs Deji snatches the phone. Let's send him out instead. Ade wraps his arms around her foot and begs. She kicks his hand off. You'd better pack your loads and leave."
+     "text": "Mrs Deji snatches the phone. Let's send him out instead. Ade wraps his arms around her foot and begs. She kicks his hand off. You'd better pack your loads and leave.",
+     "icon": "door",
+     "sfx": [
+      "door-slam"
+     ]
     }
    ],
    "question": "What item did Mrs Deji claim was missing on the Monday morning?",
@@ -179,7 +266,9 @@
     "D": "Her golden necklace"
    },
    "answer": "D",
-   "questionId": "WTW-CH04-Q23"
+   "questionId": "WTW-CH04-Q23",
+   "music": "drama-tension",
+   "hookIcon": "detective"
   },
   {
    "id": "story-ch05-dinner-with-a-gun",
@@ -191,29 +280,49 @@
     {
      "style": "card",
      "card": "Thrown out. Hungry. Alone.",
-     "text": "Ade has just been thrown out of his uncle's house. Dusty, hungry, nowhere to sleep. Then a Honda with tinted windows blocks his path. It's Jerry, his old school friend."
+     "text": "Ade has just been thrown out of his uncle's house. Dusty, hungry, nowhere to sleep. Then a Honda with tinted windows blocks his path. It's Jerry, his old school friend.",
+     "icon": "car",
+     "sfx": [
+      "tyre-screech"
+     ]
     },
     {
      "style": "big",
      "card": "A room. A shower. Spaghetti.",
-     "text": "Jerry takes him home. A room, a shower, and a plate of spaghetti. It feels like a fresh start."
+     "text": "Jerry takes him home. A room, a shower, and a plate of spaghetti. It feels like a fresh start.",
+     "icon": "spaghetti",
+     "sfx": [
+      "pop"
+     ]
     },
     {
      "style": "quote",
      "card": "You might not miss any target when you handle a gun, Ade.",
      "speaker": "Jerry",
-     "text": "Then Jerry talks business. He reminds Ade that he always came first in throwing javelin. You might not miss any target when you handle a gun, Ade."
+     "text": "Then Jerry talks business. He reminds Ade that he always came first in throwing javelin. You might not miss any target when you handle a gun, Ade.",
+     "icon": "target",
+     "sfx": [
+      "heartbeat"
+     ]
     },
     {
      "style": "stamp",
      "card": "A GUN",
-     "text": "Ade refuses and grabs his bag to run. Two guys block the door. Then something cold touches the back of his head."
+     "text": "Ade refuses and grabs his bag to run. Two guys block the door. Then something cold touches the back of his head.",
+     "icon": "skull",
+     "sfx": [
+      "impact-hit"
+     ]
     },
     {
      "style": "quote",
      "card": "Set him free. Let him go.",
      "speaker": "A voice in the room",
-     "text": "Jerry just sits there, unmoved. Then a voice says, Set him free. Let him go. And Ade runs."
+     "text": "Jerry just sits there, unmoved. Then a voice says, Set him free. Let him go. And Ade runs.",
+     "icon": "door",
+     "sfx": [
+      "whoosh-heavy"
+     ]
     }
    ],
    "question": "Why did Jerry remind Ade that he always came first in throwing javelin?",
@@ -224,7 +333,9 @@
     "D": "To ask him to coach his loyal guys"
    },
    "answer": "B",
-   "questionId": "WTW-CH05-Q17"
+   "questionId": "WTW-CH05-Q17",
+   "music": "drama-tension",
+   "hookIcon": "eyes"
   },
   {
    "id": "story-ch07-yes-i-do",
@@ -236,29 +347,50 @@
     {
      "style": "card",
      "card": "On trial for murder",
-     "text": "Mrs Bunmi is on trial for murder. The lawyers are done, and it looks like she will lose."
+     "text": "Mrs Bunmi is on trial for murder. The lawyers are done, and it looks like she will lose.",
+     "icon": "judge",
+     "sfx": [
+      "gavel"
+     ]
     },
     {
      "style": "quote",
      "card": "Does anyone from relatives or friends have anything to say?",
      "speaker": "The judge",
-     "text": "The judge asks, Does anyone from relatives or friends have anything to say? Across the room, Mr Dominic is trying hard to hide his smile."
+     "text": "The judge asks, Does anyone from relatives or friends have anything to say? Across the room, Mr Dominic is trying hard to hide his smile.",
+     "icon": "courthouse",
+     "sfx": [
+      "courtroom-murmur"
+     ]
     },
     {
      "style": "stamp",
      "card": "YES, I DO!",
-     "text": "Then Ade springs up. Yes, I do! Every head turns. Who is he?"
+     "text": "Then Ade springs up. Yes, I do! Every head turns. Who is he?",
+     "icon": "raised-hand",
+     "sfx": [
+      "impact-hit"
+     ]
     },
     {
      "style": "quote",
      "card": "Your Honour, Mrs Bunmi Akintunde is innocent.",
      "speaker": "Ade",
-     "text": "Your Honour, Mrs Bunmi Akintunde is innocent. He takes the oath, and the bailiff plays his voice recording, Mr Dominic's own words, caught on the night Ade slept at the hotel gate."
+     "text": "Your Honour, Mrs Bunmi Akintunde is innocent. He takes the oath, and the bailiff plays his voice recording, Mr Dominic's own words, caught on the night Ade slept at the hotel gate.",
+     "icon": "studio-mic",
+     "sfx": [
+      "whoosh-soft"
+     ]
     },
     {
      "style": "big",
      "card": "VICTORY!",
-     "text": "The room explodes. Mr Dominic clenches his fist in shame. The gavel falls. Victory, at last."
+     "text": "The room explodes. Mr Dominic clenches his fist in shame. The gavel falls. Victory, at last.",
+     "icon": "trophy",
+     "sfx": [
+      "gavel",
+      "crowd-ooh"
+     ]
     }
    ],
    "question": "Ade's recording of Mr Dominic's conversation was on his ...",
@@ -270,7 +402,9 @@
     "D": "Mr Nagoma's phone"
    },
    "answer": "B",
-   "questionId": "WTW-CH07-Q18"
+   "questionId": "WTW-CH07-Q18",
+   "music": "drama-tension",
+   "hookIcon": "balance-scale"
   }
  ]
 }

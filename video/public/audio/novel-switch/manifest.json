@@ -3,6 +3,11 @@
   "id": "s1",
   "visual": "lekki",
   "text": "Still reading The Lekki Headmaster for JAMB?",
+  "sfx": [
+   "whoosh-heavy"
+  ],
+  "icon": "warning",
+  "music": "hype-afrobeats",
   "audio": "audio/novel-switch/s1.mp3",
   "duration": 2.833,
   "words": [
@@ -47,6 +52,9 @@
   "id": "s2",
   "visual": "lekki-x",
   "text": "Stop. You might be preparing with the wrong book.",
+  "sfx": [
+   "rm-record-scratch"
+  ],
   "audio": "audio/novel-switch/s2.mp3",
   "duration": 3.065,
   "words": [
@@ -101,6 +109,9 @@
   "id": "s3",
   "visual": "wings",
   "text": "JAMB has a new novel for the twenty twenty-seven UTME. Wounds to Wings, by Samuel Adekoya.",
+  "sfx": [
+   "reveal-shimmer"
+  ],
   "audio": "audio/novel-switch/s3.mp3",
   "duration": 7.105,
   "words": [
@@ -190,6 +201,9 @@
   "id": "s4",
   "visual": "versus",
   "text": "Your Use of English novel questions will come from this book. Not Lekki Headmaster.",
+  "sfx": [
+   "whoosh-soft"
+  ],
   "audio": "audio/novel-switch/s4.mp3",
   "duration": 4.69,
   "words": [
@@ -269,6 +283,10 @@
   "id": "s5",
   "visual": "plot",
   "text": "It's the story of Ade. He scores eight A's in WAEC, and the trip to celebrate turns into the worst day of his life.",
+  "sfx": [
+   "impact-hit"
+  ],
+  "icon": "graduation-cap",
   "audio": "audio/novel-switch/s5.mp3",
   "duration": 7.198,
   "words": [
@@ -398,6 +416,9 @@
   "id": "s6",
   "visual": "features",
   "text": "Don't panic. On Prep50, we're breaking down every chapter. Summaries, story time, and practice questions, set just like JAMB.",
+  "sfx": [
+   "swoosh-up"
+  ],
   "audio": "audio/novel-switch/s6.mp3",
   "duration": 8.916,
   "words": [
@@ -502,6 +523,7 @@
   "id": "s7",
   "visual": "cta",
   "text": "Download Prep50 today. Prep50. Leading you through!",
+  "sfx": [],
   "audio": "audio/novel-switch/s7.mp3",
   "duration": 4.226,
   "words": [

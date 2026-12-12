@@ -17,6 +17,9 @@ export type Scene = {
 	line1?: string;
 	line2?: string;
 	quiz?: {question: string; options: Record<string, string>; answer: string};
+	icon?: string;
+	sfx?: string[];
+	music?: string;
 };
 
 // Extra seconds held after a scene's voiceover ends (e.g. quiz countdown).

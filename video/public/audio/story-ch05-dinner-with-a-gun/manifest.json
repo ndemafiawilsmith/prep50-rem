@@ -3,6 +3,11 @@
   "id": "s1",
   "visual": "story-hook",
   "card": "Friend or enemy?",
+  "music": "drama-tension",
+  "icon": "eyes",
+  "sfx": [
+   "reveal-shimmer"
+  ],
   "text": "His best friend saved him from the street. Then he put a gun to his head. Story time, from JAMB's new novel, Wounds to Wings.",
   "chapter": 5,
   "chapterTitle": "Through the Milestone",
@@ -143,6 +148,10 @@
   "style": "card",
   "card": "Thrown out. Hungry. Alone.",
   "text": "Ade has just been thrown out of his uncle's house. Dusty, hungry, nowhere to sleep. Then a Honda with tinted windows blocks his path. It's Jerry, his old school friend.",
+  "icon": "car",
+  "sfx": [
+   "tyre-screech"
+  ],
   "chapter": 5,
   "chapterTitle": "Through the Milestone",
   "audio": "audio/story-ch05-dinner-with-a-gun/s2.mp3",
@@ -307,6 +316,10 @@
   "style": "big",
   "card": "A room. A shower. Spaghetti.",
   "text": "Jerry takes him home. A room, a shower, and a plate of spaghetti. It feels like a fresh start.",
+  "icon": "spaghetti",
+  "sfx": [
+   "pop"
+  ],
   "chapter": 5,
   "chapterTitle": "Through the Milestone",
   "audio": "audio/story-ch05-dinner-with-a-gun/s3.mp3",
@@ -417,6 +430,10 @@
   "card": "You might not miss any target when you handle a gun, Ade.",
   "speaker": "Jerry",
   "text": "Then Jerry talks business. He reminds Ade that he always came first in throwing javelin. You might not miss any target when you handle a gun, Ade.",
+  "icon": "target",
+  "sfx": [
+   "heartbeat"
+  ],
   "chapter": 5,
   "chapterTitle": "Through the Milestone",
   "audio": "audio/story-ch05-dinner-with-a-gun/s4.mp3",
@@ -566,6 +583,10 @@
   "style": "stamp",
   "card": "A GUN",
   "text": "Ade refuses and grabs his bag to run. Two guys block the door. Then something cold touches the back of his head.",
+  "icon": "skull",
+  "sfx": [
+   "impact-hit"
+  ],
   "chapter": 5,
   "chapterTitle": "Through the Milestone",
   "audio": "audio/story-ch05-dinner-with-a-gun/s5.mp3",
@@ -691,6 +712,10 @@
   "card": "Set him free. Let him go.",
   "speaker": "A voice in the room",
   "text": "Jerry just sits there, unmoved. Then a voice says, Set him free. Let him go. And Ade runs.",
+  "icon": "door",
+  "sfx": [
+   "whoosh-heavy"
+  ],
   "chapter": 5,
   "chapterTitle": "Through the Milestone",
   "audio": "audio/story-ch05-dinner-with-a-gun/s6.mp3",

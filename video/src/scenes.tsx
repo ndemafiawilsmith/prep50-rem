@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, fontFamily} from './brand';
 import {Scene} from './types';
+import {Icon3D} from './media';
 import {Chip, Cover, Headline, LogoOutro, Pop, SlideIn, usePop} from './components';
 
 const LEKKI = 'img/lekki-headmaster.jpg';
@@ -182,6 +183,7 @@ const Plot: React.FC = () => (
 );
 
 const FEATURES = ['Chapter summaries', 'Story time', 'JAMB-style questions'];
+const FEATURE_ICONS = ['books', 'video-camera', 'hundred'];
 const Features: React.FC = () => (
 	<Stage top={330}>
 		{FEATURES.map((t, i) => (
@@ -198,23 +200,7 @@ const Features: React.FC = () => (
 						boxShadow: '0 16px 40px rgba(0,0,0,0.3)',
 					}}
 				>
-					<div
-						style={{
-							width: 90,
-							height: 90,
-							borderRadius: '50%',
-							background: [C.red, C.orange, C.teal][i],
-							color: C.white,
-							fontFamily,
-							fontWeight: 900,
-							fontSize: 56,
-							display: 'flex',
-							alignItems: 'center',
-							justifyContent: 'center',
-						}}
-					>
-						✓
-					</div>
+					<Icon3D name={FEATURE_ICONS[i]} size={110} delay={20 + i * 22} float={false} />
 					<div style={{fontFamily, fontWeight: 800, fontSize: 60, color: C.tealDeep}}>{t}</div>
 				</div>
 			</SlideIn>
@@ -584,10 +570,13 @@ const StoryHook: React.FC<{scene: Scene}> = ({scene}) => {
 					Story Time
 				</Chip>
 			</Pop>
-			<div style={{marginTop: 50, transform: `translateY(${Math.sin(f / 15) * 10}px) rotate(-3deg)`}}>
+			<div style={{position: 'relative', marginTop: 50, transform: `translateY(${Math.sin(f / 15) * 10}px) rotate(-3deg)`}}>
 				<Pop delay={6} from={0}>
 					<Cover src={WINGS} width={400} glow="rgba(250,194,45,0.5)" />
 				</Pop>
+				{scene.icon ? (
+					<Icon3D name={scene.icon} size={210} delay={14} style={{position: 'absolute', right: -120, bottom: -60}} />
+				) : null}
 			</div>
 			<Pop delay={16} style={{marginTop: 50, padding: '0 70px'}}>
 				<Headline size={72} color={C.yellow}>
@@ -604,31 +593,16 @@ const Beat: React.FC<{scene: Scene}> = ({scene}) => {
 	const f = useCurrentFrame();
 	const accent = ACCENTS[(scene.beat ?? 0) % ACCENTS.length];
 	const card = scene.card ?? '';
-	const step = (
-		<Pop>
-			<div
-				style={{
-					width: 110,
-					height: 110,
-					borderRadius: '50%',
-					border: `6px solid ${accent}`,
-					color: C.white,
-					fontFamily,
-					fontWeight: 900,
-					fontSize: 56,
-					display: 'flex',
-					alignItems: 'center',
-					justifyContent: 'center',
-					marginBottom: 50,
-				}}
-			>
-				{(scene.beat ?? 0) + 1}
-			</div>
-		</Pop>
+	const step = scene.icon ? (
+		<div style={{marginBottom: 40}}>
+			<Icon3D name={scene.icon} size={290} delay={2} glow={`${accent}55`} />
+		</div>
+	) : (
+		<div style={{height: 60}} />
 	);
 	if (scene.style === 'stamp') {
 		return (
-			<Stage top={400}>
+			<Stage top={250}>
 				{step}
 				<Shake at={6}>
 					<div style={{marginTop: 80}}>
@@ -640,7 +614,7 @@ const Beat: React.FC<{scene: Scene}> = ({scene}) => {
 	}
 	if (scene.style === 'big') {
 		return (
-			<Stage top={400}>
+			<Stage top={250}>
 				{step}
 				<Pop delay={4} style={{padding: '0 60px'}}>
 					<Headline size={card.length > 14 ? 110 : 170} style={{transform: `scale(${1 + f / 1500})`}}>
@@ -653,7 +627,7 @@ const Beat: React.FC<{scene: Scene}> = ({scene}) => {
 	}
 	if (scene.style === 'quote') {
 		return (
-			<Stage top={400}>
+			<Stage top={250}>
 				{step}
 				<Pop delay={4}>
 					<div
@@ -692,7 +666,7 @@ const Beat: React.FC<{scene: Scene}> = ({scene}) => {
 	}
 	// 'card'
 	return (
-		<Stage top={400}>
+		<Stage top={250}>
 			{step}
 			<SlideIn delay={4} dir={(scene.beat ?? 0) % 2 ? -1 : 1}>
 				<div
@@ -746,4 +720,6 @@ export const SCENES: Record<string, React.FC<SceneProps>> = {
 };
 
 // Scenes whose on-screen text already carries the words — no captions.
+export const SELF_ICON = new Set(['beat', 'story-hook', 'features']);
+
 export const NO_CAPTIONS = new Set(['question', 'answer', 'quiz-q', 'quiz-a', 'cta']);

@@ -3,6 +3,11 @@
   "id": "s1",
   "visual": "story-hook",
   "card": "Payday… or not?",
+  "music": "story-emotional",
+  "icon": "receipt",
+  "sfx": [
+   "reveal-shimmer"
+  ],
   "text": "Two months of hard work. Payday came. She handed him a receipt. Story time, from JAMB's new novel, Wounds to Wings.",
   "chapter": 3,
   "chapterTitle": "The Tides",
@@ -123,6 +128,10 @@
   "style": "card",
   "card": "2 months of hard work",
   "text": "For two months, Ade works in his aunt's drinks shop, and sells drinks on the street at night. All to buy a laptop for his graphic design training.",
+  "icon": "laptop",
+  "sfx": [
+   "whoosh-soft"
+  ],
   "chapter": 3,
   "chapterTitle": "The Tides",
   "audio": "audio/story-ch03-receipt/s2.mp3",
@@ -277,6 +286,10 @@
   "style": "card",
   "card": "Payday!",
   "text": "Payday finally comes. He and his cousin Simi walk into Mrs Deji's office.",
+  "icon": "money-bag",
+  "sfx": [
+   "cash"
+  ],
   "chapter": 3,
   "chapterTitle": "The Tides",
   "audio": "audio/story-ch03-receipt/s3.mp3",
@@ -356,6 +369,10 @@
   "style": "big",
   "card": "N46,000",
   "text": "She sends them to fetch a paper from her car boot, then asks Ade to read it out. Forty-six thousand naira, ma.",
+  "icon": "receipt",
+  "sfx": [
+   "paper-rustle"
+  ],
   "chapter": 3,
   "chapterTitle": "The Tides",
   "audio": "audio/story-ch03-receipt/s4.mp3",
@@ -481,6 +498,10 @@
   "card": "So, those foodstuffs, they are yours. I added to your pay and purchased them.",
   "speaker": "Mrs Deji",
   "text": "Then she drops it. So, those foodstuffs, they are yours. I added to your pay and purchased them.",
+  "icon": "noodles",
+  "sfx": [
+   "impact-hit"
+  ],
   "chapter": 3,
   "chapterTitle": "The Tides",
   "audio": "audio/story-ch03-receipt/s5.mp3",
@@ -585,6 +606,11 @@
   "style": "stamp",
   "card": "DREAM CRUSHED",
   "text": "Simi gasps. What? Mummy! Ade's eyes fill with tears. He doesn't say a word. His laptop dream, crushed by cartons of noodles.",
+  "icon": "broken-heart",
+  "sfx": [
+   "gasp",
+   "sad-piano"
+  ],
   "chapter": 3,
   "chapterTitle": "The Tides",
   "audio": "audio/story-ch03-receipt/s6.mp3",

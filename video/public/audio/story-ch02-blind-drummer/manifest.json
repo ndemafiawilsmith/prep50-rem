@@ -3,6 +3,11 @@
   "id": "s1",
   "visual": "story-hook",
   "card": "The drummer with a secret",
+  "music": "story-emotional",
+  "icon": "drum",
+  "sfx": [
+   "reveal-shimmer"
+  ],
   "text": "He reached out to shake the drummer's hand. Then his dad whispered the truth. Story time, from JAMB's new novel, Wounds to Wings.",
   "chapter": 2,
   "chapterTitle": "Fragility",
@@ -133,6 +138,10 @@
   "style": "card",
   "card": "The talent hunt",
   "text": "Ade's dad takes him to a talent hunt at his company. One act steals the show. A drummer. Smooth. Calm. Stylish.",
+  "icon": "drum",
+  "sfx": [
+   "drum-roll"
+  ],
   "chapter": 2,
   "chapterTitle": "Fragility",
   "audio": "audio/story-ch02-blind-drummer/s2.mp3",
@@ -253,6 +262,10 @@
   "card": "He knows not just how to beat the drum, but also when exactly to stop.",
   "speaker": "The drummer's assistant",
   "text": "His assistant says, He knows not just how to beat the drum, but also when exactly to stop.",
+  "icon": "musical-notes",
+  "sfx": [
+   "pop"
+  ],
   "chapter": 2,
   "chapterTitle": "Fragility",
   "audio": "audio/story-ch02-blind-drummer/s3.mp3",
@@ -358,6 +371,10 @@
   "card": "He can't see that.",
   "speaker": "The drummer's assistant",
   "text": "As they leave, Ade stretches out his hand for a handshake. The assistant smiles, shakes his head, and says, He can't see that.",
+  "icon": "raised-hand",
+  "sfx": [
+   "whoosh-soft"
+  ],
   "chapter": 2,
   "chapterTitle": "Fragility",
   "audio": "audio/story-ch02-blind-drummer/s4.mp3",
@@ -487,6 +504,10 @@
   "style": "stamp",
   "card": "BLIND",
   "text": "Then Dad whispers, He is blind. Behind those dark goggles, the drummer couldn't see a thing.",
+  "icon": "sunglasses",
+  "sfx": [
+   "impact-hit"
+  ],
   "chapter": 2,
   "chapterTitle": "Fragility",
   "audio": "audio/story-ch02-blind-drummer/s5.mp3",
@@ -581,6 +602,10 @@
   "style": "big",
   "card": "Dream: eye doctor",
   "text": "He wasn't born blind. His eye illness just wasn't diagnosed early. That day, Ade's dream of becoming an eye doctor catches fire.",
+  "icon": "eye",
+  "sfx": [
+   "reveal-shimmer"
+  ],
   "chapter": 2,
   "chapterTitle": "Fragility",
   "audio": "audio/story-ch02-blind-drummer/s6.mp3",

@@ -28,4 +28,6 @@ Name each upload `<Title> NN.mp4`, numbered in posting order:
 
 | # | Drive name | Source |
 |---|---|---|
-| 01 | JAMB Novel Switch 01.mp4 | out/novel-switch.mp4 |
+| 01 | JAMB Novel Switch 01.mp4 | out/novel-switch.mp4 (uploaded 2026-12-12) |
+
+Upload with `scripts/drive-upload.sh out/<video>.mp4 "<Title NN>.mp4"`.

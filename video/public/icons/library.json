@@ -1,0 +1,713 @@
+{
+ "book": {
+  "3d": "icons/3d/book.webp",
+  "codepoint": "1f4d6"
+ },
+ "books": {
+  "3d": "icons/3d/books.webp",
+  "codepoint": "1f4da",
+  "anim": "icons/anim/books.json"
+ },
+ "graduation-cap": {
+  "3d": "icons/3d/graduation-cap.webp",
+  "codepoint": "1f393",
+  "anim": "icons/anim/graduation-cap.json"
+ },
+ "school": {
+  "3d": "icons/3d/school.webp",
+  "codepoint": "1f3eb"
+ },
+ "pencil": {
+  "3d": "icons/3d/pencil.webp",
+  "codepoint": "270f",
+  "anim": "icons/anim/pencil.json"
+ },
+ "memo": {
+  "3d": "icons/3d/memo.webp",
+  "codepoint": "1f4dd"
+ },
+ "hundred": {
+  "3d": "icons/3d/hundred.webp",
+  "codepoint": "1f4af",
+  "anim": "icons/anim/hundred.json"
+ },
+ "trophy": {
+  "3d": "icons/3d/trophy.webp",
+  "codepoint": "1f3c6",
+  "anim": "icons/anim/trophy.json"
+ },
+ "medal": {
+  "3d": "icons/3d/medal.webp",
+  "codepoint": "1f3c5"
+ },
+ "star": {
+  "3d": "icons/3d/star.webp",
+  "codepoint": "2b50",
+  "anim": "icons/anim/star.json"
+ },
+ "glowing-star": {
+  "3d": "icons/3d/glowing-star.webp",
+  "codepoint": "1f31f",
+  "anim": "icons/anim/glowing-star.json"
+ },
+ "sparkles": {
+  "3d": "icons/3d/sparkles.webp",
+  "codepoint": "2728",
+  "anim": "icons/anim/sparkles.json"
+ },
+ "light-bulb": {
+  "3d": "icons/3d/light-bulb.webp",
+  "codepoint": "1f4a1",
+  "anim": "icons/anim/light-bulb.json"
+ },
+ "brain": {
+  "3d": "icons/3d/brain.webp",
+  "codepoint": "1f9e0",
+  "anim": "icons/anim/brain.json"
+ },
+ "check": {
+  "3d": "icons/3d/check.webp",
+  "codepoint": "2705",
+  "anim": "icons/anim/check.json"
+ },
+ "cross": {
+  "3d": "icons/3d/cross.webp",
+  "codepoint": "274c",
+  "anim": "icons/anim/cross.json"
+ },
+ "question": {
+  "3d": "icons/3d/question.webp",
+  "codepoint": "2753",
+  "anim": "icons/anim/question.json"
+ },
+ "exclamation": {
+  "3d": "icons/3d/exclamation.webp",
+  "codepoint": "2757",
+  "anim": "icons/anim/exclamation.json"
+ },
+ "warning": {
+  "3d": "icons/3d/warning.webp",
+  "codepoint": "26a0",
+  "anim": "icons/anim/warning.json"
+ },
+ "stop": {
+  "3d": "icons/3d/stop.webp",
+  "codepoint": "1f6d1",
+  "anim": "icons/anim/stop.json"
+ },
+ "target": {
+  "3d": "icons/3d/target.webp",
+  "codepoint": "1f3af",
+  "anim": "icons/anim/target.json"
+ },
+ "magnifier": {
+  "3d": "icons/3d/magnifier.webp",
+  "codepoint": "1f50d"
+ },
+ "chart-up": {
+  "3d": "icons/3d/chart-up.webp",
+  "codepoint": "1f4c8",
+  "anim": "icons/anim/chart-up.json"
+ },
+ "pushpin": {
+  "3d": "icons/3d/pushpin.webp",
+  "codepoint": "1f4cc"
+ },
+ "backpack": {
+  "3d": "icons/3d/backpack.webp",
+  "codepoint": "1f392"
+ },
+ "student": {
+  "3d": "icons/3d/student.webp",
+  "codepoint": "1f9d1-200d-1f393",
+  "skin": "medium-dark"
+ },
+ "teacher": {
+  "3d": "icons/3d/teacher.webp",
+  "codepoint": "1f9d1-200d-1f3eb",
+  "skin": "medium-dark"
+ },
+ "alarm-clock": {
+  "3d": "icons/3d/alarm-clock.webp",
+  "codepoint": "23f0",
+  "anim": "icons/anim/alarm-clock.json"
+ },
+ "hourglass": {
+  "3d": "icons/3d/hourglass.webp",
+  "codepoint": "23f3",
+  "anim": "icons/anim/hourglass.json"
+ },
+ "stopwatch": {
+  "3d": "icons/3d/stopwatch.webp",
+  "codepoint": "23f1"
+ },
+ "calendar": {
+  "3d": "icons/3d/calendar.webp",
+  "codepoint": "1f4c5"
+ },
+ "megaphone": {
+  "3d": "icons/3d/megaphone.webp",
+  "codepoint": "1f4e3",
+  "anim": "icons/anim/megaphone.json"
+ },
+ "bell": {
+  "3d": "icons/3d/bell.webp",
+  "codepoint": "1f514",
+  "anim": "icons/anim/bell.json"
+ },
+ "siren": {
+  "3d": "icons/3d/siren.webp",
+  "codepoint": "1f6a8",
+  "anim": "icons/anim/siren.json"
+ },
+ "fire": {
+  "3d": "icons/3d/fire.webp",
+  "codepoint": "1f525",
+  "anim": "icons/anim/fire.json"
+ },
+ "boom": {
+  "3d": "icons/3d/boom.webp",
+  "codepoint": "1f4a5",
+  "anim": "icons/anim/boom.json"
+ },
+ "lightning": {
+  "3d": "icons/3d/lightning.webp",
+  "codepoint": "26a1",
+  "anim": "icons/anim/lightning.json"
+ },
+ "rocket": {
+  "3d": "icons/3d/rocket.webp",
+  "codepoint": "1f680",
+  "anim": "icons/anim/rocket.json"
+ },
+ "speech": {
+  "3d": "icons/3d/speech.webp",
+  "codepoint": "1f4ac",
+  "anim": "icons/anim/speech.json"
+ },
+ "thought": {
+  "3d": "icons/3d/thought.webp",
+  "codepoint": "1f4ad"
+ },
+ "eyes": {
+  "3d": "icons/3d/eyes.webp",
+  "codepoint": "1f440",
+  "anim": "icons/anim/eyes.json"
+ },
+ "phone": {
+  "3d": "icons/3d/phone.webp",
+  "codepoint": "1f4f1"
+ },
+ "laptop": {
+  "3d": "icons/3d/laptop.webp",
+  "codepoint": "1f4bb",
+  "anim": "icons/anim/laptop.json"
+ },
+ "studio-mic": {
+  "3d": "icons/3d/studio-mic.webp",
+  "codepoint": "1f399"
+ },
+ "microphone": {
+  "3d": "icons/3d/microphone.webp",
+  "codepoint": "1f3a4"
+ },
+ "money-bag": {
+  "3d": "icons/3d/money-bag.webp",
+  "codepoint": "1f4b0"
+ },
+ "money-wings": {
+  "3d": "icons/3d/money-wings.webp",
+  "codepoint": "1f4b8",
+  "anim": "icons/anim/money-wings.json"
+ },
+ "banknote": {
+  "3d": "icons/3d/banknote.webp",
+  "codepoint": "1f4b5"
+ },
+ "receipt": {
+  "3d": "icons/3d/receipt.webp",
+  "codepoint": "1f9fe"
+ },
+ "cart": {
+  "3d": "icons/3d/cart.webp",
+  "codepoint": "1f6d2",
+  "anim": "icons/anim/cart.json"
+ },
+ "gift": {
+  "3d": "icons/3d/gift.webp",
+  "codepoint": "1f381",
+  "anim": "icons/anim/gift.json"
+ },
+ "gem": {
+  "3d": "icons/3d/gem.webp",
+  "codepoint": "1f48e",
+  "anim": "icons/anim/gem.json"
+ },
+ "crown": {
+  "3d": "icons/3d/crown.webp",
+  "codepoint": "1f451",
+  "anim": "icons/anim/crown.json"
+ },
+ "key": {
+  "3d": "icons/3d/key.webp",
+  "codepoint": "1f511"
+ },
+ "locked": {
+  "3d": "icons/3d/locked.webp",
+  "codepoint": "1f512",
+  "anim": "icons/anim/locked.json"
+ },
+ "unlocked": {
+  "3d": "icons/3d/unlocked.webp",
+  "codepoint": "1f513"
+ },
+ "chains": {
+  "3d": "icons/3d/chains.webp",
+  "codepoint": "26d3",
+  "anim": "icons/anim/chains.json"
+ },
+ "link": {
+  "3d": "icons/3d/link.webp",
+  "codepoint": "1f517"
+ },
+ "house": {
+  "3d": "icons/3d/house.webp",
+  "codepoint": "1f3e0",
+  "anim": "icons/anim/house.json"
+ },
+ "hotel": {
+  "3d": "icons/3d/hotel.webp",
+  "codepoint": "1f3e8"
+ },
+ "office": {
+  "3d": "icons/3d/office.webp",
+  "codepoint": "1f3e2"
+ },
+ "factory": {
+  "3d": "icons/3d/factory.webp",
+  "codepoint": "1f3ed"
+ },
+ "hospital": {
+  "3d": "icons/3d/hospital.webp",
+  "codepoint": "1f3e5"
+ },
+ "courthouse": {
+  "3d": "icons/3d/courthouse.webp",
+  "codepoint": "1f3db"
+ },
+ "car": {
+  "3d": "icons/3d/car.webp",
+  "codepoint": "1f697",
+  "anim": "icons/anim/car.json"
+ },
+ "police-car": {
+  "3d": "icons/3d/police-car.webp",
+  "codepoint": "1f693"
+ },
+ "ambulance": {
+  "3d": "icons/3d/ambulance.webp",
+  "codepoint": "1f691"
+ },
+ "door": {
+  "3d": "icons/3d/door.webp",
+  "codepoint": "1f6aa"
+ },
+ "bed": {
+  "3d": "icons/3d/bed.webp",
+  "codepoint": "1f6cf"
+ },
+ "luggage": {
+  "3d": "icons/3d/luggage.webp",
+  "codepoint": "1f9f3"
+ },
+ "traffic-light": {
+  "3d": "icons/3d/traffic-light.webp",
+  "codepoint": "1f6a6",
+  "anim": "icons/anim/traffic-light.json"
+ },
+ "sunrise": {
+  "3d": "icons/3d/sunrise.webp",
+  "codepoint": "1f305",
+  "anim": "icons/anim/sunrise.json"
+ },
+ "rainbow": {
+  "3d": "icons/3d/rainbow.webp",
+  "codepoint": "1f308",
+  "anim": "icons/anim/rainbow.json"
+ },
+ "nigeria": {
+  "3d": "icons/3d/nigeria.webp",
+  "codepoint": "1f1f3-1f1ec"
+ },
+ "stethoscope": {
+  "3d": "icons/3d/stethoscope.webp",
+  "codepoint": "1fa7a",
+  "anim": "icons/anim/stethoscope.json"
+ },
+ "syringe": {
+  "3d": "icons/3d/syringe.webp",
+  "codepoint": "1f489"
+ },
+ "pill": {
+  "3d": "icons/3d/pill.webp",
+  "codepoint": "1f48a"
+ },
+ "bandage": {
+  "3d": "icons/3d/bandage.webp",
+  "codepoint": "1fa79"
+ },
+ "blood-drop": {
+  "3d": "icons/3d/blood-drop.webp",
+  "codepoint": "1fa78",
+  "anim": "icons/anim/blood-drop.json"
+ },
+ "eye": {
+  "3d": "icons/3d/eye.webp",
+  "codepoint": "1f441",
+  "anim": "icons/anim/eye.json"
+ },
+ "glasses": {
+  "3d": "icons/3d/glasses.webp",
+  "codepoint": "1f453"
+ },
+ "sunglasses": {
+  "3d": "icons/3d/sunglasses.webp",
+  "codepoint": "1f576"
+ },
+ "skull": {
+  "3d": "icons/3d/skull.webp",
+  "codepoint": "1f480",
+  "anim": "icons/anim/skull.json"
+ },
+ "coffin": {
+  "3d": "icons/3d/coffin.webp",
+  "codepoint": "26b0"
+ },
+ "candle": {
+  "3d": "icons/3d/candle.webp",
+  "codepoint": "1f56f"
+ },
+ "dove": {
+  "3d": "icons/3d/dove.webp",
+  "codepoint": "1f54a",
+  "anim": "icons/anim/dove.json"
+ },
+ "rose": {
+  "3d": "icons/3d/rose.webp",
+  "codepoint": "1f339",
+  "anim": "icons/anim/rose.json"
+ },
+ "wilted-rose": {
+  "3d": "icons/3d/wilted-rose.webp",
+  "codepoint": "1f940",
+  "anim": "icons/anim/wilted-rose.json"
+ },
+ "zzz": {
+  "3d": "icons/3d/zzz.webp",
+  "codepoint": "1f4a4"
+ },
+ "red-heart": {
+  "3d": "icons/3d/red-heart.webp",
+  "codepoint": "2764",
+  "anim": "icons/anim/red-heart.json"
+ },
+ "broken-heart": {
+  "3d": "icons/3d/broken-heart.webp",
+  "codepoint": "1f494",
+  "anim": "icons/anim/broken-heart.json"
+ },
+ "mending-heart": {
+  "3d": "icons/3d/mending-heart.webp",
+  "codepoint": "2764-fe0f-200d-1fa79",
+  "anim": "icons/anim/mending-heart.json"
+ },
+ "sparkling-heart": {
+  "3d": "icons/3d/sparkling-heart.webp",
+  "codepoint": "1f496",
+  "anim": "icons/anim/sparkling-heart.json"
+ },
+ "heart-on-fire": {
+  "3d": "icons/3d/heart-on-fire.webp",
+  "codepoint": "2764-fe0f-200d-1f525",
+  "anim": "icons/anim/heart-on-fire.json"
+ },
+ "crying": {
+  "3d": "icons/3d/crying.webp",
+  "codepoint": "1f62d",
+  "anim": "icons/anim/crying.json"
+ },
+ "sad-tear": {
+  "3d": "icons/3d/sad-tear.webp",
+  "codepoint": "1f622",
+  "anim": "icons/anim/sad-tear.json"
+ },
+ "screaming": {
+  "3d": "icons/3d/screaming.webp",
+  "codepoint": "1f631",
+  "anim": "icons/anim/screaming.json"
+ },
+ "astonished": {
+  "3d": "icons/3d/astonished.webp",
+  "codepoint": "1f632",
+  "anim": "icons/anim/astonished.json"
+ },
+ "pleading": {
+  "3d": "icons/3d/pleading.webp",
+  "codepoint": "1f97a",
+  "anim": "icons/anim/pleading.json"
+ },
+ "smiling": {
+  "3d": "icons/3d/smiling.webp",
+  "codepoint": "1f60a",
+  "anim": "icons/anim/smiling.json"
+ },
+ "joy": {
+  "3d": "icons/3d/joy.webp",
+  "codepoint": "1f602",
+  "anim": "icons/anim/joy.json"
+ },
+ "angry": {
+  "3d": "icons/3d/angry.webp",
+  "codepoint": "1f620",
+  "anim": "icons/anim/angry.json"
+ },
+ "thinking": {
+  "3d": "icons/3d/thinking.webp",
+  "codepoint": "1f914",
+  "anim": "icons/anim/thinking.json"
+ },
+ "shushing": {
+  "3d": "icons/3d/shushing.webp",
+  "codepoint": "1f92b",
+  "anim": "icons/anim/shushing.json"
+ },
+ "relieved": {
+  "3d": "icons/3d/relieved.webp",
+  "codepoint": "1f60c",
+  "anim": "icons/anim/relieved.json"
+ },
+ "worried": {
+  "3d": "icons/3d/worried.webp",
+  "codepoint": "1f61f",
+  "anim": "icons/anim/worried.json"
+ },
+ "fearful": {
+  "3d": "icons/3d/fearful.webp",
+  "codepoint": "1f628",
+  "anim": "icons/anim/fearful.json"
+ },
+ "smiling-tear": {
+  "3d": "icons/3d/smiling-tear.webp",
+  "codepoint": "1f972",
+  "anim": "icons/anim/smiling-tear.json"
+ },
+ "hug": {
+  "3d": "icons/3d/hug.webp",
+  "codepoint": "1fac2",
+  "anim": "icons/anim/hug.json"
+ },
+ "prayer": {
+  "3d": "icons/3d/prayer.webp",
+  "codepoint": "1f64f",
+  "anim": "icons/anim/prayer.json",
+  "skin": "medium-dark"
+ },
+ "muscle": {
+  "3d": "icons/3d/muscle.webp",
+  "codepoint": "1f4aa",
+  "anim": "icons/anim/muscle.json",
+  "skin": "medium-dark"
+ },
+ "handshake": {
+  "3d": "icons/3d/handshake.webp",
+  "codepoint": "1f91d",
+  "anim": "icons/anim/handshake.json"
+ },
+ "clap": {
+  "3d": "icons/3d/clap.webp",
+  "codepoint": "1f44f",
+  "anim": "icons/anim/clap.json",
+  "skin": "medium-dark"
+ },
+ "raised-hand": {
+  "3d": "icons/3d/raised-hand.webp",
+  "codepoint": "270b",
+  "anim": "icons/anim/raised-hand.json",
+  "skin": "medium-dark"
+ },
+ "point-down": {
+  "3d": "icons/3d/point-down.webp",
+  "codepoint": "1f447",
+  "anim": "icons/anim/point-down.json",
+  "skin": "medium-dark"
+ },
+ "thumbs-up": {
+  "3d": "icons/3d/thumbs-up.webp",
+  "codepoint": "1f44d",
+  "anim": "icons/anim/thumbs-up.json",
+  "skin": "medium-dark"
+ },
+ "family": {
+  "3d": "icons/3d/family.webp",
+  "codepoint": "1f46a"
+ },
+ "baby": {
+  "3d": "icons/3d/baby.webp",
+  "codepoint": "1f476",
+  "skin": "medium-dark"
+ },
+ "old-woman": {
+  "3d": "icons/3d/old-woman.webp",
+  "codepoint": "1f475",
+  "skin": "medium-dark"
+ },
+ "man": {
+  "3d": "icons/3d/man.webp",
+  "codepoint": "1f468",
+  "skin": "medium-dark"
+ },
+ "woman": {
+  "3d": "icons/3d/woman.webp",
+  "codepoint": "1f469",
+  "skin": "medium-dark"
+ },
+ "boy": {
+  "3d": "icons/3d/boy.webp",
+  "codepoint": "1f466",
+  "skin": "medium-dark"
+ },
+ "girl": {
+  "3d": "icons/3d/girl.webp",
+  "codepoint": "1f467",
+  "skin": "medium-dark"
+ },
+ "doctor": {
+  "3d": "icons/3d/doctor.webp",
+  "codepoint": "1f9d1-200d-2695",
+  "skin": "medium-dark"
+ },
+ "judge": {
+  "3d": "icons/3d/judge.webp",
+  "codepoint": "1f9d1-200d-2696",
+  "skin": "medium-dark"
+ },
+ "police-officer": {
+  "3d": "icons/3d/police-officer.webp",
+  "codepoint": "1f46e",
+  "skin": "medium-dark"
+ },
+ "guard": {
+  "3d": "icons/3d/guard.webp",
+  "codepoint": "1f482",
+  "skin": "medium-dark"
+ },
+ "detective": {
+  "3d": "icons/3d/detective.webp",
+  "codepoint": "1f575",
+  "skin": "medium-dark"
+ },
+ "ring": {
+  "3d": "icons/3d/ring.webp",
+  "codepoint": "1f48d",
+  "anim": "icons/anim/ring.json"
+ },
+ "wedding": {
+  "3d": "icons/3d/wedding.webp",
+  "codepoint": "1f492"
+ },
+ "party": {
+  "3d": "icons/3d/party.webp",
+  "codepoint": "1f389",
+  "anim": "icons/anim/party.json"
+ },
+ "confetti": {
+  "3d": "icons/3d/confetti.webp",
+  "codepoint": "1f38a",
+  "anim": "icons/anim/confetti.json"
+ },
+ "balance-scale": {
+  "3d": "icons/3d/balance-scale.webp",
+  "codepoint": "2696",
+  "anim": "icons/anim/balance-scale.json"
+ },
+ "bricks": {
+  "3d": "icons/3d/bricks.webp",
+  "codepoint": "1f9f1"
+ },
+ "drum": {
+  "3d": "icons/3d/drum.webp",
+  "codepoint": "1f941",
+  "anim": "icons/anim/drum.json"
+ },
+ "musical-notes": {
+  "3d": "icons/3d/musical-notes.webp",
+  "codepoint": "1f3b6",
+  "anim": "icons/anim/musical-notes.json"
+ },
+ "wolf": {
+  "3d": "icons/3d/wolf.webp",
+  "codepoint": "1f43a",
+  "anim": "icons/anim/wolf.json"
+ },
+ "bow-arrow": {
+  "3d": "icons/3d/bow-arrow.webp",
+  "codepoint": "1f3f9"
+ },
+ "chicken": {
+  "3d": "icons/3d/chicken.webp",
+  "codepoint": "1f414"
+ },
+ "butterfly": {
+  "3d": "icons/3d/butterfly.webp",
+  "codepoint": "1f98b",
+  "anim": "icons/anim/butterfly.json"
+ },
+ "bird": {
+  "3d": "icons/3d/bird.webp",
+  "codepoint": "1f426",
+  "anim": "icons/anim/bird.json"
+ },
+ "wing": {
+  "3d": "icons/3d/wing.webp",
+  "codepoint": "1fabd"
+ },
+ "orange": {
+  "3d": "icons/3d/orange.webp",
+  "codepoint": "1f34a",
+  "anim": "icons/anim/orange.json"
+ },
+ "spaghetti": {
+  "3d": "icons/3d/spaghetti.webp",
+  "codepoint": "1f35d",
+  "anim": "icons/anim/spaghetti.json"
+ },
+ "noodles": {
+  "3d": "icons/3d/noodles.webp",
+  "codepoint": "1f35c",
+  "anim": "icons/anim/noodles.json"
+ },
+ "drink": {
+  "3d": "icons/3d/drink.webp",
+  "codepoint": "1f964"
+ },
+ "video-camera": {
+  "3d": "icons/3d/video-camera.webp",
+  "codepoint": "1f4f9"
+ },
+ "envelope": {
+  "3d": "icons/3d/envelope.webp",
+  "codepoint": "2709"
+ },
+ "scroll": {
+  "3d": "icons/3d/scroll.webp",
+  "codepoint": "1f4dc"
+ },
+ "paintbrush": {
+  "3d": "icons/3d/paintbrush.webp",
+  "codepoint": "1f58c"
+ },
+ "art-palette": {
+  "3d": "icons/3d/art-palette.webp",
+  "codepoint": "1f3a8"
+ }
+}

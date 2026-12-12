@@ -3,6 +3,11 @@
   "id": "s1",
   "visual": "story-hook",
   "card": "The courtroom twist",
+  "music": "drama-tension",
+  "icon": "balance-scale",
+  "sfx": [
+   "reveal-shimmer"
+  ],
   "text": "A homeless boy stood up in a courtroom and changed everything. Story time, from JAMB's new novel, Wounds to Wings.",
   "chapter": 7,
   "chapterTitle": "The Verdict",
@@ -118,6 +123,10 @@
   "style": "card",
   "card": "On trial for murder",
   "text": "Mrs Bunmi is on trial for murder. The lawyers are done, and it looks like she will lose.",
+  "icon": "judge",
+  "sfx": [
+   "gavel"
+  ],
   "chapter": 7,
   "chapterTitle": "The Verdict",
   "audio": "audio/story-ch07-yes-i-do/s2.mp3",
@@ -223,6 +232,10 @@
   "card": "Does anyone from relatives or friends have anything to say?",
   "speaker": "The judge",
   "text": "The judge asks, Does anyone from relatives or friends have anything to say? Across the room, Mr Dominic is trying hard to hide his smile.",
+  "icon": "courthouse",
+  "sfx": [
+   "courtroom-murmur"
+  ],
   "chapter": 7,
   "chapterTitle": "The Verdict",
   "audio": "audio/story-ch07-yes-i-do/s3.mp3",
@@ -362,6 +375,10 @@
   "style": "stamp",
   "card": "YES, I DO!",
   "text": "Then Ade springs up. Yes, I do! Every head turns. Who is he?",
+  "icon": "raised-hand",
+  "sfx": [
+   "impact-hit"
+  ],
   "chapter": 7,
   "chapterTitle": "The Verdict",
   "audio": "audio/story-ch07-yes-i-do/s4.mp3",
@@ -442,6 +459,10 @@
   "card": "Your Honour, Mrs Bunmi Akintunde is innocent.",
   "speaker": "Ade",
   "text": "Your Honour, Mrs Bunmi Akintunde is innocent. He takes the oath, and the bailiff plays his voice recording, Mr Dominic's own words, caught on the night Ade slept at the hotel gate.",
+  "icon": "studio-mic",
+  "sfx": [
+   "whoosh-soft"
+  ],
   "chapter": 7,
   "chapterTitle": "The Verdict",
   "audio": "audio/story-ch07-yes-i-do/s5.mp3",
@@ -616,6 +637,11 @@
   "style": "big",
   "card": "VICTORY!",
   "text": "The room explodes. Mr Dominic clenches his fist in shame. The gavel falls. Victory, at last.",
+  "icon": "trophy",
+  "sfx": [
+   "gavel",
+   "crowd-ooh"
+  ],
   "chapter": 7,
   "chapterTitle": "The Verdict",
   "audio": "audio/story-ch07-yes-i-do/s6.mp3",

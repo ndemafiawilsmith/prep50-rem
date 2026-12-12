@@ -29,7 +29,7 @@ CTA = "Get twenty-five practice questions for every chapter on the Prep50 app. P
 def story_scenes(s):
     quiz = {'question': s['question'], 'options': s['options'], 'answer': s['answer']}
     common = {'chapter': s['chapter'], 'chapterTitle': s['chapterTitle']}
-    scenes = [{'id': 's1', 'visual': 'story-hook', 'card': s['hookCard'],
+    scenes = [{'id': 's1', 'visual': 'story-hook', 'card': s['hookCard'], 'music': s.get('music'), 'icon': s.get('hookIcon'), 'sfx': ['reveal-shimmer'],
                'text': f"{s['hook']} Story time, from JAMB's new novel, Wounds to Wings.", **common}]
     for i, b in enumerate(s['beats']):
         scenes.append({'id': f's{i + 2}', 'visual': 'beat', 'beat': i, **b, **common})

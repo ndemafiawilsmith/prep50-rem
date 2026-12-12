@@ -3,6 +3,11 @@
   "id": "s1",
   "visual": "story-hook",
   "card": "8 A's in WAEC… then this happened",
+  "music": "drama-tension",
+  "icon": "graduation-cap",
+  "sfx": [
+   "reveal-shimmer"
+  ],
   "text": "He got eight A's in WAEC. The reward trip changed his life forever. Story time, from JAMB's new novel, Wounds to Wings.",
   "chapter": 1,
   "chapterTitle": "Reality Check",
@@ -128,6 +133,10 @@
   "style": "big",
   "card": "8 A's + 1 B",
   "text": "Ade just smashed his WAEC. Eight A's and one B, exactly as he promised his dad.",
+  "icon": "hundred",
+  "sfx": [
+   "reveal-shimmer"
+  ],
   "chapter": 1,
   "chapterTitle": "Reality Check",
   "audio": "audio/story-ch01-zoo-trip/s2.mp3",
@@ -222,6 +231,10 @@
   "style": "card",
   "card": "A reward trip to the zoo",
   "text": "So Dad plans a treat. A Monday morning trip to the zoo. Dad is driving, Uncle Deji is beside him. Everybody is happy.",
+  "icon": "car",
+  "sfx": [
+   "whoosh-soft"
+  ],
   "chapter": 1,
   "chapterTitle": "Reality Check",
   "audio": "audio/story-ch01-zoo-trip/s3.mp3",
@@ -351,6 +364,10 @@
   "style": "stamp",
   "card": "SEIZURE",
   "text": "Then, out of nowhere, Dad's eyes widen. His face goes stiff, like he wants to scream but can't. His hands start fumbling at the steering.",
+  "icon": "screaming",
+  "sfx": [
+   "tyre-screech"
+  ],
   "chapter": 1,
   "chapterTitle": "Reality Check",
   "audio": "audio/story-ch01-zoo-trip/s4.mp3",
@@ -491,6 +508,10 @@
   "card": "He's choking, please!",
   "speaker": "Uncle Deji",
   "text": "Uncle Deji grabs the wheel, switches seats, and races to the hospital, shouting, He's choking, please!",
+  "icon": "ambulance",
+  "sfx": [
+   "heart-monitor"
+  ],
   "chapter": 1,
   "chapterTitle": "Reality Check",
   "audio": "audio/story-ch01-zoo-trip/s5.mp3",
@@ -586,6 +607,10 @@
   "card": "Daddy, you are not dying!",
   "speaker": "Ade",
   "text": "Ade fights back his tears. Daddy, you are not dying! His father looks at him. He wants to speak, but no words come out. Only tears.",
+  "icon": "crying",
+  "sfx": [
+   "heartbeat"
+  ],
   "chapter": 1,
   "chapterTitle": "Reality Check",
   "audio": "audio/story-ch01-zoo-trip/s6.mp3",

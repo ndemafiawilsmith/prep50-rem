@@ -3,6 +3,11 @@
   "id": "s1",
   "visual": "story-hook",
   "card": "Framed?",
+  "music": "drama-tension",
+  "icon": "detective",
+  "sfx": [
+   "reveal-shimmer"
+  ],
   "text": "His aunt lost her necklace. Somehow, cocaine turned up in his bag. Story time, from JAMB's new novel, Wounds to Wings.",
   "chapter": 4,
   "chapterTitle": "Reasons and Reality",
@@ -123,6 +128,10 @@
   "style": "card",
   "card": "Golden necklace: MISSING",
   "text": "Life is finally calm for Ade. Then, one Monday morning, Mrs Deji screams. Her golden necklace is missing.",
+  "icon": "gem",
+  "sfx": [
+   "gasp"
+  ],
   "chapter": 4,
   "chapterTitle": "Reasons and Reality",
   "audio": "audio/story-ch04-powder-in-bag/s2.mp3",
@@ -227,6 +236,10 @@
   "style": "card",
   "card": "Bring out your bags!",
   "text": "She searches the whole house, then orders Ade and David to bring out their bags.",
+  "icon": "backpack",
+  "sfx": [
+   "whoosh-heavy"
+  ],
   "chapter": 4,
   "chapterTitle": "Reasons and Reality",
   "audio": "audio/story-ch04-powder-in-bag/s3.mp3",
@@ -317,6 +330,10 @@
   "card": "I found it in your bag, Ade.",
   "speaker": "Mrs Deji",
   "text": "Then she shouts. White powder spills on the floor. I found it in your bag, Ade. David cries, Mom, it's cocaine!",
+  "icon": "warning",
+  "sfx": [
+   "impact-hit"
+  ],
   "chapter": 4,
   "chapterTitle": "Reasons and Reality",
   "audio": "audio/story-ch04-powder-in-bag/s4.mp3",
@@ -437,6 +454,10 @@
   "card": "I don't take drugs, sir, I wasn't brought up that way.",
   "speaker": "Ade",
   "text": "Ade falls to his knees. I don't take drugs, sir, I wasn't brought up that way. But his uncle picks up his phone. NDLEA people would be here right away!",
+  "icon": "police-car",
+  "sfx": [
+   "phone-vibrate"
+  ],
   "chapter": 4,
   "chapterTitle": "Reasons and Reality",
   "audio": "audio/story-ch04-powder-in-bag/s5.mp3",
@@ -601,6 +622,10 @@
   "style": "stamp",
   "card": "THROWN OUT",
   "text": "Mrs Deji snatches the phone. Let's send him out instead. Ade wraps his arms around her foot and begs. She kicks his hand off. You'd better pack your loads and leave.",
+  "icon": "door",
+  "sfx": [
+   "door-slam"
+  ],
   "chapter": 4,
   "chapterTitle": "Reasons and Reality",
   "audio": "audio/story-ch04-powder-in-bag/s6.mp3",

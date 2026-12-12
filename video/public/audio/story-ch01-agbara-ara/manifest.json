@@ -3,6 +3,10 @@
   "id": "s1",
   "visual": "title",
   "text": "Story time from JAMB's new novel, Wounds to Wings. Chapter one.",
+  "sfx": [
+   "reveal-shimmer"
+  ],
+  "music": "story-emotional",
   "audio": "audio/story-ch01-agbara-ara/s1.mp3",
   "duration": 4.598,
   "words": [
@@ -67,6 +71,10 @@
   "id": "s2",
   "visual": "setup",
   "text": "Ade's dad tells a story. Two men, Agbara and Ara, must move ten blocks in ten days.",
+  "sfx": [
+   "pop"
+  ],
+  "icon": "bricks",
   "audio": "audio/story-ch01-agbara-ara/s2.mp3",
   "duration": 6.084,
   "words": [
@@ -161,6 +169,10 @@
   "id": "s3",
   "visual": "agbara",
   "text": "Agbara says, I'm powerful. I can do it in two days. So he goes to the gym, and waits.",
+  "sfx": [
+   "whoosh-soft"
+  ],
+  "icon": "muscle",
   "audio": "audio/story-ch01-agbara-ara/s3.mp3",
   "duration": 5.851,
   "words": [
@@ -265,6 +277,10 @@
   "id": "s4",
   "visual": "ara",
   "text": "Ara says, I'm disciplined. One block. Every single day.",
+  "sfx": [
+   "whoosh-soft"
+  ],
+  "icon": "bricks",
   "audio": "audio/story-ch01-agbara-ara/s4.mp3",
   "duration": 4.087,
   "words": [
@@ -319,6 +335,10 @@
   "id": "s5",
   "visual": "day9",
   "text": "On day nine, Agbara finally starts, carrying five blocks at once. On day ten, he grabs the last five, but halfway there, his strength fails him.",
+  "sfx": [
+   "tick"
+  ],
+  "icon": "hourglass",
   "audio": "audio/story-ch01-agbara-ara/s5.mp3",
   "duration": 10.31,
   "words": [
@@ -458,6 +478,10 @@
   "id": "s6",
   "visual": "reward",
   "text": "Ara finishes on time and gets paid. By the time Agbara arrives, the consultant has already left.",
+  "sfx": [
+   "cash"
+  ],
+  "icon": "money-bag",
   "audio": "audio/story-ch01-agbara-ara/s6.mp3",
   "duration": 6.084,
   "words": [
@@ -552,6 +576,10 @@
   "id": "s7",
   "visual": "twist",
   "text": "Then another contractor offers double pay to move just two blocks. Kind Ara lets Agbara take it, but Agbara is too tired. So Ara does it.",
+  "sfx": [
+   "impact-hit"
+  ],
+  "icon": "money-wings",
   "audio": "audio/story-ch01-agbara-ara/s7.mp3",
   "duration": 9.659,
   "words": [
@@ -691,6 +719,10 @@
   "id": "s8",
   "visual": "lesson",
   "text": "The lesson? Hard work is doing the right thing, at the right time.",
+  "sfx": [
+   "reveal-shimmer"
+  ],
+  "icon": "light-bulb",
   "audio": "audio/story-ch01-agbara-ara/s8.mp3",
   "duration": 4.319,
   "words": [
@@ -765,6 +797,7 @@
   "id": "s9",
   "visual": "question",
   "text": "Now, JAMB could ask you this. In the story told by Ade's father, who moved one block each day?",
+  "sfx": [],
   "audio": "audio/story-ch01-agbara-ara/s9.mp3",
   "duration": 5.666,
   "words": [
@@ -869,6 +902,7 @@
   "id": "s10",
   "visual": "answer",
   "text": "The answer is C. Ara.",
+  "sfx": [],
   "audio": "audio/story-ch01-agbara-ara/s10.mp3",
   "duration": 2.136,
   "words": [
@@ -903,6 +937,7 @@
   "id": "s11",
   "visual": "cta",
   "text": "Get twenty-five practice questions for every chapter on the Prep50 app. Prep50. Leading you through!",
+  "sfx": [],
   "audio": "audio/story-ch01-agbara-ara/s11.mp3",
   "duration": 7.198,
   "words": [

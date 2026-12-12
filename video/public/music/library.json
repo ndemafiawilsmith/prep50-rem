@@ -1,0 +1,22 @@
+{
+ "hype-afrobeats": {
+  "file": "music/hype-afrobeats.mp3",
+  "prompt": "Upbeat modern Afrobeats and Amapiano instrumental for a social media promo, log drums, shakers, bright synth plucks, confident and energetic, 112 BPM, no vocals, clean loopable ending",
+  "source": "ElevenLabs Music"
+ },
+ "story-emotional": {
+  "file": "music/story-emotional.mp3",
+  "prompt": "Warm emotional cinematic underscore for a storytelling video, soft piano and strings with subtle West African percussion and kora, hopeful but tender, slow build, no vocals",
+  "source": "ElevenLabs Music"
+ },
+ "drama-tension": {
+  "file": "music/drama-tension.mp3",
+  "prompt": "Dark suspenseful cinematic underscore, low pulsing synth, tense strings, distant talking drum hits, mysterious and dramatic, no vocals, sits under a voiceover",
+  "source": "ElevenLabs Music"
+ },
+ "triumph-uplifting": {
+  "file": "music/triumph-uplifting.mp3",
+  "prompt": "Uplifting triumphant cinematic underscore, piano, swelling strings, light Afro percussion, victory and hope, builds to a warm finish, no vocals",
+  "source": "ElevenLabs Music"
+ }
+}
