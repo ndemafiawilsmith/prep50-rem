@@ -21,3 +21,11 @@ Pronunciation fixes live in `PRONOUNCE` in `scripts/tts.py`. The voice is fed th
 6. Live editor: `npx remotion studio`
 
 The ElevenLabs key is injected by the cloud environment's network proxy and is never stored in this repo.
+
+## Google Drive
+Videos go in **Prep50 · Wounds to Wings / Wounds to Wings Videos** (folder ID `1qTDlN43flZyak6M5BNqydmLKBNFAu1jz`).
+Name each upload `<Title> NN.mp4`, numbered in posting order:
+
+| # | Drive name | Source |
+|---|---|---|
+| 01 | JAMB Novel Switch 01.mp4 | out/novel-switch.mp4 |
