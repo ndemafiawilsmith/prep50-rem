@@ -98,7 +98,20 @@ export const SceneSfx: React.FC<{scene: Scene; durationInFrames: number; video: 
 			{custom.map((n, i) => (
 				<Sfx key={n + i} name={n} at={10 + i * 18} volume={0.55} />
 			))}
-			{v === 'quiz-q' || v === 'question' ? (
+			{v === 'ep-open' ? (
+				<>
+					<Sfx name="whoosh-heavy" at={0} volume={0.5} />
+					<Sfx name="impact-hit" at={5} volume={0.5} />
+				</>
+			) : null}
+			{v === 'ep-prev' ? <Sfx name="rm-page-turn" at={2} volume={0.5} /> : null}
+			{v === 'ep-next' ? (
+				<>
+					<Sfx name="riser" at={0} volume={0.45} />
+					<Sfx name="impact-hit" at={6} volume={0.45} />
+				</>
+			) : null}
+			{v === 'quiz-q' || v === 'question' || v === 'ep-quiz-q' ? (
 				<>
 					{[10, 18, 26, 34].map((at) => (
 						<Sfx key={at} name="pop" at={at} volume={0.3} />
@@ -106,7 +119,7 @@ export const SceneSfx: React.FC<{scene: Scene; durationInFrames: number; video: 
 					<Sfx name="countdown" at={durationInFrames - 6 - 3 * 30} volume={0.6} />
 				</>
 			) : null}
-			{v === 'quiz-a' || v === 'answer' ? (
+			{v === 'quiz-a' || v === 'answer' || v === 'ep-quiz-a' ? (
 				<>
 					<Sfx name="correct" at={2} volume={0.7} />
 					<Sfx name="crowd-ooh" at={8} volume={0.25} />

@@ -1,0 +1,976 @@
+[
+ {
+  "id": "s1",
+  "visual": "ep-open",
+  "title": "He's Choking, Please!",
+  "image": "ill/w2w-ep01/b1.jpg",
+  "music": "drama-tension",
+  "text": "Wounds to Wings, episode one. JAMB's new novel, scene by scene. He's choking, please!",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 1,
+  "audio": "audio/w2w-ep01/s1.mp3",
+  "duration": 5.387,
+  "words": [
+   {
+    "word": "Wounds",
+    "start": 0.0,
+    "end": 0.244
+   },
+   {
+    "word": "to",
+    "start": 0.29,
+    "end": 0.372
+   },
+   {
+    "word": "Wings,",
+    "start": 0.453,
+    "end": 0.743
+   },
+   {
+    "word": "episode",
+    "start": 0.778,
+    "end": 1.254
+   },
+   {
+    "word": "one.",
+    "start": 1.312,
+    "end": 1.614
+   },
+   {
+    "word": "JAMB's",
+    "start": 1.939,
+    "end": 2.206
+   },
+   {
+    "word": "new",
+    "start": 2.264,
+    "end": 2.392
+   },
+   {
+    "word": "novel,",
+    "start": 2.438,
+    "end": 2.775
+   },
+   {
+    "word": "scene",
+    "start": 2.81,
+    "end": 3.065
+   },
+   {
+    "word": "by",
+    "start": 3.111,
+    "end": 3.216
+   },
+   {
+    "word": "scene.",
+    "start": 3.286,
+    "end": 3.634
+   },
+   {
+    "word": "He's",
+    "start": 3.913,
+    "end": 4.098
+   },
+   {
+    "word": "choking,",
+    "start": 4.145,
+    "end": 4.598
+   },
+   {
+    "word": "please!",
+    "start": 4.621,
+    "end": 5.387
+   }
+  ]
+ },
+ {
+  "id": "b1",
+  "visual": "ill-beat",
+  "beat": 0,
+  "image": "ill/w2w-ep01/b1.jpg",
+  "text": "The novel opens with a scream. 'He's choking, please!' Uncle Deji shouts it at the Accident and Emergency Unit of a hospital.",
+  "card": "Opening line: 'He's choking, please!'",
+  "style": "quote",
+  "sfx": [
+   "heartbeat"
+  ],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 1,
+  "audio": "audio/w2w-ep01/b1.mp3",
+  "duration": 7.477,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.128
+   },
+   {
+    "word": "novel",
+    "start": 0.186,
+    "end": 0.441
+   },
+   {
+    "word": "opens",
+    "start": 0.476,
+    "end": 0.766
+   },
+   {
+    "word": "with",
+    "start": 0.789,
+    "end": 0.917
+   },
+   {
+    "word": "a",
+    "start": 0.952,
+    "end": 0.987
+   },
+   {
+    "word": "scream.",
+    "start": 1.033,
+    "end": 1.509
+   },
+   {
+    "word": "'He's",
+    "start": 1.788,
+    "end": 1.997
+   },
+   {
+    "word": "choking,",
+    "start": 2.032,
+    "end": 2.392
+   },
+   {
+    "word": "please!'",
+    "start": 2.415,
+    "end": 2.926
+   },
+   {
+    "word": "Uncle",
+    "start": 3.251,
+    "end": 3.529
+   },
+   {
+    "word": "Deji",
+    "start": 3.576,
+    "end": 3.82
+   },
+   {
+    "word": "shouts",
+    "start": 3.878,
+    "end": 4.18
+   },
+   {
+    "word": "it",
+    "start": 4.238,
+    "end": 4.331
+   },
+   {
+    "word": "at",
+    "start": 4.389,
+    "end": 4.458
+   },
+   {
+    "word": "the",
+    "start": 4.481,
+    "end": 4.563
+   },
+   {
+    "word": "Accident",
+    "start": 4.656,
+    "end": 5.166
+   },
+   {
+    "word": "and",
+    "start": 5.224,
+    "end": 5.306
+   },
+   {
+    "word": "Emergency",
+    "start": 5.352,
+    "end": 5.851
+   },
+   {
+    "word": "Unit",
+    "start": 5.933,
+    "end": 6.142
+   },
+   {
+    "word": "of",
+    "start": 6.211,
+    "end": 6.304
+   },
+   {
+    "word": "a",
+    "start": 6.385,
+    "end": 6.409
+   },
+   {
+    "word": "hospital.",
+    "start": 6.478,
+    "end": 7.477
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "visual": "ill-beat",
+  "beat": 1,
+  "image": "ill/w2w-ep01/b2.jpg",
+  "text": "Our narrator is Ade. He says each time he remembers those words, he feels the same terror and pain. It reminds him how fragile life is.",
+  "card": "Narrator: Ade (first person)",
+  "style": "card",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 1,
+  "audio": "audio/w2w-ep01/b2.mp3",
+  "duration": 8.777,
+  "words": [
+   {
+    "word": "Our",
+    "start": 0.0,
+    "end": 0.197
+   },
+   {
+    "word": "narrator",
+    "start": 0.255,
+    "end": 0.697
+   },
+   {
+    "word": "is",
+    "start": 0.766,
+    "end": 0.848
+   },
+   {
+    "word": "Ade.",
+    "start": 0.964,
+    "end": 1.591
+   },
+   {
+    "word": "He",
+    "start": 1.916,
+    "end": 2.032
+   },
+   {
+    "word": "says",
+    "start": 2.09,
+    "end": 2.31
+   },
+   {
+    "word": "each",
+    "start": 2.38,
+    "end": 2.554
+   },
+   {
+    "word": "time",
+    "start": 2.612,
+    "end": 2.81
+   },
+   {
+    "word": "he",
+    "start": 2.833,
+    "end": 2.879
+   },
+   {
+    "word": "remembers",
+    "start": 2.949,
+    "end": 3.39
+   },
+   {
+    "word": "those",
+    "start": 3.425,
+    "end": 3.634
+   },
+   {
+    "word": "words,",
+    "start": 3.669,
+    "end": 4.04
+   },
+   {
+    "word": "he",
+    "start": 4.249,
+    "end": 4.342
+   },
+   {
+    "word": "feels",
+    "start": 4.412,
+    "end": 4.632
+   },
+   {
+    "word": "the",
+    "start": 4.667,
+    "end": 4.737
+   },
+   {
+    "word": "same",
+    "start": 4.795,
+    "end": 5.004
+   },
+   {
+    "word": "terror",
+    "start": 5.05,
+    "end": 5.375
+   },
+   {
+    "word": "and",
+    "start": 5.433,
+    "end": 5.538
+   },
+   {
+    "word": "pain.",
+    "start": 5.631,
+    "end": 6.026
+   },
+   {
+    "word": "It",
+    "start": 6.409,
+    "end": 6.548
+   },
+   {
+    "word": "reminds",
+    "start": 6.606,
+    "end": 6.943
+   },
+   {
+    "word": "him",
+    "start": 6.978,
+    "end": 7.07
+   },
+   {
+    "word": "how",
+    "start": 7.129,
+    "end": 7.245
+   },
+   {
+    "word": "fragile",
+    "start": 7.314,
+    "end": 7.767
+   },
+   {
+    "word": "life",
+    "start": 7.814,
+    "end": 8.104
+   },
+   {
+    "word": "is.",
+    "start": 8.139,
+    "end": 8.777
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "visual": "ill-beat",
+  "beat": 2,
+  "image": "ill/w2w-ep01/b3.jpg",
+  "text": "So how did they get there? It was a Monday morning. Ade, his dad and Uncle Deji were on a trip to the zoo.",
+  "card": "Monday morning · trip to the zoo",
+  "style": "card",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 1,
+  "audio": "audio/w2w-ep01/b3.mp3",
+  "duration": 6.409,
+  "words": [
+   {
+    "word": "So",
+    "start": 0.0,
+    "end": 0.174
+   },
+   {
+    "word": "how",
+    "start": 0.232,
+    "end": 0.325
+   },
+   {
+    "word": "did",
+    "start": 0.372,
+    "end": 0.488
+   },
+   {
+    "word": "they",
+    "start": 0.511,
+    "end": 0.627
+   },
+   {
+    "word": "get",
+    "start": 0.673,
+    "end": 0.848
+   },
+   {
+    "word": "there?",
+    "start": 0.906,
+    "end": 1.265
+   },
+   {
+    "word": "It",
+    "start": 1.544,
+    "end": 1.683
+   },
+   {
+    "word": "was",
+    "start": 1.73,
+    "end": 1.846
+   },
+   {
+    "word": "a",
+    "start": 1.892,
+    "end": 1.916
+   },
+   {
+    "word": "Monday",
+    "start": 1.985,
+    "end": 2.276
+   },
+   {
+    "word": "morning.",
+    "start": 2.334,
+    "end": 2.752
+   },
+   {
+    "word": "Ade,",
+    "start": 3.135,
+    "end": 3.506
+   },
+   {
+    "word": "his",
+    "start": 3.529,
+    "end": 3.657
+   },
+   {
+    "word": "dad",
+    "start": 3.715,
+    "end": 3.913
+   },
+   {
+    "word": "and",
+    "start": 3.959,
+    "end": 4.029
+   },
+   {
+    "word": "Uncle",
+    "start": 4.098,
+    "end": 4.354
+   },
+   {
+    "word": "Deji",
+    "start": 4.4,
+    "end": 4.656
+   },
+   {
+    "word": "were",
+    "start": 4.714,
+    "end": 4.853
+   },
+   {
+    "word": "on",
+    "start": 4.888,
+    "end": 4.957
+   },
+   {
+    "word": "a",
+    "start": 5.016,
+    "end": 5.039
+   },
+   {
+    "word": "trip",
+    "start": 5.085,
+    "end": 5.317
+   },
+   {
+    "word": "to",
+    "start": 5.375,
+    "end": 5.433
+   },
+   {
+    "word": "the",
+    "start": 5.503,
+    "end": 5.584
+   },
+   {
+    "word": "zoo.",
+    "start": 5.654,
+    "end": 6.409
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "visual": "ill-beat",
+  "beat": 3,
+  "image": "ill/w2w-ep01/b4.jpg",
+  "text": "The trip was supposed to celebrate Ade. Instead, in his own words, it turned out making him fatherless.",
+  "card": "'...it turned out making me fatherless.'",
+  "style": "stamp",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 1,
+  "audio": "audio/w2w-ep01/b4.mp3",
+  "duration": 7.477,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.139
+   },
+   {
+    "word": "trip",
+    "start": 0.197,
+    "end": 0.406
+   },
+   {
+    "word": "was",
+    "start": 0.464,
+    "end": 0.604
+   },
+   {
+    "word": "supposed",
+    "start": 0.65,
+    "end": 0.998
+   },
+   {
+    "word": "to",
+    "start": 1.022,
+    "end": 1.08
+   },
+   {
+    "word": "celebrate",
+    "start": 1.138,
+    "end": 1.73
+   },
+   {
+    "word": "Ade.",
+    "start": 1.811,
+    "end": 2.368
+   },
+   {
+    "word": "Instead,",
+    "start": 2.752,
+    "end": 3.297
+   },
+   {
+    "word": "in",
+    "start": 3.344,
+    "end": 3.448
+   },
+   {
+    "word": "his",
+    "start": 3.506,
+    "end": 3.622
+   },
+   {
+    "word": "own",
+    "start": 3.692,
+    "end": 3.889
+   },
+   {
+    "word": "words,",
+    "start": 3.947,
+    "end": 4.331
+   },
+   {
+    "word": "it",
+    "start": 4.772,
+    "end": 4.923
+   },
+   {
+    "word": "turned",
+    "start": 4.969,
+    "end": 5.271
+   },
+   {
+    "word": "out",
+    "start": 5.341,
+    "end": 5.503
+   },
+   {
+    "word": "making",
+    "start": 5.584,
+    "end": 5.851
+   },
+   {
+    "word": "him",
+    "start": 5.909,
+    "end": 6.002
+   },
+   {
+    "word": "fatherless.",
+    "start": 6.084,
+    "end": 7.477
+   }
+  ]
+ },
+ {
+  "id": "q",
+  "visual": "ep-quiz-q",
+  "quiz": {
+   "question": "The trip to the zoo happened on a ...",
+   "options": {
+    "A": "Saturday morning",
+    "B": "Monday morning",
+    "C": "Sunday afternoon",
+    "D": "Friday evening"
+   },
+   "answer": "B"
+  },
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 1,
+  "text": "JAMB-style question. The trip to the zoo happened on a... Saturday morning, Monday morning, Sunday afternoon, or Friday evening?",
+  "audio": "audio/w2w-ep01/q.mp3",
+  "duration": 8.916,
+  "words": [
+   {
+    "word": "JAMB-style",
+    "start": 0.0,
+    "end": 0.662
+   },
+   {
+    "word": "question.",
+    "start": 0.708,
+    "end": 1.358
+   },
+   {
+    "word": "The",
+    "start": 1.683,
+    "end": 1.811
+   },
+   {
+    "word": "trip",
+    "start": 1.858,
+    "end": 2.043
+   },
+   {
+    "word": "to",
+    "start": 2.09,
+    "end": 2.148
+   },
+   {
+    "word": "the",
+    "start": 2.194,
+    "end": 2.276
+   },
+   {
+    "word": "zoo",
+    "start": 2.357,
+    "end": 2.496
+   },
+   {
+    "word": "happened",
+    "start": 2.554,
+    "end": 2.914
+   },
+   {
+    "word": "on",
+    "start": 3.007,
+    "end": 3.146
+   },
+   {
+    "word": "a...",
+    "start": 3.274,
+    "end": 3.576
+   },
+   {
+    "word": "Saturday",
+    "start": 3.959,
+    "end": 4.354
+   },
+   {
+    "word": "morning,",
+    "start": 4.412,
+    "end": 4.923
+   },
+   {
+    "word": "Monday",
+    "start": 5.306,
+    "end": 5.619
+   },
+   {
+    "word": "morning,",
+    "start": 5.677,
+    "end": 6.177
+   },
+   {
+    "word": "Sunday",
+    "start": 6.502,
+    "end": 6.838
+   },
+   {
+    "word": "afternoon,",
+    "start": 6.873,
+    "end": 7.384
+   },
+   {
+    "word": "or",
+    "start": 7.43,
+    "end": 7.581
+   },
+   {
+    "word": "Friday",
+    "start": 7.651,
+    "end": 7.964
+   },
+   {
+    "word": "evening?",
+    "start": 8.011,
+    "end": 8.916
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "visual": "ep-quiz-a",
+  "quiz": {
+   "question": "The trip to the zoo happened on a ...",
+   "options": {
+    "A": "Saturday morning",
+    "B": "Monday morning",
+    "C": "Sunday afternoon",
+    "D": "Friday evening"
+   },
+   "answer": "B"
+  },
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 1,
+  "text": "The answer is B. Monday morning. This exact question is on the Prep50 app.",
+  "audio": "audio/w2w-ep01/a.mp3",
+  "duration": 6.037,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.197
+   },
+   {
+    "word": "answer",
+    "start": 0.279,
+    "end": 0.592
+   },
+   {
+    "word": "is",
+    "start": 0.662,
+    "end": 0.929
+   },
+   {
+    "word": "B.",
+    "start": 1.254,
+    "end": 1.44
+   },
+   {
+    "word": "Monday",
+    "start": 1.509,
+    "end": 1.846
+   },
+   {
+    "word": "morning.",
+    "start": 1.904,
+    "end": 2.31
+   },
+   {
+    "word": "This",
+    "start": 2.635,
+    "end": 2.821
+   },
+   {
+    "word": "exact",
+    "start": 2.891,
+    "end": 3.204
+   },
+   {
+    "word": "question",
+    "start": 3.274,
+    "end": 3.75
+   },
+   {
+    "word": "is",
+    "start": 4.261,
+    "end": 4.412
+   },
+   {
+    "word": "on",
+    "start": 4.47,
+    "end": 4.528
+   },
+   {
+    "word": "the",
+    "start": 4.563,
+    "end": 4.632
+   },
+   {
+    "word": "Prep50",
+    "start": 4.679,
+    "end": 5.224
+   },
+   {
+    "word": "app.",
+    "start": 5.341,
+    "end": 6.037
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "visual": "ep-next",
+  "title": "8 A's and a Zoo Trip",
+  "image": "ill/w2w-ep02/b1.jpg",
+  "text": "Next episode: why were they going to the zoo? Eight A's.",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 1,
+  "audio": "audio/w2w-ep01/next.mp3",
+  "duration": 4.737,
+  "words": [
+   {
+    "word": "Next",
+    "start": 0.0,
+    "end": 0.267
+   },
+   {
+    "word": "episode:",
+    "start": 0.313,
+    "end": 0.952
+   },
+   {
+    "word": "why",
+    "start": 1.393,
+    "end": 1.579
+   },
+   {
+    "word": "were",
+    "start": 1.637,
+    "end": 1.776
+   },
+   {
+    "word": "they",
+    "start": 1.811,
+    "end": 1.916
+   },
+   {
+    "word": "going",
+    "start": 1.962,
+    "end": 2.159
+   },
+   {
+    "word": "to",
+    "start": 2.206,
+    "end": 2.276
+   },
+   {
+    "word": "the",
+    "start": 2.345,
+    "end": 2.415
+   },
+   {
+    "word": "zoo?",
+    "start": 2.485,
+    "end": 2.902
+   },
+   {
+    "word": "Eight",
+    "start": 3.344,
+    "end": 3.669
+   },
+   {
+    "word": "A's.",
+    "start": 3.796,
+    "end": 4.737
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-ep01/cta.mp3",
+  "duration": 5.294,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.302
+   },
+   {
+    "word": "for",
+    "start": 0.348,
+    "end": 0.441
+   },
+   {
+    "word": "the",
+    "start": 0.476,
+    "end": 0.546
+   },
+   {
+    "word": "next",
+    "start": 0.592,
+    "end": 0.813
+   },
+   {
+    "word": "episode.",
+    "start": 0.848,
+    "end": 1.44
+   },
+   {
+    "word": "And",
+    "start": 1.765,
+    "end": 1.95
+   },
+   {
+    "word": "practise",
+    "start": 2.02,
+    "end": 2.45
+   },
+   {
+    "word": "every",
+    "start": 2.485,
+    "end": 2.717
+   },
+   {
+    "word": "Wounds",
+    "start": 2.763,
+    "end": 2.995
+   },
+   {
+    "word": "to",
+    "start": 3.042,
+    "end": 3.123
+   },
+   {
+    "word": "Wings",
+    "start": 3.181,
+    "end": 3.437
+   },
+   {
+    "word": "question",
+    "start": 3.483,
+    "end": 3.82
+   },
+   {
+    "word": "on",
+    "start": 3.889,
+    "end": 3.959
+   },
+   {
+    "word": "the",
+    "start": 3.994,
+    "end": 4.063
+   },
+   {
+    "word": "Prep50",
+    "start": 4.122,
+    "end": 4.656
+   },
+   {
+    "word": "app.",
+    "start": 4.737,
+    "end": 5.294
+   }
+  ]
+ }
+]

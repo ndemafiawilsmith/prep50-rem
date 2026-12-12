@@ -45,6 +45,40 @@ def story_scenes(s):
     return scenes
 
 
+EP_CTA = "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app."
+
+
+def load_bank():
+    import csv
+    path = os.path.join(root, '..', 'content', 'prep50_w2w_questions.csv')
+    return {r['question_id']: r for r in csv.DictReader(open(path, encoding='utf-8'))} if os.path.exists(path) else {}
+
+
+def episode_scenes(e, bank, nxt=None):
+    q = bank[e['questionId']]
+    cap = lambda t: t[:1].upper() + t[1:]
+    quiz = {'question': q['question'].replace('\n', ' ').strip() + ' ...', 'options': {k: cap(q[f'option_{k.lower()}']) for k in 'ABCD'}, 'answer': q['correct_option']}
+    common = {'chapter': e['chapter'], 'chapterTitle': e['chapterTitle'], 'episode': e['episode']}
+    img = lambda ref: f"ill/{ref}.jpg"
+    first = img(f"{e['id']}/{e['beats'][0]['id']}")
+    scenes = [{'id': 's1', 'visual': 'ep-open', 'title': e['title'], 'image': first, 'music': e.get('music'), 'text': e['open'], **common}]
+    if e.get('previously'):
+        scenes.append({'id': 'prev', 'visual': 'ep-prev', 'image': img(e['previously']['image']), 'text': e['previously']['text'], **common})
+    for i, b in enumerate(e['beats']):
+        im = b.get('image', {})
+        src = img(im['reuse']) if 'reuse' in im else img(f"{e['id']}/{b['id']}")
+        scenes.append({'id': b['id'], 'visual': 'ill-beat', 'beat': i, 'image': src, 'text': b['text'], 'card': b.get('card'),
+                       'style': b.get('style', 'card'), 'sfx': b.get('sfx', []), **common})
+    ans = q['correct_option']
+    scenes += [
+        {'id': 'q', 'visual': 'ep-quiz-q', 'quiz': quiz, **common, 'text': f"JAMB-style question. {e.get('spokenQuestion', q['question'])}"},
+        {'id': 'a', 'visual': 'ep-quiz-a', 'quiz': quiz, **common, 'text': f"The answer is {ans}. {quiz['options'][ans]}. This exact question is on the Prep50 app."},
+        {'id': 'next', 'visual': 'ep-next', 'title': e['next']['title'], 'image': img(e['next'].get('image') or (f"{nxt['id']}/{nxt['beats'][0]['id']}" if nxt else f"{e['id']}/{e['beats'][-1]['id']}")), 'text': e['next']['text'], **common},
+        {'id': 'cta', 'visual': 'cta', 'line1': 'Every W2W question', 'line2': 'Download Prep50', 'text': EP_CTA},
+    ]
+    return scenes
+
+
 def spoken(text):
     for show, say in PRONOUNCE.items():
         text = re.sub(rf'\b{re.escape(show)}\b', say, text)
@@ -120,7 +154,10 @@ def build(vid, scenes, voice):
     print(vid, round(sum(m['duration'] for m in manifest), 1), 's')
 
 
-videos = {**{k: v for k, v in cfg['videos'].items()}, **{s['id']: story_scenes(s) for s in stories}}
+episodes = json.load(open(os.path.join(root, 'scripts', 'episodes.json')))['episodes']
+bank = load_bank()
+videos = {**{k: v for k, v in cfg['videos'].items()}, **{s['id']: story_scenes(s) for s in stories},
+          **{e['id']: episode_scenes(e, bank, episodes[i + 1] if i + 1 < len(episodes) else None) for i, e in enumerate(episodes)}}
 only = sys.argv[1:]
 for vid, scenes in videos.items():
     if not only or vid in only:

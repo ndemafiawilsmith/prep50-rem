@@ -1,0 +1,79 @@
+{
+ "key": [
+  "The answer is B. Uncle Deji. This exact question is on the Prep50 app.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 5.108,
+ "words": [
+  {
+   "word": "The",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "word": "answer",
+   "start": 0.197,
+   "end": 0.511
+  },
+  {
+   "word": "is",
+   "start": 0.604,
+   "end": 0.697
+  },
+  {
+   "word": "B.",
+   "start": 0.789,
+   "end": 1.033
+  },
+  {
+   "word": "Uncle",
+   "start": 1.068,
+   "end": 1.358
+  },
+  {
+   "word": "Deji.",
+   "start": 1.405,
+   "end": 1.858
+  },
+  {
+   "word": "This",
+   "start": 2.183,
+   "end": 2.403
+  },
+  {
+   "word": "exact",
+   "start": 2.473,
+   "end": 2.798
+  },
+  {
+   "word": "question",
+   "start": 2.844,
+   "end": 3.204
+  },
+  {
+   "word": "is",
+   "start": 3.274,
+   "end": 3.344
+  },
+  {
+   "word": "on",
+   "start": 3.402,
+   "end": 3.483
+  },
+  {
+   "word": "the",
+   "start": 3.518,
+   "end": 3.587
+  },
+  {
+   "word": "Prep50",
+   "start": 3.634,
+   "end": 4.284
+  },
+  {
+   "word": "app.",
+   "start": 4.4,
+   "end": 5.108
+  }
+ ]
+}

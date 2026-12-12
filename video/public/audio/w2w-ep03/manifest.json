@@ -1,0 +1,986 @@
+[
+ {
+  "id": "s1",
+  "visual": "ep-open",
+  "title": "Seizure at the Wheel",
+  "image": "ill/w2w-ep03/b1.jpg",
+  "music": "drama-tension",
+  "text": "Wounds to Wings, episode three. Seizure at the wheel.",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 3,
+  "audio": "audio/w2w-ep03/s1.mp3",
+  "duration": 4.319,
+  "words": [
+   {
+    "word": "Wounds",
+    "start": 0.0,
+    "end": 0.337
+   },
+   {
+    "word": "to",
+    "start": 0.383,
+    "end": 0.476
+   },
+   {
+    "word": "Wings,",
+    "start": 0.557,
+    "end": 1.022
+   },
+   {
+    "word": "episode",
+    "start": 1.196,
+    "end": 1.73
+   },
+   {
+    "word": "three.",
+    "start": 1.776,
+    "end": 2.159
+   },
+   {
+    "word": "Seizure",
+    "start": 2.763,
+    "end": 3.146
+   },
+   {
+    "word": "at",
+    "start": 3.17,
+    "end": 3.239
+   },
+   {
+    "word": "the",
+    "start": 3.274,
+    "end": 3.344
+   },
+   {
+    "word": "wheel.",
+    "start": 3.402,
+    "end": 4.319
+   }
+  ]
+ },
+ {
+  "id": "prev",
+  "visual": "ep-prev",
+  "image": "ill/w2w-ep02/b3.jpg",
+  "text": "Previously: Ade got eight A's in WAEC, and Dad was driving them to the zoo to celebrate.",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 3,
+  "audio": "audio/w2w-ep03/prev.mp3",
+  "duration": 6.316,
+  "words": [
+   {
+    "word": "Previously:",
+    "start": 0.0,
+    "end": 0.801
+   },
+   {
+    "word": "Ade",
+    "start": 1.126,
+    "end": 1.451
+   },
+   {
+    "word": "got",
+    "start": 1.509,
+    "end": 1.683
+   },
+   {
+    "word": "eight",
+    "start": 1.741,
+    "end": 1.985
+   },
+   {
+    "word": "A's",
+    "start": 2.101,
+    "end": 2.31
+   },
+   {
+    "word": "in",
+    "start": 2.392,
+    "end": 2.461
+   },
+   {
+    "word": "WAEC,",
+    "start": 2.519,
+    "end": 3.111
+   },
+   {
+    "word": "and",
+    "start": 3.437,
+    "end": 3.587
+   },
+   {
+    "word": "Dad",
+    "start": 3.657,
+    "end": 3.866
+   },
+   {
+    "word": "was",
+    "start": 3.924,
+    "end": 4.04
+   },
+   {
+    "word": "driving",
+    "start": 4.087,
+    "end": 4.377
+   },
+   {
+    "word": "them",
+    "start": 4.423,
+    "end": 4.54
+   },
+   {
+    "word": "to",
+    "start": 4.598,
+    "end": 4.69
+   },
+   {
+    "word": "the",
+    "start": 4.737,
+    "end": 4.818
+   },
+   {
+    "word": "zoo",
+    "start": 4.865,
+    "end": 5.016
+   },
+   {
+    "word": "to",
+    "start": 5.062,
+    "end": 5.132
+   },
+   {
+    "word": "celebrate.",
+    "start": 5.178,
+    "end": 6.316
+   }
+  ]
+ },
+ {
+  "id": "b1",
+  "visual": "ill-beat",
+  "beat": 0,
+  "image": "ill/w2w-ep03/b1.jpg",
+  "text": "Then, without warning, Dad had a seizure. His eyes widened, his face stretched taut, as if he was trying to scream but unable to.",
+  "card": "'...as if he was trying to scream' = Simile",
+  "style": "quote",
+  "sfx": [
+   "heartbeat"
+  ],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 3,
+  "audio": "audio/w2w-ep03/b1.mp3",
+  "duration": 8.777,
+  "words": [
+   {
+    "word": "Then,",
+    "start": 0.0,
+    "end": 0.221
+   },
+   {
+    "word": "without",
+    "start": 0.244,
+    "end": 0.569
+   },
+   {
+    "word": "warning,",
+    "start": 0.639,
+    "end": 0.964
+   },
+   {
+    "word": "Dad",
+    "start": 0.987,
+    "end": 1.161
+   },
+   {
+    "word": "had",
+    "start": 1.207,
+    "end": 1.324
+   },
+   {
+    "word": "a",
+    "start": 1.382,
+    "end": 1.405
+   },
+   {
+    "word": "seizure.",
+    "start": 1.463,
+    "end": 2.032
+   },
+   {
+    "word": "His",
+    "start": 2.415,
+    "end": 2.601
+   },
+   {
+    "word": "eyes",
+    "start": 2.694,
+    "end": 2.949
+   },
+   {
+    "word": "widened,",
+    "start": 3.019,
+    "end": 3.692
+   },
+   {
+    "word": "his",
+    "start": 4.017,
+    "end": 4.156
+   },
+   {
+    "word": "face",
+    "start": 4.249,
+    "end": 4.505
+   },
+   {
+    "word": "stretched",
+    "start": 4.528,
+    "end": 4.923
+   },
+   {
+    "word": "taut,",
+    "start": 4.992,
+    "end": 5.399
+   },
+   {
+    "word": "as",
+    "start": 5.445,
+    "end": 5.608
+   },
+   {
+    "word": "if",
+    "start": 5.666,
+    "end": 5.77
+   },
+   {
+    "word": "he",
+    "start": 5.84,
+    "end": 5.898
+   },
+   {
+    "word": "was",
+    "start": 5.968,
+    "end": 6.084
+   },
+   {
+    "word": "trying",
+    "start": 6.13,
+    "end": 6.339
+   },
+   {
+    "word": "to",
+    "start": 6.385,
+    "end": 6.432
+   },
+   {
+    "word": "scream",
+    "start": 6.502,
+    "end": 6.873
+   },
+   {
+    "word": "but",
+    "start": 7.314,
+    "end": 7.558
+   },
+   {
+    "word": "unable",
+    "start": 7.628,
+    "end": 8.046
+   },
+   {
+    "word": "to.",
+    "start": 8.104,
+    "end": 8.777
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "visual": "ill-beat",
+  "beat": 1,
+  "image": "ill/w2w-ep03/b2.jpg",
+  "text": "His hands began to fumble at the steering, and the tyres screeched in protest.",
+  "card": "Hands fumble · tyres screech",
+  "style": "card",
+  "sfx": [
+   "tyre-screech"
+  ],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 3,
+  "audio": "audio/w2w-ep03/b2.mp3",
+  "duration": 4.923,
+  "words": [
+   {
+    "word": "His",
+    "start": 0.0,
+    "end": 0.197
+   },
+   {
+    "word": "hands",
+    "start": 0.267,
+    "end": 0.499
+   },
+   {
+    "word": "began",
+    "start": 0.557,
+    "end": 0.801
+   },
+   {
+    "word": "to",
+    "start": 0.848,
+    "end": 0.917
+   },
+   {
+    "word": "fumble",
+    "start": 0.987,
+    "end": 1.358
+   },
+   {
+    "word": "at",
+    "start": 1.393,
+    "end": 1.474
+   },
+   {
+    "word": "the",
+    "start": 1.498,
+    "end": 1.567
+   },
+   {
+    "word": "steering,",
+    "start": 1.602,
+    "end": 2.194
+   },
+   {
+    "word": "and",
+    "start": 2.403,
+    "end": 2.566
+   },
+   {
+    "word": "the",
+    "start": 2.601,
+    "end": 2.67
+   },
+   {
+    "word": "tyres",
+    "start": 2.74,
+    "end": 3.158
+   },
+   {
+    "word": "screeched",
+    "start": 3.216,
+    "end": 3.634
+   },
+   {
+    "word": "in",
+    "start": 3.68,
+    "end": 3.75
+   },
+   {
+    "word": "protest.",
+    "start": 3.82,
+    "end": 4.923
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "visual": "ill-beat",
+  "beat": 2,
+  "image": "ill/w2w-ep03/b3.jpg",
+  "text": "Uncle Deji, sitting beside him, noticed early. He grabbed the steering wheel, parked the car, and switched seats with Ade's father.",
+  "card": "Uncle Deji: grabbed the wheel, parked, switched seats",
+  "style": "card",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 3,
+  "audio": "audio/w2w-ep03/b3.mp3",
+  "duration": 8.916,
+  "words": [
+   {
+    "word": "Uncle",
+    "start": 0.0,
+    "end": 0.337
+   },
+   {
+    "word": "Deji,",
+    "start": 0.383,
+    "end": 0.755
+   },
+   {
+    "word": "sitting",
+    "start": 0.789,
+    "end": 1.068
+   },
+   {
+    "word": "beside",
+    "start": 1.103,
+    "end": 1.474
+   },
+   {
+    "word": "him,",
+    "start": 1.509,
+    "end": 1.846
+   },
+   {
+    "word": "noticed",
+    "start": 2.171,
+    "end": 2.577
+   },
+   {
+    "word": "early.",
+    "start": 2.647,
+    "end": 3.123
+   },
+   {
+    "word": "He",
+    "start": 3.506,
+    "end": 3.611
+   },
+   {
+    "word": "grabbed",
+    "start": 3.68,
+    "end": 3.936
+   },
+   {
+    "word": "the",
+    "start": 3.959,
+    "end": 4.029
+   },
+   {
+    "word": "steering",
+    "start": 4.063,
+    "end": 4.435
+   },
+   {
+    "word": "wheel,",
+    "start": 4.481,
+    "end": 4.865
+   },
+   {
+    "word": "parked",
+    "start": 5.074,
+    "end": 5.364
+   },
+   {
+    "word": "the",
+    "start": 5.387,
+    "end": 5.457
+   },
+   {
+    "word": "car,",
+    "start": 5.526,
+    "end": 5.991
+   },
+   {
+    "word": "and",
+    "start": 6.269,
+    "end": 6.467
+   },
+   {
+    "word": "switched",
+    "start": 6.56,
+    "end": 6.978
+   },
+   {
+    "word": "seats",
+    "start": 7.094,
+    "end": 7.384
+   },
+   {
+    "word": "with",
+    "start": 7.419,
+    "end": 7.558
+   },
+   {
+    "word": "Ade's",
+    "start": 7.628,
+    "end": 7.988
+   },
+   {
+    "word": "father.",
+    "start": 8.046,
+    "end": 8.916
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "visual": "ill-beat",
+  "beat": 3,
+  "image": "ill/w2w-ep03/b4.jpg",
+  "text": "Then he drove with forced focus, at an insane speed, to the nearest hospital, as the seizure gradually stopped.",
+  "card": "Destination: the nearest hospital",
+  "style": "big",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 3,
+  "audio": "audio/w2w-ep03/b4.mp3",
+  "duration": 7.338,
+  "words": [
+   {
+    "word": "Then",
+    "start": 0.0,
+    "end": 0.197
+   },
+   {
+    "word": "he",
+    "start": 0.255,
+    "end": 0.313
+   },
+   {
+    "word": "drove",
+    "start": 0.372,
+    "end": 0.615
+   },
+   {
+    "word": "with",
+    "start": 0.65,
+    "end": 0.789
+   },
+   {
+    "word": "forced",
+    "start": 0.871,
+    "end": 1.138
+   },
+   {
+    "word": "focus,",
+    "start": 1.207,
+    "end": 1.683
+   },
+   {
+    "word": "at",
+    "start": 1.707,
+    "end": 1.846
+   },
+   {
+    "word": "an",
+    "start": 1.904,
+    "end": 1.985
+   },
+   {
+    "word": "insane",
+    "start": 2.055,
+    "end": 2.473
+   },
+   {
+    "word": "speed,",
+    "start": 2.508,
+    "end": 3.053
+   },
+   {
+    "word": "to",
+    "start": 3.297,
+    "end": 3.413
+   },
+   {
+    "word": "the",
+    "start": 3.483,
+    "end": 3.553
+   },
+   {
+    "word": "nearest",
+    "start": 3.599,
+    "end": 3.924
+   },
+   {
+    "word": "hospital,",
+    "start": 3.971,
+    "end": 4.725
+   },
+   {
+    "word": "as",
+    "start": 4.934,
+    "end": 5.085
+   },
+   {
+    "word": "the",
+    "start": 5.132,
+    "end": 5.201
+   },
+   {
+    "word": "seizure",
+    "start": 5.248,
+    "end": 5.677
+   },
+   {
+    "word": "gradually",
+    "start": 5.793,
+    "end": 6.293
+   },
+   {
+    "word": "stopped.",
+    "start": 6.339,
+    "end": 7.338
+   }
+  ]
+ },
+ {
+  "id": "q",
+  "visual": "ep-quiz-q",
+  "quiz": {
+   "question": "The person who grabbed the steering wheel and parked the car was ...",
+   "options": {
+    "A": "A doctor",
+    "B": "Uncle Deji",
+    "C": "Ade",
+    "D": "A nurse"
+   },
+   "answer": "B"
+  },
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 3,
+  "text": "JAMB-style question. The person who grabbed the steering wheel and parked the car was... a doctor, Uncle Deji, Ade, or a nurse?",
+  "audio": "audio/w2w-ep03/q.mp3",
+  "duration": 9.242,
+  "words": [
+   {
+    "word": "JAMB-style",
+    "start": 0.0,
+    "end": 0.627
+   },
+   {
+    "word": "question.",
+    "start": 0.65,
+    "end": 1.265
+   },
+   {
+    "word": "The",
+    "start": 1.649,
+    "end": 1.753
+   },
+   {
+    "word": "person",
+    "start": 1.811,
+    "end": 2.078
+   },
+   {
+    "word": "who",
+    "start": 2.113,
+    "end": 2.206
+   },
+   {
+    "word": "grabbed",
+    "start": 2.264,
+    "end": 2.554
+   },
+   {
+    "word": "the",
+    "start": 2.577,
+    "end": 2.647
+   },
+   {
+    "word": "steering",
+    "start": 2.682,
+    "end": 3.007
+   },
+   {
+    "word": "wheel",
+    "start": 3.065,
+    "end": 3.228
+   },
+   {
+    "word": "and",
+    "start": 3.286,
+    "end": 3.355
+   },
+   {
+    "word": "parked",
+    "start": 3.413,
+    "end": 3.68
+   },
+   {
+    "word": "the",
+    "start": 3.704,
+    "end": 3.773
+   },
+   {
+    "word": "car",
+    "start": 3.831,
+    "end": 4.087
+   },
+   {
+    "word": "was...",
+    "start": 4.168,
+    "end": 4.667
+   },
+   {
+    "word": "a",
+    "start": 5.05,
+    "end": 5.132
+   },
+   {
+    "word": "doctor,",
+    "start": 5.224,
+    "end": 5.84
+   },
+   {
+    "word": "Uncle",
+    "start": 6.014,
+    "end": 6.304
+   },
+   {
+    "word": "Deji,",
+    "start": 6.362,
+    "end": 6.92
+   },
+   {
+    "word": "Ade,",
+    "start": 7.198,
+    "end": 7.86
+   },
+   {
+    "word": "or",
+    "start": 8.104,
+    "end": 8.266
+   },
+   {
+    "word": "a",
+    "start": 8.313,
+    "end": 8.336
+   },
+   {
+    "word": "nurse?",
+    "start": 8.406,
+    "end": 9.242
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "visual": "ep-quiz-a",
+  "quiz": {
+   "question": "The person who grabbed the steering wheel and parked the car was ...",
+   "options": {
+    "A": "A doctor",
+    "B": "Uncle Deji",
+    "C": "Ade",
+    "D": "A nurse"
+   },
+   "answer": "B"
+  },
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 3,
+  "text": "The answer is B. Uncle Deji. This exact question is on the Prep50 app.",
+  "audio": "audio/w2w-ep03/a.mp3",
+  "duration": 5.108,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.139
+   },
+   {
+    "word": "answer",
+    "start": 0.197,
+    "end": 0.511
+   },
+   {
+    "word": "is",
+    "start": 0.604,
+    "end": 0.697
+   },
+   {
+    "word": "B.",
+    "start": 0.789,
+    "end": 1.033
+   },
+   {
+    "word": "Uncle",
+    "start": 1.068,
+    "end": 1.358
+   },
+   {
+    "word": "Deji.",
+    "start": 1.405,
+    "end": 1.858
+   },
+   {
+    "word": "This",
+    "start": 2.183,
+    "end": 2.403
+   },
+   {
+    "word": "exact",
+    "start": 2.473,
+    "end": 2.798
+   },
+   {
+    "word": "question",
+    "start": 2.844,
+    "end": 3.204
+   },
+   {
+    "word": "is",
+    "start": 3.274,
+    "end": 3.344
+   },
+   {
+    "word": "on",
+    "start": 3.402,
+    "end": 3.483
+   },
+   {
+    "word": "the",
+    "start": 3.518,
+    "end": 3.587
+   },
+   {
+    "word": "Prep50",
+    "start": 3.634,
+    "end": 4.284
+   },
+   {
+    "word": "app.",
+    "start": 4.4,
+    "end": 5.108
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "visual": "ep-next",
+  "title": "Daddy, You Are Not Dying!",
+  "image": "ill/w2w-ep04/b1.jpg",
+  "text": "Next episode: Daddy, you are not dying!",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 3,
+  "audio": "audio/w2w-ep03/next.mp3",
+  "duration": 2.786,
+  "words": [
+   {
+    "word": "Next",
+    "start": 0.0,
+    "end": 0.313
+   },
+   {
+    "word": "episode:",
+    "start": 0.36,
+    "end": 0.964
+   },
+   {
+    "word": "Daddy,",
+    "start": 1.289,
+    "end": 1.602
+   },
+   {
+    "word": "you",
+    "start": 1.625,
+    "end": 1.707
+   },
+   {
+    "word": "are",
+    "start": 1.753,
+    "end": 1.846
+   },
+   {
+    "word": "not",
+    "start": 1.881,
+    "end": 2.009
+   },
+   {
+    "word": "dying!",
+    "start": 2.055,
+    "end": 2.786
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-ep03/cta.mp3",
+  "duration": 5.573,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.36
+   },
+   {
+    "word": "for",
+    "start": 0.418,
+    "end": 0.534
+   },
+   {
+    "word": "the",
+    "start": 0.569,
+    "end": 0.639
+   },
+   {
+    "word": "next",
+    "start": 0.697,
+    "end": 0.906
+   },
+   {
+    "word": "episode.",
+    "start": 0.952,
+    "end": 1.614
+   },
+   {
+    "word": "And",
+    "start": 1.939,
+    "end": 2.055
+   },
+   {
+    "word": "practise",
+    "start": 2.113,
+    "end": 2.566
+   },
+   {
+    "word": "every",
+    "start": 2.624,
+    "end": 2.868
+   },
+   {
+    "word": "Wounds",
+    "start": 2.914,
+    "end": 3.135
+   },
+   {
+    "word": "to",
+    "start": 3.181,
+    "end": 3.262
+   },
+   {
+    "word": "Wings",
+    "start": 3.332,
+    "end": 3.564
+   },
+   {
+    "word": "question",
+    "start": 3.611,
+    "end": 3.994
+   },
+   {
+    "word": "on",
+    "start": 4.063,
+    "end": 4.145
+   },
+   {
+    "word": "the",
+    "start": 4.18,
+    "end": 4.249
+   },
+   {
+    "word": "Prep50",
+    "start": 4.307,
+    "end": 4.934
+   },
+   {
+    "word": "app.",
+    "start": 5.05,
+    "end": 5.573
+   }
+  ]
+ }
+]

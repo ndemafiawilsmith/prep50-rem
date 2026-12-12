@@ -1,0 +1,79 @@
+{
+ "key": [
+  "The answer is B. Monday morning. This exact question is on the Prep50 app.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 6.037,
+ "words": [
+  {
+   "word": "The",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "word": "answer",
+   "start": 0.279,
+   "end": 0.592
+  },
+  {
+   "word": "is",
+   "start": 0.662,
+   "end": 0.929
+  },
+  {
+   "word": "B.",
+   "start": 1.254,
+   "end": 1.44
+  },
+  {
+   "word": "Monday",
+   "start": 1.509,
+   "end": 1.846
+  },
+  {
+   "word": "morning.",
+   "start": 1.904,
+   "end": 2.31
+  },
+  {
+   "word": "This",
+   "start": 2.635,
+   "end": 2.821
+  },
+  {
+   "word": "exact",
+   "start": 2.891,
+   "end": 3.204
+  },
+  {
+   "word": "question",
+   "start": 3.274,
+   "end": 3.75
+  },
+  {
+   "word": "is",
+   "start": 4.261,
+   "end": 4.412
+  },
+  {
+   "word": "on",
+   "start": 4.47,
+   "end": 4.528
+  },
+  {
+   "word": "the",
+   "start": 4.563,
+   "end": 4.632
+  },
+  {
+   "word": "Prep50",
+   "start": 4.679,
+   "end": 5.224
+  },
+  {
+   "word": "app.",
+   "start": 5.341,
+   "end": 6.037
+  }
+ ]
+}

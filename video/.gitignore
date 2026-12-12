@@ -2,3 +2,4 @@ node_modules
 out/stills
 drive-uploads/
 ai-tests/
+out/w2w-*.mp4

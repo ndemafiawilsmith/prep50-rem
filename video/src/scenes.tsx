@@ -3,6 +3,7 @@ import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, use
 import {C, fontFamily} from './brand';
 import {Scene} from './types';
 import {Icon3D} from './media';
+import {EpNext, EpOpen, EpPrev, IllBeat, InAppBanner} from './episode';
 import {Chip, Cover, Headline, LogoOutro, Pop, SlideIn, usePop} from './components';
 
 const LEKKI = 'img/lekki-headmaster.jpg';
@@ -540,7 +541,7 @@ const QuizCard: React.FC<{quiz: Quiz; reveal: boolean; countdownFrom?: number}> 
 
 /* ======================= story-time template ======================= */
 
-export const ChapterBadge: React.FC<{n: number; title: string}> = ({n}) => (
+export const ChapterBadge: React.FC<{n: number; title: string; episode?: number}> = ({n, episode}) => (
 	<div
 		style={{
 			position: 'absolute',
@@ -556,7 +557,7 @@ export const ChapterBadge: React.FC<{n: number; title: string}> = ({n}) => (
 	>
 		<Img src={staticFile(WINGS)} style={{width: 44, borderRadius: 6}} />
 		<div style={{fontFamily, fontWeight: 800, fontSize: 30, color: C.white}}>
-			Wounds to Wings · Ch {n}
+			Wounds to Wings · {episode ? `Ep ${episode} · ` : ''}Ch {n}
 		</div>
 	</div>
 );
@@ -711,6 +712,22 @@ export const SCENES: Record<string, React.FC<SceneProps>> = {
 	beat: Beat,
 	'quiz-q': ({durationInFrames, scene}) => <QuizCard quiz={scene.quiz!} reveal={false} countdownFrom={durationInFrames - 6} />,
 	'quiz-a': ({scene}) => <QuizCard quiz={scene.quiz!} reveal />,
+	'ep-open': EpOpen,
+	'ep-prev': EpPrev,
+	'ill-beat': IllBeat,
+	'ep-next': EpNext,
+	'ep-quiz-q': ({durationInFrames, scene}) => (
+		<>
+			<QuizCard quiz={scene.quiz!} reveal={false} countdownFrom={durationInFrames - 6} />
+			<InAppBanner />
+		</>
+	),
+	'ep-quiz-a': ({scene}) => (
+		<>
+			<QuizCard quiz={scene.quiz!} reveal />
+			<InAppBanner />
+		</>
+	),
 	cta: ({video, scene}) =>
 		video === 'novel-switch' ? (
 			<LogoOutro line1="Download Prep50 today" line2="Link in bio" />
@@ -720,6 +737,6 @@ export const SCENES: Record<string, React.FC<SceneProps>> = {
 };
 
 // Scenes whose on-screen text already carries the words — no captions.
-export const SELF_ICON = new Set(['beat', 'story-hook', 'features']);
+export const SELF_ICON = new Set(['beat', 'story-hook', 'features', 'ill-beat', 'ep-open', 'ep-prev', 'ep-next']);
 
-export const NO_CAPTIONS = new Set(['question', 'answer', 'quiz-q', 'quiz-a', 'cta']);
+export const NO_CAPTIONS = new Set(['question', 'answer', 'quiz-q', 'quiz-a', 'cta', 'ep-open', 'ep-next', 'ep-quiz-q', 'ep-quiz-a']);

@@ -33,7 +33,7 @@ export const Video: React.FC<{video: string; scenes: Scene[]}> = ({video, scenes
 			<Background />
 			{seqs}
 			<MusicBed name={scenes[0]?.music} scenes={scenes} sceneStarts={starts} total={from} />
-			{scenes[0]?.chapter ? <ChapterBadge n={scenes[0].chapter} title={scenes[0].chapterTitle ?? ''} /> : null}
+			{scenes[0]?.chapter ? <ChapterBadge n={scenes[0].chapter} title={scenes[0].chapterTitle ?? ''} episode={scenes[0].episode} /> : null}
 			<Watermark />
 			<ProgressBar />
 		</AbsoluteFill>

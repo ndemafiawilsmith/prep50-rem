@@ -1,0 +1,301 @@
+{
+ "note": "Series episodes in book order. Quiz questions come from content/prep50_w2w_questions.csv (questionId). Images: scripts/illustrate.py episodes.",
+ "episodes": [
+  {
+   "id": "w2w-ep01",
+   "episode": 1,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "He's Choking, Please!",
+   "music": "drama-tension",
+   "open": "Wounds to Wings, episode one. JAMB's new novel, scene by scene. He's choking, please!",
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Opening line: 'He's choking, please!'",
+     "style": "quote",
+     "text": "The novel opens with a scream. 'He's choking, please!' Uncle Deji shouts it at the Accident and Emergency Unit of a hospital.",
+     "sfx": [
+      "heartbeat"
+     ],
+     "image": {
+      "cast": [
+       "uncle-deji"
+      ],
+      "prompt": "Night-lit entrance of a Nigerian hospital's Accident and Emergency Unit. Uncle Deji bursts through the doors shouting for help, arm outstretched, desperate. Nurses in white turn toward him. Motion, urgency, red emergency sign glow (no readable text)."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Narrator: Ade (first person)",
+     "style": "card",
+     "text": "Our narrator is Ade. He says each time he remembers those words, he feels the same terror and pain. It reminds him how fragile life is.",
+     "image": {
+      "cast": [
+       "ade"
+      ],
+      "prompt": "Close-up of Ade sitting alone on a hospital corridor bench, eyes glassy, hands clasped tightly, haunted expression, cool hospital light with warm rim light."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Monday morning · trip to the zoo",
+     "style": "card",
+     "text": "So how did they get there? It was a Monday morning. Ade, his dad and Uncle Deji were on a trip to the zoo.",
+     "image": {
+      "cast": [
+       "dad",
+       "uncle-deji",
+       "ade"
+      ],
+      "prompt": "Bright sunny Monday morning on a Lagos road. Through the windscreen view of a family car: Ade's father smiling and driving, Uncle Deji relaxed in the front passenger seat, Ade excited in the back seat. Palm trees, yellow buses in the distance, cheerful mood. Left-hand-drive car as in Nigeria: the steering wheel and the driver are on the LEFT side of the car."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'...it turned out making me fatherless.'",
+     "style": "stamp",
+     "text": "The trip was supposed to celebrate Ade. Instead, in his own words, it turned out making him fatherless.",
+     "image": {
+      "cast": [
+       "ade"
+      ],
+      "prompt": "Ade standing alone in a hospital corridor at the end of a long hallway, small figure, a single light above him, the double doors of the emergency ward closed ahead. Melancholy, cinematic, quiet."
+     }
+    }
+   ],
+   "questionId": "W2W-01-01",
+   "spokenQuestion": "The trip to the zoo happened on a... Saturday morning, Monday morning, Sunday afternoon, or Friday evening?",
+   "next": {
+    "title": "8 A's and a Zoo Trip",
+    "text": "Next episode: why were they going to the zoo? Eight A's."
+   }
+  },
+  {
+   "id": "w2w-ep02",
+   "episode": 2,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "8 A's and a Zoo Trip",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode two. Eight A's and a zoo trip.",
+   "previously": {
+    "text": "Previously: the book opens at a hospital, with Uncle Deji screaming, 'He's choking, please!'",
+    "image": "w2w-ep01/b1"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "WAEC: 8 A's + 1 B (9 subjects)",
+     "style": "big",
+     "text": "Before the hospital, there was good news. Ade passed his WAEC with eight A's out of nine subjects. The last one was a B.",
+     "sfx": [
+      "reveal-shimmer"
+     ],
+     "image": {
+      "cast": [
+       "ade"
+      ],
+      "prompt": "Ade at home in a modest Nigerian living room, joyfully holding up a printed exam result sheet (no readable text), huge proud smile, warm afternoon light through louvre windows."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Dad's gift: a trip to the zoo",
+     "style": "card",
+     "text": "Just as he promised his dad. So his father gave him a gift for making him proud: a trip to the zoo.",
+     "image": {
+      "cast": [
+       "dad",
+       "ade"
+      ],
+      "prompt": "Ade's father hugging Ade proudly in the living room, hand on his shoulder, both beaming. Tender father and son moment, warm golden light."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'The road... serenaded with the drone of the engine' = Personification",
+     "style": "quote",
+     "text": "That Monday, Dad was driving, Uncle Deji sat beside him, and the road stretched before them, serenaded with the drone of the engine. JAMB loves that line. It's personification.",
+     "image": {
+      "prompt": "Wide cinematic view from behind of a dark green family saloon car driving along an open Nigerian highway in the morning, long road stretching to the horizon, golden sunlight, green bush on both sides, peaceful and hopeful. Inside the car only three men are visible from behind: Ade's father driving on the left, Uncle Deji in the front passenger seat, Ade in the back seat. No women in the car.",
+      "cast": [
+       "dad",
+       "uncle-deji",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "A nice trip... soon went sour",
+     "style": "stamp",
+     "text": "It all started as a nice trip. But soon, it went sour.",
+     "sfx": [
+      "riser"
+     ],
+     "image": {
+      "cast": [
+       "dad"
+      ],
+      "prompt": "Inside the car from the passenger side: Ade's father at the wheel, his smile freezing, eyes beginning to widen as something feels wrong. Light turning harsher, ominous mood. Left-hand-drive car as in Nigeria: the steering wheel and the driver are on the LEFT side of the car."
+     }
+    }
+   ],
+   "questionId": "W2W-01-02",
+   "spokenQuestion": "The trip to the zoo was meant to celebrate Ade's achievement in... primary school exams, JAMB exams, WAEC exams, or university admission?",
+   "next": {
+    "title": "Seizure at the Wheel",
+    "text": "Next episode: what happened at the wheel."
+   }
+  },
+  {
+   "id": "w2w-ep03",
+   "episode": 3,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "Seizure at the Wheel",
+   "music": "drama-tension",
+   "open": "Wounds to Wings, episode three. Seizure at the wheel.",
+   "previously": {
+    "text": "Previously: Ade got eight A's in WAEC, and Dad was driving them to the zoo to celebrate.",
+    "image": "w2w-ep02/b3"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'...as if he was trying to scream' = Simile",
+     "style": "quote",
+     "text": "Then, without warning, Dad had a seizure. His eyes widened, his face stretched taut, as if he was trying to scream but unable to.",
+     "sfx": [
+      "heartbeat"
+     ],
+     "image": {
+      "cast": [
+       "dad"
+      ],
+      "prompt": "Close-up of Ade's father gripping the steering wheel, having a sudden seizure: eyes wide, lips parted in a gasp, face tense. Dramatic but not graphic. Harsh midday light through the windscreen. Left-hand-drive car as in Nigeria: the steering wheel and the driver are on the LEFT side of the car."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Hands fumble · tyres screech",
+     "style": "card",
+     "text": "His hands began to fumble at the steering, and the tyres screeched in protest.",
+     "sfx": [
+      "tyre-screech"
+     ],
+     "image": {
+      "prompt": "Low dramatic angle of a family saloon car swerving on a Lagos road, tyres screeching, dust and motion blur, other cars braking around it. No people visible clearly."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Uncle Deji: grabbed the wheel, parked, switched seats",
+     "style": "card",
+     "text": "Uncle Deji, sitting beside him, noticed early. He grabbed the steering wheel, parked the car, and switched seats with Ade's father.",
+     "image": {
+      "cast": [
+       "uncle-deji",
+       "dad",
+       "ade"
+      ],
+      "prompt": "Inside the car: Uncle Deji in the passenger seat urgently grabbing the steering wheel with both hands while Ade's father slumps in the driver's seat mid-seizure. Ade in the back seat leans forward in shock. Tense, not graphic. Left-hand-drive car as in Nigeria: the steering wheel and the driver are on the LEFT side of the car."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "Destination: the nearest hospital",
+     "style": "big",
+     "text": "Then he drove with forced focus, at an insane speed, to the nearest hospital, as the seizure gradually stopped.",
+     "image": {
+      "cast": [
+       "uncle-deji"
+      ],
+      "prompt": "Uncle Deji now in the driver's seat, jaw clenched, driving fast through Lagos traffic, hands tight on the wheel, motion blur of the city outside, a hospital building visible ahead. Left-hand-drive car as in Nigeria: the steering wheel and the driver are on the LEFT side of the car."
+     }
+    }
+   ],
+   "questionId": "W2W-01-04",
+   "spokenQuestion": "The person who grabbed the steering wheel and parked the car was... a doctor, Uncle Deji, Ade, or a nurse?",
+   "next": {
+    "title": "Daddy, You Are Not Dying!",
+    "text": "Next episode: Daddy, you are not dying!"
+   }
+  },
+  {
+   "id": "w2w-ep04",
+   "episode": 4,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "Daddy, You Are Not Dying!",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode four. Daddy, you are not dying!",
+   "previously": {
+    "text": "Previously: Dad had a seizure at the wheel, and Uncle Deji raced him to the nearest hospital.",
+    "image": "w2w-ep03/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Nurses rush out with a stretcher",
+     "style": "card",
+     "text": "At the hospital, the nurses rushed out to help, one of them wheeling a stretcher.",
+     "sfx": [
+      "whoosh-soft"
+     ],
+     "image": {
+      "cast": [
+       "dad",
+       "uncle-deji"
+      ],
+      "prompt": "Outside a Nigerian hospital emergency entrance: nurses in white uniforms rushing a stretcher toward a parked car, Uncle Deji helping lift Ade's father onto it. Urgent, daytime."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "'Daddy, you are not dying!'",
+     "style": "quote",
+     "text": "Ade shouted, 'Daddy, you are not dying!' His father stared at him. He wanted to say something, but he could not utter a word. Tears rolled down his eyes.",
+     "image": {
+      "cast": [
+       "ade",
+       "dad"
+      ],
+      "prompt": "Ade leaning over his father on a hospital stretcher in a corridor, shouting with tears held back. His father looks up at him, unable to speak, a tear on his cheek. Emotional, cinematic."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'Why can't I share my breath with him?' = Rhetorical question",
+     "style": "quote",
+     "text": "Waiting outside, Ade thought: Is he dying? If yes, why can't I share my breath with him? That's a rhetorical question, and JAMB has asked it.",
+     "image": {
+      "cast": [
+       "ade"
+      ],
+      "prompt": "Ade standing outside closed ward doors, forehead pressed against the small window, hand flat on the door, desperate and helpless."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "Upthrust + CPR, by nurses",
+     "style": "card",
+     "text": "One nurse gave him a quick upthrust, her palm above his navel. Another nurse performed CPR. But her face said it was as good as helpless.",
+     "sfx": [
+      "heart-monitor"
+     ],
+     "image": {
+      "prompt": "Seen through a ward door window from the corridor: blurred figures of two nurses working over a patient on a hospital bed, one doing chest compressions, a heart monitor glowing. Soft focus, emotional, not graphic."
+     }
+    }
+   ],
+   "questionId": "W2W-01-07",
+   "spokenQuestion": "At the hospital, the person who performed cardiopulmonary resuscitation was... Uncle Deji, a doctor, a nurse, or Ade?",
+   "next": {
+    "title": "Success Without Greed",
+    "text": "Next episode: before all this, Ade and Jerry argue about money and success."
+   }
+  }
+ ]
+}

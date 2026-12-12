@@ -1,0 +1,79 @@
+{
+ "key": [
+  "Previously: the book opens at a hospital, with Uncle Deji screaming, 'He's choking, please!'",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 6.502,
+ "words": [
+  {
+   "word": "Previously:",
+   "start": 0.0,
+   "end": 0.859
+  },
+  {
+   "word": "the",
+   "start": 1.138,
+   "end": 1.231
+  },
+  {
+   "word": "book",
+   "start": 1.289,
+   "end": 1.463
+  },
+  {
+   "word": "opens",
+   "start": 1.533,
+   "end": 1.834
+  },
+  {
+   "word": "at",
+   "start": 1.881,
+   "end": 1.974
+  },
+  {
+   "word": "a",
+   "start": 2.043,
+   "end": 2.067
+  },
+  {
+   "word": "hospital,",
+   "start": 2.125,
+   "end": 2.879
+  },
+  {
+   "word": "with",
+   "start": 3.123,
+   "end": 3.297
+  },
+  {
+   "word": "Uncle",
+   "start": 3.355,
+   "end": 3.576
+  },
+  {
+   "word": "Deji",
+   "start": 3.622,
+   "end": 3.855
+  },
+  {
+   "word": "screaming,",
+   "start": 3.913,
+   "end": 4.551
+  },
+  {
+   "word": "'He's",
+   "start": 4.83,
+   "end": 5.108
+  },
+  {
+   "word": "choking,",
+   "start": 5.155,
+   "end": 5.503
+  },
+  {
+   "word": "please!'",
+   "start": 5.526,
+   "end": 6.502
+  }
+ ]
+}

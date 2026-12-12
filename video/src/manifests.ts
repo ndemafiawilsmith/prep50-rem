@@ -8,6 +8,10 @@ import v4 from '../public/audio/story-ch03-receipt/manifest.json';
 import v5 from '../public/audio/story-ch04-powder-in-bag/manifest.json';
 import v6 from '../public/audio/story-ch05-dinner-with-a-gun/manifest.json';
 import v7 from '../public/audio/story-ch07-yes-i-do/manifest.json';
+import v8 from '../public/audio/w2w-ep01/manifest.json';
+import v9 from '../public/audio/w2w-ep02/manifest.json';
+import v10 from '../public/audio/w2w-ep03/manifest.json';
+import v11 from '../public/audio/w2w-ep04/manifest.json';
 
 export const VIDEOS: Record<string, Scene[]> = {
 	'novel-switch': v0 as unknown as Scene[],
@@ -18,4 +22,8 @@ export const VIDEOS: Record<string, Scene[]> = {
 	'story-ch04-powder-in-bag': v5 as unknown as Scene[],
 	'story-ch05-dinner-with-a-gun': v6 as unknown as Scene[],
 	'story-ch07-yes-i-do': v7 as unknown as Scene[],
+	'w2w-ep01': v8 as unknown as Scene[],
+	'w2w-ep02': v9 as unknown as Scene[],
+	'w2w-ep03': v10 as unknown as Scene[],
+	'w2w-ep04': v11 as unknown as Scene[],
 };

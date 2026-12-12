@@ -20,12 +20,19 @@ export type Scene = {
 	icon?: string;
 	sfx?: string[];
 	music?: string;
+	// series episodes
+	image?: string;
+	episode?: number;
+	title?: string;
 };
 
 // Extra seconds held after a scene's voiceover ends (e.g. quiz countdown).
 export const HOLD: Record<string, number> = {
 	question: 4,
 	'quiz-q': 4,
+	'ep-quiz-q': 4,
+	'ep-open': 0.4,
+	'ep-next': 0.8,
 	cta: 1.2,
 };
 

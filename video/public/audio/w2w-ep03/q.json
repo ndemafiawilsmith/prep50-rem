@@ -1,0 +1,119 @@
+{
+ "key": [
+  "JAMB-style question. The person who grabbed the steering wheel and parked the car was... a doctor, Uncle Deji, Ahdeh, or a nurse?",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 9.242,
+ "words": [
+  {
+   "word": "JAMB-style",
+   "start": 0.0,
+   "end": 0.627
+  },
+  {
+   "word": "question.",
+   "start": 0.65,
+   "end": 1.265
+  },
+  {
+   "word": "The",
+   "start": 1.649,
+   "end": 1.753
+  },
+  {
+   "word": "person",
+   "start": 1.811,
+   "end": 2.078
+  },
+  {
+   "word": "who",
+   "start": 2.113,
+   "end": 2.206
+  },
+  {
+   "word": "grabbed",
+   "start": 2.264,
+   "end": 2.554
+  },
+  {
+   "word": "the",
+   "start": 2.577,
+   "end": 2.647
+  },
+  {
+   "word": "steering",
+   "start": 2.682,
+   "end": 3.007
+  },
+  {
+   "word": "wheel",
+   "start": 3.065,
+   "end": 3.228
+  },
+  {
+   "word": "and",
+   "start": 3.286,
+   "end": 3.355
+  },
+  {
+   "word": "parked",
+   "start": 3.413,
+   "end": 3.68
+  },
+  {
+   "word": "the",
+   "start": 3.704,
+   "end": 3.773
+  },
+  {
+   "word": "car",
+   "start": 3.831,
+   "end": 4.087
+  },
+  {
+   "word": "was...",
+   "start": 4.168,
+   "end": 4.667
+  },
+  {
+   "word": "a",
+   "start": 5.05,
+   "end": 5.132
+  },
+  {
+   "word": "doctor,",
+   "start": 5.224,
+   "end": 5.84
+  },
+  {
+   "word": "Uncle",
+   "start": 6.014,
+   "end": 6.304
+  },
+  {
+   "word": "Deji,",
+   "start": 6.362,
+   "end": 6.92
+  },
+  {
+   "word": "Ade,",
+   "start": 7.198,
+   "end": 7.86
+  },
+  {
+   "word": "or",
+   "start": 8.104,
+   "end": 8.266
+  },
+  {
+   "word": "a",
+   "start": 8.313,
+   "end": 8.336
+  },
+  {
+   "word": "nurse?",
+   "start": 8.406,
+   "end": 9.242
+  }
+ ]
+}
