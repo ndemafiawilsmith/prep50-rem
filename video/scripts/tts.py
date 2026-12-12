@@ -21,6 +21,7 @@ PRONOUNCE = {
     'Ade': 'Ahdeh',          # Yoruba name: AH-deh, not "aid"
     'UTME': 'U. T. M. E.',   # spelled out letter by letter
     'NDLEA': 'N. D. L. E. A.',
+    'WAEC': 'Way-ek',        # said as one word (way-ek), not letters
 }
 
 CTA = "Get twenty-five practice questions for every chapter on the Prep50 app. Prep50. Leading you through!"
