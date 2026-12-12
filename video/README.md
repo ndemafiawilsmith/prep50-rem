@@ -29,5 +29,9 @@ Name each upload `<Title> NN.mp4`, numbered in posting order:
 | # | Drive name | Source |
 |---|---|---|
 | 01 | JAMB Novel Switch 01.mp4 | out/novel-switch.mp4 (uploaded 2026-12-12) |
+| 02 | He's Choking, Please! 02.mp4 | out/w2w-ep01.mp4 (uploaded 2026-12-12) |
+| 03 | 8 A's and a Zoo Trip 03.mp4 | out/w2w-ep02.mp4 (uploaded 2026-12-12) |
+| 04 | Seizure at the Wheel 04.mp4 | out/w2w-ep03.mp4 (uploaded 2026-12-12) |
+| 05 | Daddy, You Are Not Dying! 05.mp4 | out/w2w-ep04.mp4 (uploaded 2026-12-12) |
 
 Upload with `scripts/drive-upload.sh out/<video>.mp4 "<Title NN>.mp4"`.
