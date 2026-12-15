@@ -8,24 +8,40 @@ EXISTING = {"8 A's and a Zoo Trip":"story-ch01-zoo-trip","Ten Blocks, Ten Days":
 CHT = {1: 'Reality Check', 2: 'Fragility', 3: 'The Tides', 4: 'Reasons and Reality', 5: 'Through the Milestone', 6: 'Gratitude', 7: 'The Verdict', 8: 'The Written Words', 9: "The Four Letters of 'Love'", 10: 'The Cost of Freedom', 11: 'Collision'}
 SLOTS = ["12:00", "19:00"]   # two posts a day, WAT
 E = [("trailer","-","JAMB Changed the Novel","Lekki Headmaster is out; Wounds to Wings by Samuel Adekoya is in. Series starts tomorrow.","Title, author, that it replaces The Lekki Headmaster","novel-switch")]
+n_ep = 0; group = []
+def add_quiz():
+    global group
+    if group:
+        a_, b_ = group[0], group[-1]
+        E.append(("quiz", "", f"Question Time: Episodes {a_}-{b_}", f"5 JAMB-style questions from Episodes {a_}-{b_}, 3-second countdown each, answer + one-line reason, score yourself.", "Self-test on the last 3 episodes", None))
+        group = []
 for ch in range(1,12):
     for c,t,cov,f in EPS:
-        if c==ch: E.append(("episode",str(c),t,cov,f,EXISTING.get(t)))
-    E.append(("recap",str(ch),f"Chapter {ch} in 60 Seconds + 5 Questions",f"Chapter {ch} ({CHT[ch]}) summarised, then five quick-fire JAMB questions.","Self-test on the whole chapter",None))
+        if c!=ch: continue
+        n_ep += 1; group.append(n_ep)
+        E.append(("episode",str(c),t,cov,f,EXISTING.get(t)))
+        if len(group)==3: add_quiz()
+    E.append(("recap",str(ch),f"Chapter {ch} in 60 Seconds",f"Chapter {ch} ({CHT[ch]}) summarised in one minute: who, what happened, key quotes.","The whole chapter at a glance",None))
+add_quiz()
 E.append(("finale","1-11","The Whole Book in 90 Seconds + Themes","Full arc, main characters, themes (resilience, gratitude, integrity, forgiveness, greed), plus 10 exam questions.","Everything",None))
+# Episodes 1-4 went out on 13-14 Dec, so Question Time 1 (Eps 1-3) follows Episode 4.
+qi = next(i for i,e in enumerate(E) if e[0]=="quiz"); q1 = E.pop(qi)
+E.insert(next(i for i,e in enumerate(E) if e[0]=="episode" and e[2]=="Daddy, You Are Not Dying!")+1, q1)
+DONE = {"JAMB Changed the Novel","He's Choking, Please!","8 A's and a Zoo Trip","Seizure at the Wheel","Daddy, You Are Not Dying!"}
+RESUME = dt.date(2026, 12, 15)   # post 06 goes out 15 Dec 19:00, then two a day
 rows=[]; ep=0
 for i,(kind,ch,title,covers,facts,existing) in enumerate(E):
     post=i+1
     nxt = ("Next: " + E[i+1][2]) if i+1 < len(E) else "Full question bank on the Prep50 app."
     if kind=="episode": ep+=1
-    label={"trailer":"Trailer","episode":f"Episode {ep}","recap":f"Recap Ch {ch}","finale":"Finale"}[kind]
-    # trailer goes out tonight; from tomorrow two posts a day
+    label={"trailer":"Trailer","episode":f"Episode {ep}","recap":f"Recap Ch {ch}","finale":"Finale","quiz":"Question Time"}[kind]
     if i==0: d,slot=START,"19:00"
-    else: d,slot=START+dt.timedelta(days=1+(i-1)//2), SLOTS[(i-1)%2]
+    elif i<5: d,slot=START+dt.timedelta(days=1+(i-1)//2), SLOTS[(i-1)%2]
+    else: d,slot=RESUME+dt.timedelta(days=(i-4)//2), SLOTS[(i-4)%2]
+    drive = "JAMB Novel Switch 01.mp4" if kind=="trailer" else f"{title.replace(':','')} {post:02d}.mp4".replace("?","")
+    status = "on Drive" if title in DONE else ("ready" if kind=="quiz" and post==6 else ("rebuild (series format)" if existing else "new"))
     rows.append(dict(post=post,date=d.isoformat(),day=d.strftime("%a"),time=slot,label=label,kind=kind,chapters=ch,
-        title=title,covers=covers,exam_facts=facts,next_teaser=nxt,
-        drive_name="JAMB Novel Switch 01.mp4" if kind=="trailer" else f"{title} {post:02d}.mp4".replace("?",""),existing_render=existing or "",
-        status="ready (on Drive)" if kind=="trailer" else ("rebuild (series format)" if existing else "new")))
+        title=title,covers=covers,exam_facts=facts,next_teaser=nxt,drive_name=drive,existing_render=existing or "",status=status))
 json.dump(rows,open("series.json","w"),indent=1,ensure_ascii=False)
 with open("series_timetable.csv","w",newline="") as f:
     w=csv.DictWriter(f,fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)

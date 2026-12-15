@@ -79,6 +79,53 @@ def episode_scenes(e, bank, nxt=None):
     return scenes
 
 
+QT_END = "How many did you get? Comment your score! Missed one? Rewatch the episodes on our page."
+NUM = {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five'}
+
+
+def load_our_bank():
+    path = os.path.join(root, '..', 'content', 'question_bank.json')
+    return {q['id']: q for q in json.load(open(path))} if os.path.exists(path) else {}
+
+
+def get_question(qid, bank, ours):
+    cap = lambda t: t[:1].upper() + t[1:]
+    if qid in bank:
+        q = bank[qid]
+        return {'question': q['question'].replace('\n', ' ').strip(), 'options': {k: cap(q[f'option_{k.lower()}']) for k in 'ABCD'},
+                'answer': q['correct_option']}, True
+    q = ours[qid]
+    return {'question': q['question'], 'options': {k: cap(v) for k, v in q['options'].items()}, 'answer': q['answer']}, False
+
+
+def quiz_scenes(qz, bank, ours, eps_by_num):
+    eps = qz['episodes']
+    first_img = lambda n: f"ill/{eps_by_num[n]['id']}/{eps_by_num[n]['beats'][0]['id']}.jpg"
+    total = len(qz['questions'])
+    common = {'chapter': qz['chapter'], 'chapterTitle': qz['chapterTitle']}
+    scenes = [{'id': 'open', 'visual': 'qt-open', 'music': qz.get('music'), 'episodes': eps, 'qtotal': total,
+               'images': [first_img(n) for n in eps], **common,
+               'text': f"Question time! {NUM[total].capitalize()} questions from Wounds to Wings, episodes {NUM.get(eps[0], eps[0])} to {NUM.get(eps[-1], eps[-1])}. Can you get all {NUM[total]}?"}]
+    for i, item in enumerate(qz['questions'], 1):
+        quiz, in_app = get_question(item['id'], bank, ours)
+        if item.get('question'):
+            quiz['question'] = item['question']
+        if not quiz['question'].rstrip().endswith(('?', '...')):
+            quiz['question'] = quiz['question'].rstrip() + ' ...'
+        ep = eps_by_num[item['from']]
+        img = f"ill/{ep['id']}/{item.get('image', ep['beats'][min(len(ep['beats']) - 1, 1)]['id'])}.jpg"
+        base = {'quiz': quiz, 'qnum': i, 'qtotal': total, 'fromEpisode': item['from'], 'image': img, 'inApp': in_app, **common}
+        ans = quiz['answer']
+        scenes.append({'id': f'q{i}', 'visual': 'qt-q', **base, 'text': f"Question {NUM[i]}. {item['spoken']}"})
+        scenes.append({'id': f'a{i}', 'visual': 'qt-a', 'why': item['why'], **base,
+                       'text': f"{ans}! {quiz['options'][ans]}. {item.get('whySpoken', item['why'])}"})
+    scenes += [
+        {'id': 'end', 'visual': 'qt-end', 'episodes': eps, 'qtotal': total, **common, 'text': QT_END},
+        {'id': 'cta', 'visual': 'cta', 'line1': 'Every W2W question', 'line2': 'Download Prep50', 'text': EP_CTA},
+    ]
+    return scenes
+
+
 def spoken(text):
     for show, say in PRONOUNCE.items():
         text = re.sub(rf'\b{re.escape(show)}\b', say, text)
@@ -158,6 +205,10 @@ episodes = json.load(open(os.path.join(root, 'scripts', 'episodes.json')))['epis
 bank = load_bank()
 videos = {**{k: v for k, v in cfg['videos'].items()}, **{s['id']: story_scenes(s) for s in stories},
           **{e['id']: episode_scenes(e, bank, episodes[i + 1] if i + 1 < len(episodes) else None) for i, e in enumerate(episodes)}}
+quizzes = json.load(open(os.path.join(root, 'scripts', 'quizzes.json')))['quizzes']
+ours = load_our_bank()
+eps_by_num = {e['episode']: e for e in episodes}
+videos.update({q['id']: quiz_scenes(q, bank, ours, eps_by_num) for q in quizzes})
 only = sys.argv[1:]
 for vid, scenes in videos.items():
     if not only or vid in only:

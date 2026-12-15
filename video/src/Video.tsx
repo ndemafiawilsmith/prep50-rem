@@ -4,6 +4,9 @@ import {Background, Captions, ProgressBar, Watermark} from './components';
 import {Icon3D, MusicBed, SceneSfx} from './media';
 import {ChapterBadge, NO_CAPTIONS, SCENES, SELF_ICON} from './scenes';
 import {Scene, sceneFrames} from './types';
+import {QT_SCENES} from './quiztime';
+
+const ALL = {...SCENES, ...QT_SCENES};
 
 export const Video: React.FC<{video: string; scenes: Scene[]}> = ({video, scenes}) => {
 	const {fps} = useVideoConfig();
@@ -12,7 +15,7 @@ export const Video: React.FC<{video: string; scenes: Scene[]}> = ({video, scenes
 	const seqs = scenes.map((s) => {
 		const dur = sceneFrames(s, fps);
 		starts.push(from);
-		const Comp = SCENES[s.visual];
+		const Comp = ALL[s.visual];
 		const el = (
 			<Sequence key={s.id} from={from} durationInFrames={dur} name={`${s.id} · ${s.visual}`}>
 				<Comp durationInFrames={dur} video={video} scene={s} />

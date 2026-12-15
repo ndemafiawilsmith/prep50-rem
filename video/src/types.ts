@@ -24,6 +24,14 @@ export type Scene = {
 	image?: string;
 	episode?: number;
 	title?: string;
+	// question-time videos
+	qnum?: number;
+	qtotal?: number;
+	fromEpisode?: number;
+	inApp?: boolean;
+	why?: string;
+	episodes?: number[];
+	images?: string[];
 };
 
 // Extra seconds held after a scene's voiceover ends (e.g. quiz countdown).
@@ -31,6 +39,9 @@ export const HOLD: Record<string, number> = {
 	question: 4,
 	'quiz-q': 4,
 	'ep-quiz-q': 4,
+	'qt-q': 3.4,
+	'qt-open': 0.3,
+	'qt-end': 1,
 	'ep-open': 0.4,
 	'ep-next': 0.8,
 	cta: 1.2,

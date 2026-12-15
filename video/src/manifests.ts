@@ -12,6 +12,7 @@ import v8 from '../public/audio/w2w-ep01/manifest.json';
 import v9 from '../public/audio/w2w-ep02/manifest.json';
 import v10 from '../public/audio/w2w-ep03/manifest.json';
 import v11 from '../public/audio/w2w-ep04/manifest.json';
+import v12 from '../public/audio/w2w-qt01/manifest.json';
 
 export const VIDEOS: Record<string, Scene[]> = {
 	'novel-switch': v0 as unknown as Scene[],
@@ -26,4 +27,5 @@ export const VIDEOS: Record<string, Scene[]> = {
 	'w2w-ep02': v9 as unknown as Scene[],
 	'w2w-ep03': v10 as unknown as Scene[],
 	'w2w-ep04': v11 as unknown as Scene[],
+	'w2w-qt01': v12 as unknown as Scene[],
 };

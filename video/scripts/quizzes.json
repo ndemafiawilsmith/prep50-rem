@@ -1,0 +1,51 @@
+{
+ "note": "Question Time videos: one after every 3 episodes, 5 questions drawn from those episodes. Ids starting W2W- come from Prep50's own set (content/prep50_w2w_questions.csv, shown with the 'on the Prep50 app' badge); ids starting WTW- come from content/question_bank.json. 'why' is the one-line reason shown and spoken on the answer.",
+ "quizzes": [
+  {
+   "id": "w2w-qt01",
+   "number": 1,
+   "episodes": [
+    1,
+    2,
+    3
+   ],
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "music": "hype-afrobeats",
+   "questions": [
+    {
+     "id": "WTW-CH01-Q03",
+     "from": 1,
+     "spoken": "Who said: He's choking, please?",
+     "why": "He shouted it at the hospital's Accident and Emergency Unit.",
+     "question": "Who said: 'He's choking, please!'?"
+    },
+    {
+     "id": "WTW-CH01-Q01",
+     "from": 2,
+     "spoken": "How many A's did Ade get in his WAEC?",
+     "why": "Eight A's out of nine subjects. The last one was a B."
+    },
+    {
+     "id": "W2W-01-FS01",
+     "from": 2,
+     "spoken": "The road stretched before us, serenaded with the drone of the engine. What figure of speech is that?",
+     "why": "A road can't be 'serenaded': a human action given to a thing = personification.",
+     "whySpoken": "A road can't be serenaded. Giving a human action to a thing is personification."
+    },
+    {
+     "id": "W2W-01-FS02",
+     "from": 3,
+     "spoken": "His face stretched taut, as if he was trying to scream but unable to. What figure of speech?",
+     "why": "It compares using 'as if', so it's a simile."
+    },
+    {
+     "id": "W2W-01-05",
+     "from": 3,
+     "spoken": "After parking the car, Uncle Deji drove to the...?",
+     "why": "He drove 'at an insane speed to the nearest hospital'."
+    }
+   ]
+  }
+ ]
+}

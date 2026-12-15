@@ -104,6 +104,13 @@ export const SceneSfx: React.FC<{scene: Scene; durationInFrames: number; video: 
 					<Sfx name="impact-hit" at={5} volume={0.5} />
 				</>
 			) : null}
+			{v === 'qt-open' ? (
+				<>
+					<Sfx name="drum-roll" at={0} volume={0.45} />
+					<Sfx name="impact-hit" at={6} volume={0.5} />
+				</>
+			) : null}
+			{v === 'qt-end' ? <Sfx name="crowd-ooh" at={4} volume={0.3} /> : null}
 			{v === 'ep-prev' ? <Sfx name="rm-page-turn" at={2} volume={0.5} /> : null}
 			{v === 'ep-next' ? (
 				<>
@@ -111,7 +118,7 @@ export const SceneSfx: React.FC<{scene: Scene; durationInFrames: number; video: 
 					<Sfx name="impact-hit" at={6} volume={0.45} />
 				</>
 			) : null}
-			{v === 'quiz-q' || v === 'question' || v === 'ep-quiz-q' ? (
+			{v === 'quiz-q' || v === 'question' || v === 'ep-quiz-q' || v === 'qt-q' ? (
 				<>
 					{[10, 18, 26, 34].map((at) => (
 						<Sfx key={at} name="pop" at={at} volume={0.3} />
@@ -119,7 +126,7 @@ export const SceneSfx: React.FC<{scene: Scene; durationInFrames: number; video: 
 					<Sfx name="countdown" at={durationInFrames - 6 - 3 * 30} volume={0.6} />
 				</>
 			) : null}
-			{v === 'quiz-a' || v === 'answer' || v === 'ep-quiz-a' ? (
+			{v === 'quiz-a' || v === 'answer' || v === 'ep-quiz-a' || v === 'qt-a' ? (
 				<>
 					<Sfx name="correct" at={2} volume={0.7} />
 					<Sfx name="crowd-ooh" at={8} volume={0.25} />

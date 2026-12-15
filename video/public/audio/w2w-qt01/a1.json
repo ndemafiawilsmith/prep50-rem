@@ -1,0 +1,74 @@
+{
+ "key": [
+  "D! Uncle Deji. He shouted it at the hospital's Accident and Emergency Unit.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 4.876,
+ "words": [
+  {
+   "word": "D!",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "word": "Uncle",
+   "start": 0.279,
+   "end": 0.534
+  },
+  {
+   "word": "Deji.",
+   "start": 0.58,
+   "end": 1.022
+  },
+  {
+   "word": "He",
+   "start": 1.347,
+   "end": 1.463
+  },
+  {
+   "word": "shouted",
+   "start": 1.509,
+   "end": 1.869
+  },
+  {
+   "word": "it",
+   "start": 1.939,
+   "end": 2.032
+  },
+  {
+   "word": "at",
+   "start": 2.09,
+   "end": 2.171
+  },
+  {
+   "word": "the",
+   "start": 2.194,
+   "end": 2.264
+  },
+  {
+   "word": "hospital's",
+   "start": 2.31,
+   "end": 2.74
+  },
+  {
+   "word": "Accident",
+   "start": 2.798,
+   "end": 3.286
+  },
+  {
+   "word": "and",
+   "start": 3.344,
+   "end": 3.437
+  },
+  {
+   "word": "Emergency",
+   "start": 3.518,
+   "end": 4.005
+  },
+  {
+   "word": "Unit.",
+   "start": 4.075,
+   "end": 4.876
+  }
+ ]
+}

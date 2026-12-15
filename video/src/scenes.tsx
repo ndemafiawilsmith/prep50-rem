@@ -438,15 +438,23 @@ const AGBARA_QUIZ = {
 
 type Quiz = NonNullable<Scene['quiz']>;
 
-const QuizCard: React.FC<{quiz: Quiz; reveal: boolean; countdownFrom?: number}> = ({quiz, reveal, countdownFrom}) => {
+export const QuizCard: React.FC<{quiz: Quiz; reveal: boolean; countdownFrom?: number; label?: string; labelBg?: string; top?: number; noComment?: boolean}> = ({
+	quiz,
+	reveal,
+	countdownFrom,
+	label = 'Likely JAMB Question',
+	labelBg = C.red,
+	top = 220,
+	noComment,
+}) => {
 	const f = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const secsLeft = countdownFrom !== undefined ? Math.ceil((countdownFrom - f) / fps) : null;
 	const long = quiz.question.length > 80 || Object.values(quiz.options).some((o) => o.length > 22);
 	return (
-		<Stage top={220}>
-			<Chip bg={C.red} size={46}>
-				Likely JAMB Question
+		<Stage top={top}>
+			<Chip bg={labelBg} size={46}>
+				{label}
 			</Chip>
 			<div
 				style={{
@@ -528,7 +536,7 @@ const QuizCard: React.FC<{quiz: Quiz; reveal: boolean; countdownFrom?: number}> 
 					{secsLeft}
 				</div>
 			) : null}
-			{secsLeft !== null && secsLeft > 3 ? (
+			{secsLeft !== null && secsLeft > 3 && !noComment ? (
 				<Pop delay={50} style={{marginTop: 50}}>
 					<Chip bg={C.orange} size={44}>
 						Comment your answer!
@@ -739,4 +747,4 @@ export const SCENES: Record<string, React.FC<SceneProps>> = {
 // Scenes whose on-screen text already carries the words — no captions.
 export const SELF_ICON = new Set(['beat', 'story-hook', 'features', 'ill-beat', 'ep-open', 'ep-prev', 'ep-next']);
 
-export const NO_CAPTIONS = new Set(['question', 'answer', 'quiz-q', 'quiz-a', 'cta', 'ep-open', 'ep-next', 'ep-quiz-q', 'ep-quiz-a']);
+export const NO_CAPTIONS = new Set(['question', 'answer', 'quiz-q', 'quiz-a', 'cta', 'ep-open', 'ep-next', 'ep-quiz-q', 'ep-quiz-a', 'qt-open', 'qt-q', 'qt-a', 'qt-end']);

@@ -1,0 +1,74 @@
+{
+ "key": [
+  "B! Nearest hospital. He drove 'at an insane speed to the nearest hospital'.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 5.155,
+ "words": [
+  {
+   "word": "B!",
+   "start": 0.0,
+   "end": 0.372
+  },
+  {
+   "word": "Nearest",
+   "start": 0.615,
+   "end": 0.964
+  },
+  {
+   "word": "hospital.",
+   "start": 0.998,
+   "end": 1.66
+  },
+  {
+   "word": "He",
+   "start": 1.985,
+   "end": 2.101
+  },
+  {
+   "word": "drove",
+   "start": 2.159,
+   "end": 2.438
+  },
+  {
+   "word": "'at",
+   "start": 2.461,
+   "end": 2.577
+  },
+  {
+   "word": "an",
+   "start": 2.635,
+   "end": 2.705
+  },
+  {
+   "word": "insane",
+   "start": 2.786,
+   "end": 3.181
+  },
+  {
+   "word": "speed",
+   "start": 3.216,
+   "end": 3.495
+  },
+  {
+   "word": "to",
+   "start": 3.541,
+   "end": 3.611
+  },
+  {
+   "word": "the",
+   "start": 3.68,
+   "end": 3.762
+  },
+  {
+   "word": "nearest",
+   "start": 3.82,
+   "end": 4.145
+  },
+  {
+   "word": "hospital'.",
+   "start": 4.18,
+   "end": 5.155
+  }
+ ]
+}

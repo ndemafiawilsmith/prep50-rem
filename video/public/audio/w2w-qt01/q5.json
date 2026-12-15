@@ -1,0 +1,64 @@
+{
+ "key": [
+  "Question five. After parking the car, Uncle Deji drove to the...?",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 4.69,
+ "words": [
+  {
+   "word": "Question",
+   "start": 0.0,
+   "end": 0.406
+  },
+  {
+   "word": "five.",
+   "start": 0.488,
+   "end": 0.917
+  },
+  {
+   "word": "After",
+   "start": 1.358,
+   "end": 1.614
+  },
+  {
+   "word": "parking",
+   "start": 1.66,
+   "end": 1.974
+  },
+  {
+   "word": "the",
+   "start": 2.009,
+   "end": 2.078
+  },
+  {
+   "word": "car,",
+   "start": 2.136,
+   "end": 2.531
+  },
+  {
+   "word": "Uncle",
+   "start": 2.914,
+   "end": 3.193
+  },
+  {
+   "word": "Deji",
+   "start": 3.239,
+   "end": 3.506
+  },
+  {
+   "word": "drove",
+   "start": 3.553,
+   "end": 3.82
+  },
+  {
+   "word": "to",
+   "start": 3.855,
+   "end": 3.936
+  },
+  {
+   "word": "the...?",
+   "start": 3.994,
+   "end": 4.69
+  }
+ ]
+}
