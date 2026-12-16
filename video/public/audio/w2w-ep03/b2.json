@@ -1,0 +1,79 @@
+{
+ "key": [
+  "His hands began to fumble at the steering, and the tyres screeched in protest.",
+  "b8XX4QShLFkd3yZQlz8T"
+ ],
+ "duration": 5.44,
+ "words": [
+  {
+   "word": "His",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": "hands",
+   "start": 0.24,
+   "end": 0.56
+  },
+  {
+   "word": "began",
+   "start": 0.64,
+   "end": 0.88
+  },
+  {
+   "word": "to",
+   "start": 0.96,
+   "end": 1.12
+  },
+  {
+   "word": "fumble",
+   "start": 1.2,
+   "end": 1.52
+  },
+  {
+   "word": "at",
+   "start": 1.6,
+   "end": 1.68
+  },
+  {
+   "word": "the",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "word": "steering,",
+   "start": 1.92,
+   "end": 2.667
+  },
+  {
+   "word": "and",
+   "start": 2.693,
+   "end": 2.72
+  },
+  {
+   "word": "the",
+   "start": 2.8,
+   "end": 2.96
+  },
+  {
+   "word": "tyres",
+   "start": 3.08,
+   "end": 3.52
+  },
+  {
+   "word": "screeched",
+   "start": 3.6,
+   "end": 4.08
+  },
+  {
+   "word": "in",
+   "start": 4.16,
+   "end": 4.24
+  },
+  {
+   "word": "protest.",
+   "start": 4.36,
+   "end": 5.44
+  }
+ ]
+}

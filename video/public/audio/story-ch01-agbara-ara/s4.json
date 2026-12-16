@@ -1,0 +1,54 @@
+{
+ "key": [
+  "Ara says, I'm disciplined. One block. Every single day.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 4.087,
+ "words": [
+  {
+   "word": "Ara",
+   "start": 0.0,
+   "end": 0.302
+  },
+  {
+   "word": "says,",
+   "start": 0.372,
+   "end": 0.789
+  },
+  {
+   "word": "I'm",
+   "start": 0.917,
+   "end": 1.103
+  },
+  {
+   "word": "disciplined.",
+   "start": 1.149,
+   "end": 1.8
+  },
+  {
+   "word": "One",
+   "start": 2.125,
+   "end": 2.334
+  },
+  {
+   "word": "block.",
+   "start": 2.368,
+   "end": 2.763
+  },
+  {
+   "word": "Every",
+   "start": 2.81,
+   "end": 3.088
+  },
+  {
+   "word": "single",
+   "start": 3.123,
+   "end": 3.448
+  },
+  {
+   "word": "day.",
+   "start": 3.483,
+   "end": 4.087
+  }
+ ]
+}

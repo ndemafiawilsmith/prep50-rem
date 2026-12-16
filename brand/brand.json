@@ -1,0 +1,16 @@
+{
+  "name": "Prep50",
+  "tagline": "...leading you through!",
+  "logo": "brand/prep50-logo.jpg",
+  "colors": {
+    "teal": "#0e777a",
+    "red": "#ed3338",
+    "maroon": "#a33234",
+    "orange": "#f79534",
+    "yellow": "#fac22d",
+    "navy": "#2c3c60",
+    "lightBlue": "#afe1f8",
+    "white": "#ffffff"
+  },
+  "notes": "Colours sampled from the logo. Logo is a 512x512 JPG on white; a transparent PNG/SVG would be better for videos."
+}

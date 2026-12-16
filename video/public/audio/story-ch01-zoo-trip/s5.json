@@ -1,0 +1,89 @@
+{
+ "key": [
+  "Uncle Deji grabs the wheel, switches seats, and races to the hospital, shouting, He's choking, please!",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 6.92,
+ "words": [
+  {
+   "word": "Uncle",
+   "start": 0.0,
+   "end": 0.302
+  },
+  {
+   "word": "Deji",
+   "start": 0.348,
+   "end": 0.58
+  },
+  {
+   "word": "grabs",
+   "start": 0.627,
+   "end": 0.894
+  },
+  {
+   "word": "the",
+   "start": 0.929,
+   "end": 0.998
+  },
+  {
+   "word": "wheel,",
+   "start": 1.057,
+   "end": 1.451
+  },
+  {
+   "word": "switches",
+   "start": 1.625,
+   "end": 2.078
+  },
+  {
+   "word": "seats,",
+   "start": 2.136,
+   "end": 2.519
+  },
+  {
+   "word": "and",
+   "start": 2.728,
+   "end": 2.891
+  },
+  {
+   "word": "races",
+   "start": 2.961,
+   "end": 3.262
+  },
+  {
+   "word": "to",
+   "start": 3.297,
+   "end": 3.367
+  },
+  {
+   "word": "the",
+   "start": 3.425,
+   "end": 3.506
+  },
+  {
+   "word": "hospital,",
+   "start": 3.553,
+   "end": 4.203
+  },
+  {
+   "word": "shouting,",
+   "start": 4.354,
+   "end": 5.039
+  },
+  {
+   "word": "He's",
+   "start": 5.155,
+   "end": 5.375
+  },
+  {
+   "word": "choking,",
+   "start": 5.433,
+   "end": 5.898
+  },
+  {
+   "word": "please!",
+   "start": 5.968,
+   "end": 6.92
+  }
+ ]
+}

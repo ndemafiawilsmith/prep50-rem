@@ -1,0 +1,64 @@
+{
+ "key": [
+  "B! Simile. It compares using 'as if', so it's a simile.",
+  "b8XX4QShLFkd3yZQlz8T"
+ ],
+ "duration": 6.4,
+ "words": [
+  {
+   "word": "B!",
+   "start": 0.0,
+   "end": 0.88
+  },
+  {
+   "word": "Simile.",
+   "start": 0.96,
+   "end": 2.0
+  },
+  {
+   "word": "It",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "word": "compares",
+   "start": 2.32,
+   "end": 2.72
+  },
+  {
+   "word": "using",
+   "start": 2.8,
+   "end": 3.28
+  },
+  {
+   "word": "'as",
+   "start": 3.32,
+   "end": 3.52
+  },
+  {
+   "word": "if',",
+   "start": 3.6,
+   "end": 4.24
+  },
+  {
+   "word": "so",
+   "start": 4.32,
+   "end": 4.64
+  },
+  {
+   "word": "it's",
+   "start": 4.72,
+   "end": 4.84
+  },
+  {
+   "word": "a",
+   "start": 4.88,
+   "end": 4.96
+  },
+  {
+   "word": "simile.",
+   "start": 5.04,
+   "end": 6.4
+  }
+ ]
+}

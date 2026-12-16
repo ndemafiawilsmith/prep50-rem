@@ -1,0 +1,34 @@
+{
+ "key": [
+  "The answer is C. Eight.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 2.368,
+ "words": [
+  {
+   "word": "The",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "word": "answer",
+   "start": 0.186,
+   "end": 0.476
+  },
+  {
+   "word": "is",
+   "start": 0.557,
+   "end": 0.801
+  },
+  {
+   "word": "C.",
+   "start": 1.126,
+   "end": 1.579
+  },
+  {
+   "word": "Eight.",
+   "start": 1.614,
+   "end": 2.368
+  }
+ ]
+}

@@ -1,0 +1,1093 @@
+[
+ {
+  "id": "open",
+  "visual": "qt-open",
+  "music": "hype-afrobeats",
+  "episodes": [
+   13,
+   14,
+   15
+  ],
+  "qtotal": 5,
+  "images": [
+   "ill/w2w-ep13/b1.jpg",
+   "ill/w2w-ep14/b1.jpg",
+   "ill/w2w-ep15/b1.jpg"
+  ],
+  "chapter": 3,
+  "chapterTitle": "Fragility · The Tides",
+  "text": "Question time! Five questions from Wounds to Wings, episodes 13 to 15. Can you get all five?",
+  "audio": "audio/w2w-qt05/open.mp3",
+  "duration": 6.472727272727273,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "time!",
+    "start": 0.5090909090909091,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "Five",
+    "start": 1.3090909090909089,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "questions",
+    "start": 1.5999999999999999,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "from",
+    "start": 2.109090909090909,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "Wounds",
+    "start": 2.327272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "to",
+    "start": 2.6181818181818177,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "Wings,",
+    "start": 2.7636363636363632,
+    "end": 3.0909090909090904
+   },
+   {
+    "word": "episodes",
+    "start": 3.127272727272727,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "13",
+    "start": 3.709090909090909,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "to",
+    "start": 4.218181818181818,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "15.",
+    "start": 4.3999999999999995,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "Can",
+    "start": 5.309090909090909,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "you",
+    "start": 5.49090909090909,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "get",
+    "start": 5.6,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "all",
+    "start": 5.745454545454545,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "five?",
+    "start": 6.1090909090909085,
+    "end": 6.472727272727273
+   }
+  ]
+ },
+ {
+  "id": "q1",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "At the company that hosted the talent hunt, Ade's father worked as a ...",
+   "options": {
+    "A": "Manager",
+    "B": "Driver",
+    "C": "Accountant",
+    "D": "Secretary"
+   },
+   "answer": "D"
+  },
+  "qnum": 1,
+  "qtotal": 5,
+  "fromEpisode": 13,
+  "image": "ill/w2w-ep13/b2.jpg",
+  "inApp": false,
+  "chapter": 3,
+  "chapterTitle": "Fragility · The Tides",
+  "text": "Question one. At the company that hosted the talent hunt, Ade's father worked as a...?",
+  "audio": "audio/w2w-qt05/q1.mp3",
+  "duration": 6.472727272727273,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "one.",
+    "start": 0.5090909090909091,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "At",
+    "start": 1.3818181818181816,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "the",
+    "start": 1.5272727272727271,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "company",
+    "start": 1.7818181818181817,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "that",
+    "start": 2.0363636363636366,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "hosted",
+    "start": 2.2545454545454544,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "the",
+    "start": 2.6181818181818177,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "talent",
+    "start": 2.7636363636363632,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "hunt,",
+    "start": 3.127272727272727,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "Ade's",
+    "start": 3.8545454545454545,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "father",
+    "start": 4.436363636363636,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "worked",
+    "start": 4.836363636363636,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "as",
+    "start": 5.09090909090909,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "a...?",
+    "start": 5.381818181818181,
+    "end": 6.472727272727273
+   }
+  ]
+ },
+ {
+  "id": "a1",
+  "visual": "qt-a",
+  "why": "He worked there as a secretary.",
+  "quiz": {
+   "question": "At the company that hosted the talent hunt, Ade's father worked as a ...",
+   "options": {
+    "A": "Manager",
+    "B": "Driver",
+    "C": "Accountant",
+    "D": "Secretary"
+   },
+   "answer": "D"
+  },
+  "qnum": 1,
+  "qtotal": 5,
+  "fromEpisode": 13,
+  "image": "ill/w2w-ep13/b2.jpg",
+  "inApp": false,
+  "chapter": 3,
+  "chapterTitle": "Fragility · The Tides",
+  "text": "D! Secretary. He worked there as a secretary.",
+  "audio": "audio/w2w-qt05/a1.mp3",
+  "duration": 4.654545454545454,
+  "words": [
+   {
+    "word": "D!",
+    "start": 0.0,
+    "end": 0.6545454545454544
+   },
+   {
+    "word": "Secretary.",
+    "start": 0.7999999999999999,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "He",
+    "start": 2.0363636363636366,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "worked",
+    "start": 2.1818181818181817,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "there",
+    "start": 2.545454545454545,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "as",
+    "start": 2.8363636363636364,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "a",
+    "start": 2.9818181818181815,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "secretary.",
+    "start": 3.127272727272727,
+    "end": 4.654545454545454
+   }
+  ]
+ },
+ {
+  "id": "q2",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Who said: 'Best dancers know when to leave the stage'?",
+   "options": {
+    "A": "The drummer's assistant",
+    "B": "Ade's father",
+    "C": "Uncle Deji",
+    "D": "Ade"
+   },
+   "answer": "D"
+  },
+  "qnum": 2,
+  "qtotal": 5,
+  "fromEpisode": 13,
+  "image": "ill/w2w-ep13/b2.jpg",
+  "inApp": false,
+  "chapter": 3,
+  "chapterTitle": "Fragility · The Tides",
+  "text": "Question two. Who said: Best dancers know when to leave the stage?",
+  "audio": "audio/w2w-qt05/q2.mp3",
+  "duration": 5.672727272727273,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "two.",
+    "start": 0.5090909090909091,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "Who",
+    "start": 1.4909090909090907,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "said:",
+    "start": 1.6727272727272726,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "Best",
+    "start": 2.6909090909090905,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "dancers",
+    "start": 2.9818181818181815,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "know",
+    "start": 3.5636363636363635,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "when",
+    "start": 3.8545454545454545,
+    "end": 4.0
+   },
+   {
+    "word": "to",
+    "start": 4.072727272727273,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "leave",
+    "start": 4.254545454545454,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "the",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "stage?",
+    "start": 4.763636363636364,
+    "end": 5.672727272727273
+   }
+  ]
+ },
+ {
+  "id": "a2",
+  "visual": "qt-a",
+  "why": "Ade said it, applauding the blind drummer.",
+  "quiz": {
+   "question": "Who said: 'Best dancers know when to leave the stage'?",
+   "options": {
+    "A": "The drummer's assistant",
+    "B": "Ade's father",
+    "C": "Uncle Deji",
+    "D": "Ade"
+   },
+   "answer": "D"
+  },
+  "qnum": 2,
+  "qtotal": 5,
+  "fromEpisode": 13,
+  "image": "ill/w2w-ep13/b2.jpg",
+  "inApp": false,
+  "chapter": 3,
+  "chapterTitle": "Fragility · The Tides",
+  "text": "D! Ade. Ade said it, applauding the blind drummer.",
+  "audio": "audio/w2w-qt05/a2.mp3",
+  "duration": 5.309090909090909,
+  "words": [
+   {
+    "word": "D!",
+    "start": 0.0,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "Ade.",
+    "start": 0.9454545454545454,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "Ade",
+    "start": 1.9272727272727272,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "said",
+    "start": 2.2545454545454544,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "it,",
+    "start": 2.545454545454545,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "applauding",
+    "start": 3.0545454545454542,
+    "end": 3.4909090909090903
+   },
+   {
+    "word": "the",
+    "start": 3.527272727272727,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "blind",
+    "start": 3.6363636363636362,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "drummer.",
+    "start": 4.0,
+    "end": 5.309090909090909
+   }
+  ]
+ },
+ {
+  "id": "q3",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Ade's father assured him he would achieve his dreams even if it meant he would ...",
+   "options": {
+    "A": "Sell his car",
+    "B": "Work two jobs",
+    "C": "Take a loan",
+    "D": "Move abroad"
+   },
+   "answer": "A"
+  },
+  "qnum": 3,
+  "qtotal": 5,
+  "fromEpisode": 14,
+  "image": "ill/w2w-ep14/b2.jpg",
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "Fragility · The Tides",
+  "text": "Question three. Ade's father said he would make Ade's dream happen, even if it meant he would...?",
+  "audio": "audio/w2w-qt05/q3.mp3",
+  "duration": 6.981818181818181,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "three.",
+    "start": 0.5090909090909091,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "Ade's",
+    "start": 1.5999999999999999,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "father",
+    "start": 1.9636363636363636,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "said",
+    "start": 2.327272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "he",
+    "start": 2.6181818181818177,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "would",
+    "start": 2.7636363636363632,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "make",
+    "start": 2.9818181818181815,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "Ade's",
+    "start": 3.2727272727272725,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "dream",
+    "start": 3.6363636363636362,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "happen,",
+    "start": 3.9272727272727272,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "even",
+    "start": 4.727272727272727,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "if",
+    "start": 5.018181818181818,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "it",
+    "start": 5.163636363636363,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "meant",
+    "start": 5.309090909090909,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "he",
+    "start": 5.636363636363636,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "would...?",
+    "start": 5.818181818181818,
+    "end": 6.981818181818181
+   }
+  ]
+ },
+ {
+  "id": "a3",
+  "visual": "qt-a",
+  "why": "'I will sell my car and trek for you.'",
+  "quiz": {
+   "question": "Ade's father assured him he would achieve his dreams even if it meant he would ...",
+   "options": {
+    "A": "Sell his car",
+    "B": "Work two jobs",
+    "C": "Take a loan",
+    "D": "Move abroad"
+   },
+   "answer": "A"
+  },
+  "qnum": 3,
+  "qtotal": 5,
+  "fromEpisode": 14,
+  "image": "ill/w2w-ep14/b2.jpg",
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "Fragility · The Tides",
+  "text": "A! Sell his car. 'I will sell my car and trek for you.'",
+  "audio": "audio/w2w-qt05/a3.mp3",
+  "duration": 5.018181818181818,
+  "words": [
+   {
+    "word": "A!",
+    "start": 0.0,
+    "end": 0.6545454545454544
+   },
+   {
+    "word": "Sell",
+    "start": 0.7272727272727273,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "his",
+    "start": 0.9454545454545454,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "car.",
+    "start": 1.1636363636363636,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "'I",
+    "start": 2.145454545454545,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "will",
+    "start": 2.2545454545454544,
+    "end": 2.4
+   },
+   {
+    "word": "sell",
+    "start": 2.4727272727272727,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "my",
+    "start": 2.8,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "car",
+    "start": 2.9818181818181815,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "and",
+    "start": 3.2727272727272725,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "trek",
+    "start": 3.4909090909090903,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "for",
+    "start": 3.8545454545454545,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "you.'",
+    "start": 4.0,
+    "end": 5.018181818181818
+   }
+  ]
+ },
+ {
+  "id": "q4",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Ade's mother was ...",
+   "options": {
+    "A": "An orphan",
+    "B": "A businesswoman",
+    "C": "A lawyer",
+    "D": "A doctor"
+   },
+   "answer": "A"
+  },
+  "qnum": 4,
+  "qtotal": 5,
+  "fromEpisode": 14,
+  "image": "ill/w2w-ep14/b2.jpg",
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "Fragility · The Tides",
+  "text": "Question four. Ade's mother was...?",
+  "audio": "audio/w2w-qt05/q4.mp3",
+  "duration": 3.4909090909090903,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "four.",
+    "start": 0.5090909090909091,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "Ade's",
+    "start": 1.5999999999999999,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "mother",
+    "start": 1.9636363636363636,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "was...?",
+    "start": 2.327272727272727,
+    "end": 3.4909090909090903
+   }
+  ]
+ },
+ {
+  "id": "a4",
+  "visual": "qt-a",
+  "why": "An orphan, so Uncle Deji was all the family Ade had.",
+  "quiz": {
+   "question": "Ade's mother was ...",
+   "options": {
+    "A": "An orphan",
+    "B": "A businesswoman",
+    "C": "A lawyer",
+    "D": "A doctor"
+   },
+   "answer": "A"
+  },
+  "qnum": 4,
+  "qtotal": 5,
+  "fromEpisode": 14,
+  "image": "ill/w2w-ep14/b2.jpg",
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "Fragility · The Tides",
+  "text": "A! An orphan. An orphan, so Uncle Deji was all the family Ade had.",
+  "audio": "audio/w2w-qt05/a4.mp3",
+  "duration": 6.836363636363635,
+  "words": [
+   {
+    "word": "A!",
+    "start": 0.0,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "An",
+    "start": 0.8363636363636363,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "orphan.",
+    "start": 1.0181818181818183,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "An",
+    "start": 2.3636363636363633,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "orphan,",
+    "start": 2.545454545454545,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "so",
+    "start": 3.4181818181818175,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "Uncle",
+    "start": 3.6363636363636362,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "Deji",
+    "start": 3.9272727272727272,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "was",
+    "start": 4.436363636363636,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "all",
+    "start": 4.654545454545454,
+    "end": 4.8
+   },
+   {
+    "word": "the",
+    "start": 4.872727272727273,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "family",
+    "start": 5.127272727272727,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "Ade",
+    "start": 5.381818181818181,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "had.",
+    "start": 5.8545454545454545,
+    "end": 6.836363636363635
+   }
+  ]
+ },
+ {
+  "id": "q5",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Simi was Ade's ...",
+   "options": {
+    "A": "Friend",
+    "B": "Niece",
+    "C": "Sister",
+    "D": "Cousin sister"
+   },
+   "answer": "D"
+  },
+  "qnum": 5,
+  "qtotal": 5,
+  "fromEpisode": 15,
+  "image": "ill/w2w-ep15/b2.jpg",
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "Fragility · The Tides",
+  "text": "Question five. Simi was Ade's...?",
+  "audio": "audio/w2w-qt05/q5.mp3",
+  "duration": 3.3454545454545452,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "five.",
+    "start": 0.5090909090909091,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "Simi",
+    "start": 1.5999999999999999,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "was",
+    "start": 1.9272727272727272,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "Ade's...?",
+    "start": 2.109090909090909,
+    "end": 3.3454545454545452
+   }
+  ]
+ },
+ {
+  "id": "a5",
+  "visual": "qt-a",
+  "why": "'That's Simi, your cousin sister.'",
+  "quiz": {
+   "question": "Simi was Ade's ...",
+   "options": {
+    "A": "Friend",
+    "B": "Niece",
+    "C": "Sister",
+    "D": "Cousin sister"
+   },
+   "answer": "D"
+  },
+  "qnum": 5,
+  "qtotal": 5,
+  "fromEpisode": 15,
+  "image": "ill/w2w-ep15/b2.jpg",
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "Fragility · The Tides",
+  "text": "D! Cousin sister. 'That's Simi, your cousin sister.'",
+  "audio": "audio/w2w-qt05/a5.mp3",
+  "duration": 4.872727272727273,
+  "words": [
+   {
+    "word": "D!",
+    "start": 0.0,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "Cousin",
+    "start": 0.8363636363636363,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "sister.",
+    "start": 1.1636363636363636,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "'That's",
+    "start": 2.2909090909090906,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "Simi,",
+    "start": 2.6545454545454543,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "your",
+    "start": 3.1999999999999997,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "cousin",
+    "start": 3.381818181818182,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "sister.'",
+    "start": 3.709090909090909,
+    "end": 4.872727272727273
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "visual": "qt-end",
+  "episodes": [
+   13,
+   14,
+   15
+  ],
+  "qtotal": 5,
+  "chapter": 3,
+  "chapterTitle": "Fragility · The Tides",
+  "text": "How many did you get? Comment your score! Missed one? Rewatch the episodes on our page.",
+  "audio": "audio/w2w-qt05/end.mp3",
+  "duration": 5.890909090909091,
+  "words": [
+   {
+    "word": "How",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "many",
+    "start": 0.21818181818181814,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "did",
+    "start": 0.4363636363636363,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "you",
+    "start": 0.6545454545454544,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "get?",
+    "start": 0.7999999999999999,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "Comment",
+    "start": 1.4545454545454546,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "your",
+    "start": 1.8181818181818181,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "score!",
+    "start": 1.9636363636363636,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "Missed",
+    "start": 2.8363636363636364,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "one?",
+    "start": 3.127272727272727,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "Rewatch",
+    "start": 3.709090909090909,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "the",
+    "start": 4.145454545454545,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "episodes",
+    "start": 4.29090909090909,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "on",
+    "start": 4.8,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "our",
+    "start": 4.945454545454545,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "page.",
+    "start": 5.09090909090909,
+    "end": 5.890909090909091
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-qt05/cta.mp3",
+  "duration": 5.6,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "for",
+    "start": 0.36363636363636365,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "the",
+    "start": 0.5090909090909091,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "next",
+    "start": 0.6545454545454544,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "episode.",
+    "start": 0.9454545454545454,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "And",
+    "start": 1.9272727272727272,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "practise",
+    "start": 2.0727272727272723,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "every",
+    "start": 2.6181818181818177,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "Wounds",
+    "start": 2.9818181818181815,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "to",
+    "start": 3.2727272727272725,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "Wings",
+    "start": 3.4181818181818175,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "question",
+    "start": 3.709090909090909,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "on",
+    "start": 4.218181818181818,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "the",
+    "start": 4.363636363636363,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "Prep50",
+    "start": 4.509090909090909,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "app.",
+    "start": 5.163636363636363,
+    "end": 5.6
+   }
+  ]
+ }
+]

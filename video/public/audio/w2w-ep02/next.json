@@ -1,0 +1,44 @@
+{
+ "key": [
+  "Next episode: what happened at the wheel.",
+  "b8XX4QShLFkd3yZQlz8T"
+ ],
+ "duration": 3.6,
+ "words": [
+  {
+   "word": "Next",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "word": "episode:",
+   "start": 0.4,
+   "end": 1.44
+  },
+  {
+   "word": "what",
+   "start": 1.56,
+   "end": 1.68
+  },
+  {
+   "word": "happened",
+   "start": 1.76,
+   "end": 2.24
+  },
+  {
+   "word": "at",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "word": "the",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "word": "wheel.",
+   "start": 2.64,
+   "end": 3.6
+  }
+ ]
+}

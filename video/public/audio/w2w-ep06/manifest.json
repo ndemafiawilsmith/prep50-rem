@@ -1,0 +1,1084 @@
+[
+ {
+  "id": "s1",
+  "visual": "ep-open",
+  "title": "Jerry's Stage Fright",
+  "image": "ill/w2w-ep06/b1.jpg",
+  "music": "story-emotional",
+  "text": "Wounds to Wings, episode six. Jerry's stage fright.",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 6,
+  "audio": "audio/w2w-ep06/s1.mp3",
+  "duration": 4.218181818181818,
+  "words": [
+   {
+    "word": "Wounds",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "to",
+    "start": 0.4363636363636363,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "Wings,",
+    "start": 0.5818181818181818,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "episode",
+    "start": 1.3090909090909089,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "six.",
+    "start": 1.8909090909090909,
+    "end": 2.509090909090909
+   },
+   {
+    "word": "Jerry's",
+    "start": 2.7636363636363632,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "stage",
+    "start": 3.2727272727272725,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "fright.",
+    "start": 3.6363636363636362,
+    "end": 4.218181818181818
+   }
+  ]
+ },
+ {
+  "id": "prev",
+  "visual": "ep-prev",
+  "image": "ill/w2w-ep05/b2.jpg",
+  "text": "Previously: Ade told Jerry that true success comes from passion and impact, not greed.",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 6,
+  "audio": "audio/w2w-ep06/prev.mp3",
+  "duration": 6.6909090909090905,
+  "words": [
+   {
+    "word": "Previously:",
+    "start": 0.0,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "Ade",
+    "start": 1.3818181818181816,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "told",
+    "start": 1.6363636363636362,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "Jerry",
+    "start": 2.0727272727272723,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "that",
+    "start": 2.327272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "true",
+    "start": 2.6545454545454543,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "success",
+    "start": 2.8363636363636364,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "comes",
+    "start": 3.3454545454545452,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "from",
+    "start": 3.6363636363636362,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "passion",
+    "start": 4.0,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "and",
+    "start": 4.436363636363636,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "impact,",
+    "start": 4.654545454545454,
+    "end": 5.418181818181818
+   },
+   {
+    "word": "not",
+    "start": 5.454545454545454,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "greed.",
+    "start": 5.745454545454545,
+    "end": 6.6909090909090905
+   }
+  ]
+ },
+ {
+  "id": "b1",
+  "visual": "ill-beat",
+  "beat": 0,
+  "image": "ill/w2w-ep06/b1.jpg",
+  "text": "Then Jerry changes the topic. He actually came about the competition: the talent hunt. He smiles, but Ade can tell it's forced.",
+  "card": "Why Jerry came: the talent hunt",
+  "style": "card",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 6,
+  "audio": "audio/w2w-ep06/b1.mp3",
+  "duration": 8.799999999999999,
+  "words": [
+   {
+    "word": "Then",
+    "start": 0.0,
+    "end": 0.21818181818181814
+   },
+   {
+    "word": "Jerry",
+    "start": 0.2909090909090909,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "changes",
+    "start": 0.6545454545454544,
+    "end": 1.0181818181818183
+   },
+   {
+    "word": "the",
+    "start": 1.0909090909090908,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "topic.",
+    "start": 1.3818181818181816,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "He",
+    "start": 2.109090909090909,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "actually",
+    "start": 2.2545454545454544,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "came",
+    "start": 2.6181818181818177,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "about",
+    "start": 2.8363636363636364,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "the",
+    "start": 3.0545454545454542,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "competition:",
+    "start": 3.6363636363636362,
+    "end": 4.193636363636363
+   },
+   {
+    "word": "the",
+    "start": 4.242727272727272,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "talent",
+    "start": 4.363636363636363,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "hunt.",
+    "start": 5.09090909090909,
+    "end": 5.5636363636363635
+   },
+   {
+    "word": "He",
+    "start": 5.6,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "smiles,",
+    "start": 5.818181818181818,
+    "end": 6.581818181818181
+   },
+   {
+    "word": "but",
+    "start": 6.618181818181818,
+    "end": 6.763636363636364
+   },
+   {
+    "word": "Ade",
+    "start": 6.836363636363635,
+    "end": 7.018181818181818
+   },
+   {
+    "word": "can",
+    "start": 7.054545454545454,
+    "end": 7.199999999999999
+   },
+   {
+    "word": "tell",
+    "start": 7.2727272727272725,
+    "end": 7.418181818181818
+   },
+   {
+    "word": "it's",
+    "start": 7.49090909090909,
+    "end": 7.636363636363636
+   },
+   {
+    "word": "forced.",
+    "start": 7.709090909090909,
+    "end": 8.799999999999999
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "visual": "ill-beat",
+  "beat": 1,
+  "image": "ill/w2w-ep06/b2.jpg",
+  "text": "'I feel scared,' he says. People already believe he'll emerge the best. Someone paid for his form, and another person got him an outfit.",
+  "card": "Someone paid for his form · someone bought his outfit",
+  "style": "card",
+  "sfx": [
+   "heartbeat"
+  ],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 6,
+  "audio": "audio/w2w-ep06/b2.mp3",
+  "duration": 9.163636363636362,
+  "words": [
+   {
+    "word": "'I",
+    "start": 0.0,
+    "end": 0.07272727272727272
+   },
+   {
+    "word": "feel",
+    "start": 0.14545454545454545,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "scared,'",
+    "start": 0.5090909090909091,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "he",
+    "start": 1.3818181818181816,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "says.",
+    "start": 1.7090909090909088,
+    "end": 2.4
+   },
+   {
+    "word": "People",
+    "start": 2.5818181818181816,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "already",
+    "start": 2.9818181818181815,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "believe",
+    "start": 3.309090909090909,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "he'll",
+    "start": 3.5999999999999996,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "emerge",
+    "start": 3.7818181818181817,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "the",
+    "start": 4.145454545454545,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "best.",
+    "start": 4.29090909090909,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "Someone",
+    "start": 5.163636363636363,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "paid",
+    "start": 5.5272727272727264,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "for",
+    "start": 5.818181818181818,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "his",
+    "start": 5.999999999999999,
+    "end": 6.1090909090909085
+   },
+   {
+    "word": "form,",
+    "start": 6.181818181818181,
+    "end": 6.642727272727273
+   },
+   {
+    "word": "and",
+    "start": 6.666363636363636,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "another",
+    "start": 6.763636363636364,
+    "end": 7.127272727272727
+   },
+   {
+    "word": "person",
+    "start": 7.199999999999999,
+    "end": 7.49090909090909
+   },
+   {
+    "word": "got",
+    "start": 7.5636363636363635,
+    "end": 7.636363636363636
+   },
+   {
+    "word": "him",
+    "start": 7.709090909090909,
+    "end": 7.781818181818181
+   },
+   {
+    "word": "an",
+    "start": 7.8545454545454545,
+    "end": 7.927272727272727
+   },
+   {
+    "word": "outfit.",
+    "start": 8.0,
+    "end": 9.163636363636362
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "visual": "ill-beat",
+  "beat": 2,
+  "image": "ill/w2w-ep06/b3.jpg",
+  "text": "Ade's reply? 'Use the pressure, Jerry. Put it to work, because it's a privilege.' Focus on what you control: giving your very best.",
+  "card": "'Use the pressure... it's a privilege.'",
+  "style": "quote",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 6,
+  "audio": "audio/w2w-ep06/b3.mp3",
+  "duration": 9.818181818181818,
+  "words": [
+   {
+    "word": "Ade's",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "reply?",
+    "start": 0.36363636363636365,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "'Use",
+    "start": 1.4181818181818182,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "the",
+    "start": 1.7454545454545451,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "pressure,",
+    "start": 1.8909090909090909,
+    "end": 2.2909090909090906
+   },
+   {
+    "word": "Jerry.",
+    "start": 2.327272727272727,
+    "end": 3.0181818181818176
+   },
+   {
+    "word": "Put",
+    "start": 3.0545454545454542,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "it",
+    "start": 3.1999999999999997,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "to",
+    "start": 3.3454545454545452,
+    "end": 3.4909090909090903
+   },
+   {
+    "word": "work,",
+    "start": 3.7818181818181817,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "because",
+    "start": 4.218181818181818,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "it's",
+    "start": 4.363636363636363,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "a",
+    "start": 4.581818181818181,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "privilege.'",
+    "start": 4.727272727272727,
+    "end": 5.818181818181818
+   },
+   {
+    "word": "Focus",
+    "start": 5.890909090909091,
+    "end": 6.254545454545454
+   },
+   {
+    "word": "on",
+    "start": 6.327272727272727,
+    "end": 6.472727272727273
+   },
+   {
+    "word": "what",
+    "start": 6.581818181818181,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "you",
+    "start": 6.727272727272727,
+    "end": 6.763636363636364
+   },
+   {
+    "word": "control:",
+    "start": 6.836363636363635,
+    "end": 7.745454545454544
+   },
+   {
+    "word": "giving",
+    "start": 7.781818181818181,
+    "end": 8.145454545454546
+   },
+   {
+    "word": "your",
+    "start": 8.254545454545454,
+    "end": 8.363636363636362
+   },
+   {
+    "word": "very",
+    "start": 8.436363636363636,
+    "end": 8.727272727272727
+   },
+   {
+    "word": "best.",
+    "start": 9.236363636363636,
+    "end": 9.818181818181818
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "visual": "ill-beat",
+  "beat": 3,
+  "image": "ill/w2w-ep06/b4.jpg",
+  "text": "Just then, Dad walks in from work. The door was only partially closed, so their voices echoed through. He heard everything.",
+  "card": "Dad heard them: the door was partially closed",
+  "style": "card",
+  "sfx": [
+   "door-slam"
+  ],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 6,
+  "audio": "audio/w2w-ep06/b4.mp3",
+  "duration": 8.436363636363636,
+  "words": [
+   {
+    "word": "Just",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "then,",
+    "start": 0.2909090909090909,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "Dad",
+    "start": 0.8727272727272726,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "walks",
+    "start": 1.2,
+    "end": 1.3454545454545452
+   },
+   {
+    "word": "in",
+    "start": 1.3818181818181816,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "from",
+    "start": 1.6363636363636362,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "work.",
+    "start": 1.8909090909090909,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "The",
+    "start": 2.6181818181818177,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "door",
+    "start": 2.7636363636363632,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "was",
+    "start": 2.909090909090909,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "only",
+    "start": 3.1999999999999997,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "partially",
+    "start": 3.4181818181818175,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "closed,",
+    "start": 3.9272727272727272,
+    "end": 4.545454545454545
+   },
+   {
+    "word": "so",
+    "start": 4.581818181818181,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "their",
+    "start": 4.727272727272727,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "voices",
+    "start": 5.09090909090909,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "echoed",
+    "start": 5.381818181818181,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "through.",
+    "start": 5.818181818181818,
+    "end": 6.654545454545454
+   },
+   {
+    "word": "He",
+    "start": 6.6909090909090905,
+    "end": 6.836363636363635
+   },
+   {
+    "word": "heard",
+    "start": 7.054545454545454,
+    "end": 7.2727272727272725
+   },
+   {
+    "word": "everything.",
+    "start": 7.345454545454545,
+    "end": 8.436363636363636
+   }
+  ]
+ },
+ {
+  "id": "q",
+  "visual": "ep-quiz-q",
+  "quiz": {
+   "question": "Jerry felt scared about the competition because ...",
+   "options": {
+    "A": "People believed he would win",
+    "B": "He lacked talent",
+    "C": "He had no costume",
+    "D": "His parents disapproved"
+   },
+   "answer": "A"
+  },
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 6,
+  "text": "JAMB-style question. Jerry felt scared about the competition because... people believed he would win, he lacked talent, he had no costume, or his parents disapproved?",
+  "audio": "audio/w2w-ep06/q.mp3",
+  "duration": 12.58181818181818,
+  "words": [
+   {
+    "word": "JAMB-style",
+    "start": 0.0,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "question.",
+    "start": 1.2363636363636363,
+    "end": 2.4
+   },
+   {
+    "word": "Jerry",
+    "start": 2.4727272727272727,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "felt",
+    "start": 2.8727272727272726,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "scared",
+    "start": 3.127272727272727,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "about",
+    "start": 3.527272727272727,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "the",
+    "start": 3.709090909090909,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "competition",
+    "start": 4.1090909090909085,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "because...",
+    "start": 5.09090909090909,
+    "end": 5.842727272727272
+   },
+   {
+    "word": "people",
+    "start": 5.9390909090909085,
+    "end": 6.036363636363635
+   },
+   {
+    "word": "believed",
+    "start": 6.1090909090909085,
+    "end": 6.3999999999999995
+   },
+   {
+    "word": "he",
+    "start": 6.436363636363636,
+    "end": 6.472727272727273
+   },
+   {
+    "word": "would",
+    "start": 6.545454545454545,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "win,",
+    "start": 6.763636363636364,
+    "end": 7.49090909090909
+   },
+   {
+    "word": "he",
+    "start": 7.5636363636363635,
+    "end": 7.636363636363636
+   },
+   {
+    "word": "lacked",
+    "start": 7.709090909090909,
+    "end": 7.927272727272727
+   },
+   {
+    "word": "talent,",
+    "start": 8.0,
+    "end": 8.945454545454545
+   },
+   {
+    "word": "he",
+    "start": 9.018181818181818,
+    "end": 9.09090909090909
+   },
+   {
+    "word": "had",
+    "start": 9.163636363636362,
+    "end": 9.236363636363636
+   },
+   {
+    "word": "no",
+    "start": 9.309090909090909,
+    "end": 9.454545454545453
+   },
+   {
+    "word": "costume,",
+    "start": 9.527272727272727,
+    "end": 10.436363636363636
+   },
+   {
+    "word": "or",
+    "start": 10.47272727272727,
+    "end": 10.763636363636362
+   },
+   {
+    "word": "his",
+    "start": 10.872727272727273,
+    "end": 10.98181818181818
+   },
+   {
+    "word": "parents",
+    "start": 11.163636363636362,
+    "end": 11.345454545454546
+   },
+   {
+    "word": "disapproved?",
+    "start": 11.418181818181818,
+    "end": 12.58181818181818
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "visual": "ep-quiz-a",
+  "quiz": {
+   "question": "Jerry felt scared about the competition because ...",
+   "options": {
+    "A": "People believed he would win",
+    "B": "He lacked talent",
+    "C": "He had no costume",
+    "D": "His parents disapproved"
+   },
+   "answer": "A"
+  },
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 6,
+  "text": "The answer is A. People believed he would win. This exact question is on the Prep50 app.",
+  "audio": "audio/w2w-ep06/a.mp3",
+  "duration": 6.981818181818181,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.07272727272727272
+   },
+   {
+    "word": "answer",
+    "start": 0.21818181818181814,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "is",
+    "start": 0.7272727272727273,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "A.",
+    "start": 0.9454545454545454,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "People",
+    "start": 1.7454545454545451,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "believed",
+    "start": 2.109090909090909,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "he",
+    "start": 2.545454545454545,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "would",
+    "start": 2.8,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "win.",
+    "start": 3.381818181818182,
+    "end": 3.8909090909090907
+   },
+   {
+    "word": "This",
+    "start": 3.9272727272727272,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "exact",
+    "start": 4.145454545454545,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "question",
+    "start": 4.654545454545454,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "is",
+    "start": 5.163636363636363,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "on",
+    "start": 5.309090909090909,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "the",
+    "start": 5.454545454545454,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "Prep50",
+    "start": 5.6,
+    "end": 6.1090909090909085
+   },
+   {
+    "word": "app.",
+    "start": 6.181818181818181,
+    "end": 6.981818181818181
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "visual": "ep-next",
+  "title": "Question Time: Episodes 4–6",
+  "line1": "QUIZ",
+  "image": "ill/w2w-ep06/b3.jpg",
+  "text": "Next: question time! Five questions from episodes four to six. Get ready.",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 6,
+  "audio": "audio/w2w-ep06/next.mp3",
+  "duration": 6.181818181818181,
+  "words": [
+   {
+    "word": "Next:",
+    "start": 0.0,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "question",
+    "start": 1.0181818181818183,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "time!",
+    "start": 1.3090909090909089,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "Five",
+    "start": 2.2909090909090906,
+    "end": 2.4
+   },
+   {
+    "word": "questions",
+    "start": 2.545454545454545,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "from",
+    "start": 3.0909090909090904,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "episodes",
+    "start": 3.2727272727272725,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "four",
+    "start": 3.8545454545454545,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "to",
+    "start": 4.145454545454545,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "six.",
+    "start": 4.545454545454545,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "Get",
+    "start": 5.163636363636363,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "ready.",
+    "start": 5.381818181818181,
+    "end": 6.181818181818181
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-ep06/cta.mp3",
+  "duration": 5.5272727272727264,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "for",
+    "start": 0.36363636363636365,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "the",
+    "start": 0.5090909090909091,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "next",
+    "start": 0.6545454545454544,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "episode.",
+    "start": 0.9454545454545454,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "And",
+    "start": 1.8909090909090909,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "practise",
+    "start": 2.109090909090909,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "every",
+    "start": 2.6909090909090905,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "Wounds",
+    "start": 3.0545454545454542,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "to",
+    "start": 3.309090909090909,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "Wings",
+    "start": 3.4181818181818175,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "question",
+    "start": 3.709090909090909,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "on",
+    "start": 4.218181818181818,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "the",
+    "start": 4.363636363636363,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "Prep50",
+    "start": 4.509090909090909,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "app.",
+    "start": 5.09090909090909,
+    "end": 5.5272727272727264
+   }
+  ]
+ }
+]

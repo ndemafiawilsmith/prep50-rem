@@ -1,0 +1,94 @@
+{
+ "key": [
+  "Previously: Dad had a seizure at the wheel, and Uncle Deji raced him to the nearest hospital.",
+  "b8XX4QShLFkd3yZQlz8T"
+ ],
+ "duration": 6.88,
+ "words": [
+  {
+   "word": "Previously:",
+   "start": 0.0,
+   "end": 1.6
+  },
+  {
+   "word": "Dad",
+   "start": 1.64,
+   "end": 1.84
+  },
+  {
+   "word": "had",
+   "start": 1.92,
+   "end": 2.0
+  },
+  {
+   "word": "a",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "word": "seizure",
+   "start": 2.24,
+   "end": 2.56
+  },
+  {
+   "word": "at",
+   "start": 2.64,
+   "end": 2.72
+  },
+  {
+   "word": "the",
+   "start": 2.8,
+   "end": 2.88
+  },
+  {
+   "word": "wheel,",
+   "start": 2.96,
+   "end": 3.48
+  },
+  {
+   "word": "and",
+   "start": 3.52,
+   "end": 3.68
+  },
+  {
+   "word": "Uncle",
+   "start": 3.76,
+   "end": 4.0
+  },
+  {
+   "word": "Deji",
+   "start": 4.08,
+   "end": 4.48
+  },
+  {
+   "word": "raced",
+   "start": 4.52,
+   "end": 4.8
+  },
+  {
+   "word": "him",
+   "start": 4.88,
+   "end": 4.96
+  },
+  {
+   "word": "to",
+   "start": 5.04,
+   "end": 5.12
+  },
+  {
+   "word": "the",
+   "start": 5.2,
+   "end": 5.28
+  },
+  {
+   "word": "nearest",
+   "start": 5.48,
+   "end": 5.68
+  },
+  {
+   "word": "hospital.",
+   "start": 6.24,
+   "end": 6.88
+  }
+ ]
+}
