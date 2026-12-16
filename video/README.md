@@ -29,7 +29,7 @@ The ElevenLabs key is injected by the cloud environment's network proxy and is n
 Videos go in **Prep50 · Wounds to Wings / Wounds to Wings Videos** (folder ID `1qTDlN43flZyak6M5BNqydmLKBNFAu1jz`).
 Question Time videos go in the **Question Time** subfolder (folder ID `191YqsFYnV_Px8Da5mL-_2yP5FUg0M8d4`): `scripts/drive-upload.sh <file> "<name>" 191YqsFYnV_Px8Da5mL-_2yP5FUg0M8d4`.
 Names sort in watching order, so anyone browsing the folder can follow along without opening anything:
-`00 - JAMB Novel Switch.mp4`, then `Episode NN - <Title>.mp4`. Question Time videos are `Question Time NN - Episodes A-B.mp4`,
+`00 - JAMB Novel Switch.mp4`, then `Episode NN - <Title>.mp4`. Question Time videos (in their subfolder) are `NN - Question Time (Ep A-B).mp4`,
 recaps are `Recap NN - Chapter N in 60 Seconds.mp4`, and the last video is `Finale - The Whole Book in 90 Seconds.mp4`. The exact name for every post is
 in `content/series.json` (`drive_name`).
 
@@ -40,10 +40,10 @@ in `content/series.json` (`drive_name`).
 | 03 | Episode 02 - 8 A's and a Zoo Trip.mp4 | out/w2w-ep02.mp4 |
 | 04 | Episode 03 - Seizure at the Wheel.mp4 | out/w2w-ep03.mp4 |
 | 05 | Episode 04 - Daddy, You Are Not Dying!.mp4 | out/w2w-ep04.mp4 |
-| 06 | Question Time/Question Time 01 - Episodes 1-3.mp4 | out/w2w-qt01.mp4 |
+| 06 | Question Time/01 - Question Time (Ep 1-3).mp4 | out/w2w-qt01.mp4 |
 | 07 | Episode 05 - Success Without Greed.mp4 | out/w2w-ep05.mp4 |
 | 08 | Episode 06 - Jerry's Stage Fright.mp4 | out/w2w-ep06.mp4 |
-| 09 | Question Time/Question Time 02 - Episodes 4-6.mp4 | out/w2w-qt02.mp4 |
+| 09 | Question Time/02 - Question Time (Ep 4-6).mp4 | out/w2w-qt02.mp4 |
 | 10 | Episode 07 - Failure Is Part of the Road.mp4 | out/w2w-ep07.mp4 |
 | 11 | Episode 08 - Ten Blocks, Ten Days.mp4 | out/w2w-ep08.mp4 |
 
