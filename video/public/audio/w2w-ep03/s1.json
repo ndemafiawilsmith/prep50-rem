@@ -1,54 +1,54 @@
 {
  "key": [
   "Wounds to Wings, episode three. Seizure at the wheel.",
-  "HxtSj8afoLyuiTlf3fcY"
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 4.319,
+ "duration": 4.56,
  "words": [
   {
    "word": "Wounds",
    "start": 0.0,
-   "end": 0.337
+   "end": 0.4
   },
   {
    "word": "to",
-   "start": 0.383,
-   "end": 0.476
+   "start": 0.48,
+   "end": 0.56
   },
   {
    "word": "Wings,",
-   "start": 0.557,
-   "end": 1.022
+   "start": 0.64,
+   "end": 1.28
   },
   {
    "word": "episode",
-   "start": 1.196,
-   "end": 1.73
+   "start": 1.44,
+   "end": 1.84
   },
   {
    "word": "three.",
-   "start": 1.776,
-   "end": 2.159
+   "start": 2.0,
+   "end": 2.88
   },
   {
    "word": "Seizure",
-   "start": 2.763,
-   "end": 3.146
+   "start": 2.96,
+   "end": 3.44
   },
   {
    "word": "at",
-   "start": 3.17,
-   "end": 3.239
+   "start": 3.6,
+   "end": 3.76
   },
   {
    "word": "the",
-   "start": 3.274,
-   "end": 3.344
+   "start": 3.84,
+   "end": 3.92
   },
   {
    "word": "wheel.",
-   "start": 3.402,
-   "end": 4.319
+   "start": 4.0,
+   "end": 4.56
   }
  ]
 }

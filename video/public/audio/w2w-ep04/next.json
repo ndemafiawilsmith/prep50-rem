@@ -1,74 +1,74 @@
 {
  "key": [
   "Next episode: before all this, Ahdeh and Jerry argue about money and success.",
-  "HxtSj8afoLyuiTlf3fcY"
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 5.851,
+ "duration": 6.8,
  "words": [
   {
    "word": "Next",
    "start": 0.0,
-   "end": 0.302
+   "end": 0.32
   },
   {
    "word": "episode:",
-   "start": 0.36,
-   "end": 1.045
+   "start": 0.4,
+   "end": 1.52
   },
   {
    "word": "before",
-   "start": 1.37,
-   "end": 1.707
+   "start": 1.72,
+   "end": 1.92
   },
   {
    "word": "all",
-   "start": 1.753,
-   "end": 1.916
+   "start": 2.0,
+   "end": 2.16
   },
   {
    "word": "this,",
-   "start": 1.974,
-   "end": 2.206
+   "start": 2.24,
+   "end": 2.96
   },
   {
    "word": "Ade",
-   "start": 2.287,
-   "end": 2.601
+   "start": 3.04,
+   "end": 3.36
   },
   {
    "word": "and",
-   "start": 2.624,
-   "end": 2.798
+   "start": 3.44,
+   "end": 3.6
   },
   {
    "word": "Jerry",
-   "start": 2.868,
-   "end": 3.17
+   "start": 3.84,
+   "end": 4.08
   },
   {
    "word": "argue",
-   "start": 3.239,
-   "end": 3.704
+   "start": 4.24,
+   "end": 4.48
   },
   {
    "word": "about",
-   "start": 4.029,
-   "end": 4.389
+   "start": 4.56,
+   "end": 4.88
   },
   {
    "word": "money",
-   "start": 4.458,
-   "end": 4.725
+   "start": 4.96,
+   "end": 5.28
   },
   {
    "word": "and",
-   "start": 4.76,
-   "end": 4.841
+   "start": 5.36,
+   "end": 5.52
   },
   {
    "word": "success.",
-   "start": 4.888,
-   "end": 5.851
+   "start": 6.12,
+   "end": 6.8
   }
  ]
 }

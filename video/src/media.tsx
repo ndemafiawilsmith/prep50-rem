@@ -10,12 +10,14 @@ const ICONS = icons as Record<string, {'3d': string}>;
 const MUSIC = musicLib as Record<string, {file: string}>;
 
 /* ---------- sound effects ---------- */
+const SFX_GAIN = 0.7; // keep effects under the voice
+
 export const Sfx: React.FC<{name: string; at?: number; volume?: number}> = ({name, at = 0, volume = 0.55}) => {
 	const entry = SFX[name];
 	if (!entry) return null;
 	return (
 		<Sequence from={Math.max(0, Math.round(at))} layout="none" name={`sfx ${name}`}>
-			<Audio src={staticFile(entry.file)} volume={volume} />
+			<Audio src={staticFile(entry.file)} volume={volume * SFX_GAIN} />
 		</Sequence>
 	);
 };
@@ -71,8 +73,8 @@ export const MusicBed: React.FC<{name?: string; scenes: Scene[]; sceneStarts: nu
 	if (!name || !MUSIC[name]) return null;
 	// frames where the narrator is speaking
 	const speech = scenes.map((s, i) => [sceneStarts[i], sceneStarts[i] + Math.ceil(s.duration * fps)] as const);
-	const LOUD = 0.32;
-	const DUCK = 0.1;
+	const LOUD = 0.2; // music between lines (~10 dB under the voice)
+	const DUCK = 0.07; // music while the voice speaks (~20 dB under)
 	const volume = (f: number) => {
 		const talking = speech.some(([a, b]) => f >= a - 4 && f <= b + 6);
 		const base = talking ? DUCK : LOUD;
@@ -123,7 +125,7 @@ export const SceneSfx: React.FC<{scene: Scene; durationInFrames: number; video: 
 					{[10, 18, 26, 34].map((at) => (
 						<Sfx key={at} name="pop" at={at} volume={0.3} />
 					))}
-					<Sfx name="countdown" at={durationInFrames - 6 - 3 * 30} volume={0.6} />
+					<Sfx name="countdown" at={durationInFrames - 6 - 3 * 30} volume={0.3} />
 				</>
 			) : null}
 			{v === 'quiz-a' || v === 'answer' || v === 'ep-quiz-a' || v === 'qt-a' ? (

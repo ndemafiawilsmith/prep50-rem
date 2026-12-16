@@ -1,109 +1,109 @@
 {
  "key": [
   "JAMB-style question. At the hospital, the person who performed cardiopulmonary resuscitation was... Uncle Deji, a doctor, a nurse, or Ahdeh?",
-  "HxtSj8afoLyuiTlf3fcY"
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 9.66,
+ "duration": 13.04,
  "words": [
   {
    "word": "JAMB-style",
    "start": 0.0,
-   "end": 0.58
+   "end": 1.28
   },
   {
    "word": "question.",
-   "start": 0.627,
-   "end": 1.196
+   "start": 1.36,
+   "end": 2.48
   },
   {
    "word": "At",
-   "start": 1.579,
-   "end": 1.741
+   "start": 2.56,
+   "end": 2.64
   },
   {
    "word": "the",
-   "start": 1.765,
-   "end": 1.834
+   "start": 2.68,
+   "end": 2.72
   },
   {
    "word": "hospital,",
-   "start": 1.904,
-   "end": 2.403
+   "start": 2.8,
+   "end": 3.76
   },
   {
    "word": "the",
-   "start": 2.426,
-   "end": 2.496
+   "start": 3.84,
+   "end": 3.92
   },
   {
    "word": "person",
-   "start": 2.543,
-   "end": 2.81
+   "start": 4.08,
+   "end": 4.24
   },
   {
    "word": "who",
-   "start": 2.844,
-   "end": 2.937
+   "start": 4.32,
+   "end": 4.4
   },
   {
    "word": "performed",
-   "start": 3.007,
-   "end": 3.379
+   "start": 4.48,
+   "end": 4.96
   },
   {
    "word": "cardiopulmonary",
-   "start": 3.425,
-   "end": 4.18
+   "start": 5.08,
+   "end": 5.92
   },
   {
    "word": "resuscitation",
-   "start": 4.261,
-   "end": 5.074
+   "start": 6.0,
+   "end": 7.04
   },
   {
    "word": "was...",
-   "start": 5.155,
-   "end": 5.55
+   "start": 7.12,
+   "end": 8.133
   },
   {
    "word": "Uncle",
-   "start": 5.875,
-   "end": 6.2
+   "start": 8.187,
+   "end": 8.32
   },
   {
    "word": "Deji,",
-   "start": 6.246,
-   "end": 6.722
+   "start": 8.4,
+   "end": 9.28
   },
   {
    "word": "a",
-   "start": 6.838,
-   "end": 6.92
+   "start": 9.36,
+   "end": 9.44
   },
   {
    "word": "doctor,",
-   "start": 7.001,
-   "end": 7.593
+   "start": 9.68,
+   "end": 10.4
   },
   {
    "word": "a",
-   "start": 7.918,
-   "end": 7.999
+   "start": 10.48,
+   "end": 10.56
   },
   {
    "word": "nurse,",
-   "start": 8.115,
-   "end": 8.475
+   "start": 10.64,
+   "end": 11.36
   },
   {
    "word": "or",
-   "start": 8.545,
-   "end": 8.673
+   "start": 11.44,
+   "end": 11.76
   },
   {
    "word": "Ade?",
-   "start": 8.766,
-   "end": 9.66
+   "start": 11.84,
+   "end": 13.04
   }
  ]
 }

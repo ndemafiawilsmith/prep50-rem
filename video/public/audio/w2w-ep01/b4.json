@@ -1,99 +1,99 @@
 {
  "key": [
   "The trip was supposed to celebrate Ahdeh. Instead, in his own words, it turned out making him fatherless.",
-  "HxtSj8afoLyuiTlf3fcY"
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 7.477,
+ "duration": 7.92,
  "words": [
   {
    "word": "The",
    "start": 0.0,
-   "end": 0.139
+   "end": 0.16
   },
   {
    "word": "trip",
-   "start": 0.197,
-   "end": 0.406
+   "start": 0.24,
+   "end": 0.48
   },
   {
    "word": "was",
-   "start": 0.464,
-   "end": 0.604
+   "start": 0.56,
+   "end": 0.64
   },
   {
    "word": "supposed",
-   "start": 0.65,
-   "end": 0.998
+   "start": 0.76,
+   "end": 1.12
   },
   {
    "word": "to",
-   "start": 1.022,
-   "end": 1.08
+   "start": 1.2,
+   "end": 1.28
   },
   {
    "word": "celebrate",
-   "start": 1.138,
-   "end": 1.73
+   "start": 1.44,
+   "end": 1.84
   },
   {
    "word": "Ade.",
-   "start": 1.811,
-   "end": 2.368
+   "start": 1.92,
+   "end": 2.92
   },
   {
    "word": "Instead,",
-   "start": 2.752,
-   "end": 3.297
+   "start": 2.96,
+   "end": 3.787
   },
   {
    "word": "in",
-   "start": 3.344,
-   "end": 3.448
+   "start": 3.813,
+   "end": 3.84
   },
   {
    "word": "his",
-   "start": 3.506,
-   "end": 3.622
+   "start": 3.92,
+   "end": 4.08
   },
   {
    "word": "own",
-   "start": 3.692,
-   "end": 3.889
+   "start": 4.16,
+   "end": 4.32
   },
   {
    "word": "words,",
-   "start": 3.947,
-   "end": 4.331
+   "start": 4.4,
+   "end": 5.16
   },
   {
    "word": "it",
-   "start": 4.772,
-   "end": 4.923
+   "start": 5.2,
+   "end": 5.36
   },
   {
    "word": "turned",
-   "start": 4.969,
-   "end": 5.271
+   "start": 5.48,
+   "end": 5.6
   },
   {
    "word": "out",
-   "start": 5.341,
-   "end": 5.503
+   "start": 5.68,
+   "end": 5.84
   },
   {
    "word": "making",
-   "start": 5.584,
-   "end": 5.851
+   "start": 6.0,
+   "end": 6.16
   },
   {
    "word": "him",
-   "start": 5.909,
-   "end": 6.002
+   "start": 6.24,
+   "end": 6.48
   },
   {
    "word": "fatherless.",
-   "start": 6.084,
-   "end": 7.477
+   "start": 6.68,
+   "end": 7.92
   }
  ]
 }

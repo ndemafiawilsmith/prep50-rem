@@ -1,44 +1,44 @@
 {
  "key": [
   "Next episode: Daddy, you are not dying!",
-  "HxtSj8afoLyuiTlf3fcY"
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 2.786,
+ "duration": 4.0,
  "words": [
   {
    "word": "Next",
    "start": 0.0,
-   "end": 0.313
+   "end": 0.24
   },
   {
    "word": "episode:",
-   "start": 0.36,
-   "end": 0.964
+   "start": 0.4,
+   "end": 1.44
   },
   {
    "word": "Daddy,",
-   "start": 1.289,
-   "end": 1.602
+   "start": 1.48,
+   "end": 2.08
   },
   {
    "word": "you",
-   "start": 1.625,
-   "end": 1.707
+   "start": 2.16,
+   "end": 2.24
   },
   {
    "word": "are",
-   "start": 1.753,
-   "end": 1.846
+   "start": 2.36,
+   "end": 2.48
   },
   {
    "word": "not",
-   "start": 1.881,
-   "end": 2.009
+   "start": 2.64,
+   "end": 2.8
   },
   {
    "word": "dying!",
-   "start": 2.055,
-   "end": 2.786
+   "start": 2.88,
+   "end": 4.0
   }
  ]
 }

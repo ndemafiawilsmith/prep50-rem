@@ -3,13 +3,16 @@
 Vertical 1080×1920 videos for TikTok, Reels and Shorts, in Prep50 brand colours, with word-by-word captions and an animated Prep50 logo at the end.
 
 ## Voice
-**Lumina** is a young Nigerian female voice from the ElevenLabs library (`voice_id` in `scripts/videos.json`).
-Other candidates are in your ElevenLabs account as "Prep50 …", with samples in `voice-samples/`. To switch voices, change `voice_id` and re-run `tts.py`.
+**Ify** (Clear, Confident, Expressive) is a young Nigerian female voice from the ElevenLabs library, on the `eleven_v4` model (`voice_id` and `model_id` in `scripts/videos.json`).
+Audition clips are in `voice-samples/audition-*.mp3`. To switch voices, change `voice_id` and re-run `tts.py`.
+
+**Mix:** every voice clip is levelled to -16 LUFS when it's generated. Music plays at 0.2 between lines and 0.07 under speech, about 20 dB below the voice (`MusicBed` in `src/media.tsx`). Sound effects are scaled by `SFX_GAIN` (0.7). The final file gets a two-pass linear loudness step to -14 LUFS, so this balance is kept.
 
 Pronunciation fixes live in `PRONOUNCE` in `scripts/tts.py`. The voice is fed the respelling, and captions still show the normal word:
 - Ade → "Ahdeh" (Yoruba: AH-deh)
 - UTME → "U. T. M. E." (letter by letter)
 - NDLEA → "N. D. L. E. A."
+- WAEC → "Wah-ek" (one word: wa-ek)
 
 ## Make videos
 1. **Story-time videos**: add an entry to `scripts/stories.json` (hook, 5 beats, quiz). Beat styles are `big`, `card`, `quote` and `stamp`.

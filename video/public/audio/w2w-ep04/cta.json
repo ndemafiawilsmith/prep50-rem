@@ -1,89 +1,89 @@
 {
  "key": [
   "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
-  "HxtSj8afoLyuiTlf3fcY"
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 5.573,
+ "duration": 6.4,
  "words": [
   {
    "word": "Follow",
    "start": 0.0,
-   "end": 0.337
+   "end": 0.24
   },
   {
    "word": "for",
-   "start": 0.395,
-   "end": 0.488
+   "start": 0.4,
+   "end": 0.48
   },
   {
    "word": "the",
-   "start": 0.534,
-   "end": 0.604
+   "start": 0.56,
+   "end": 0.64
   },
   {
    "word": "next",
-   "start": 0.662,
-   "end": 0.871
+   "start": 0.72,
+   "end": 0.96
   },
   {
    "word": "episode.",
-   "start": 0.917,
-   "end": 1.521
+   "start": 1.04,
+   "end": 2.213
   },
   {
    "word": "And",
-   "start": 1.765,
-   "end": 1.927
+   "start": 2.267,
+   "end": 2.32
   },
   {
    "word": "practise",
-   "start": 1.985,
-   "end": 2.473
+   "start": 2.4,
+   "end": 2.96
   },
   {
    "word": "every",
-   "start": 2.519,
-   "end": 2.798
+   "start": 3.12,
+   "end": 3.44
   },
   {
    "word": "Wounds",
-   "start": 2.844,
-   "end": 3.088
+   "start": 3.52,
+   "end": 3.76
   },
   {
    "word": "to",
-   "start": 3.123,
-   "end": 3.216
+   "start": 3.8,
+   "end": 3.84
   },
   {
    "word": "Wings",
-   "start": 3.297,
-   "end": 3.553
+   "start": 3.92,
+   "end": 4.16
   },
   {
    "word": "question",
-   "start": 3.599,
-   "end": 3.971
+   "start": 4.24,
+   "end": 4.72
   },
   {
    "word": "on",
-   "start": 4.063,
-   "end": 4.168
+   "start": 4.8,
+   "end": 4.88
   },
   {
    "word": "the",
-   "start": 4.214,
-   "end": 4.284
+   "start": 4.96,
+   "end": 5.04
   },
   {
    "word": "Prep50",
-   "start": 4.354,
-   "end": 4.957
+   "start": 5.12,
+   "end": 5.68
   },
   {
    "word": "app.",
-   "start": 5.074,
-   "end": 5.573
+   "start": 5.84,
+   "end": 6.4
   }
  ]
 }

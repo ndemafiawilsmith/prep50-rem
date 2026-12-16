@@ -1,154 +1,154 @@
 {
  "key": [
   "Ahdeh shouted, 'Daddy, you are not dying!' His father stared at him. He wanted to say something, but he could not utter a word. Tears rolled down his eyes.",
-  "HxtSj8afoLyuiTlf3fcY"
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 10.124,
+ "duration": 12.72,
  "words": [
   {
    "word": "Ade",
    "start": 0.0,
-   "end": 0.372
+   "end": 0.32
   },
   {
    "word": "shouted,",
-   "start": 0.395,
-   "end": 1.022
+   "start": 0.4,
+   "end": 1.28
   },
   {
    "word": "'Daddy,",
-   "start": 1.103,
-   "end": 1.579
+   "start": 1.36,
+   "end": 2.0
   },
   {
    "word": "you",
-   "start": 1.614,
-   "end": 1.695
+   "start": 2.08,
+   "end": 2.16
   },
   {
    "word": "are",
-   "start": 1.741,
-   "end": 1.834
+   "start": 2.28,
+   "end": 2.4
   },
   {
    "word": "not",
-   "start": 1.869,
-   "end": 1.985
+   "start": 2.56,
+   "end": 2.72
   },
   {
    "word": "dying!'",
-   "start": 2.043,
-   "end": 2.705
+   "start": 2.8,
+   "end": 3.92
   },
   {
    "word": "His",
-   "start": 3.03,
-   "end": 3.204
+   "start": 4.04,
+   "end": 4.16
   },
   {
    "word": "father",
-   "start": 3.262,
-   "end": 3.495
+   "start": 4.36,
+   "end": 4.56
   },
   {
    "word": "stared",
-   "start": 3.541,
-   "end": 3.82
+   "start": 4.64,
+   "end": 4.96
   },
   {
    "word": "at",
-   "start": 3.866,
-   "end": 3.959
+   "start": 5.04,
+   "end": 5.12
   },
   {
    "word": "him.",
-   "start": 4.04,
-   "end": 4.331
+   "start": 5.48,
+   "end": 5.88
   },
   {
    "word": "He",
-   "start": 4.714,
-   "end": 4.83
+   "start": 5.92,
+   "end": 6.08
   },
   {
    "word": "wanted",
-   "start": 4.888,
-   "end": 5.166
+   "start": 6.24,
+   "end": 6.4
   },
   {
    "word": "to",
-   "start": 5.213,
-   "end": 5.271
+   "start": 6.48,
+   "end": 6.56
   },
   {
    "word": "say",
-   "start": 5.352,
-   "end": 5.515
+   "start": 6.64,
+   "end": 6.88
   },
   {
    "word": "something,",
-   "start": 5.573,
-   "end": 5.956
+   "start": 7.32,
+   "end": 7.787
   },
   {
    "word": "but",
-   "start": 5.979,
-   "end": 6.107
+   "start": 7.813,
+   "end": 7.84
   },
   {
    "word": "he",
-   "start": 6.153,
-   "end": 6.211
+   "start": 7.92,
+   "end": 8.0
   },
   {
    "word": "could",
-   "start": 6.281,
-   "end": 6.467
+   "start": 8.08,
+   "end": 8.32
   },
   {
    "word": "not",
-   "start": 6.513,
-   "end": 6.641
+   "start": 8.48,
+   "end": 8.64
   },
   {
    "word": "utter",
-   "start": 6.699,
-   "end": 6.989
+   "start": 8.72,
+   "end": 8.96
   },
   {
    "word": "a",
-   "start": 7.059,
-   "end": 7.094
+   "start": 9.04,
+   "end": 9.12
   },
   {
    "word": "word.",
-   "start": 7.152,
-   "end": 7.593
+   "start": 9.6,
+   "end": 10.12
   },
   {
    "word": "Tears",
-   "start": 8.104,
-   "end": 8.417
+   "start": 10.16,
+   "end": 10.64
   },
   {
    "word": "rolled",
-   "start": 8.487,
-   "end": 8.707
+   "start": 10.72,
+   "end": 11.04
   },
   {
    "word": "down",
-   "start": 8.742,
-   "end": 8.905
+   "start": 11.12,
+   "end": 11.36
   },
   {
    "word": "his",
-   "start": 8.951,
-   "end": 9.056
+   "start": 11.48,
+   "end": 11.6
   },
   {
    "word": "eyes.",
-   "start": 9.137,
-   "end": 10.124
+   "start": 11.68,
+   "end": 12.72
   }
  ]
 }

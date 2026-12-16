@@ -9,6 +9,7 @@ The ElevenLabs key is injected by the network proxy; no key is stored in this re
 
 Usage: python3 scripts/tts.py [video-id ...]
 """
+import subprocess
 import base64, json, os, re, sys, urllib.request
 
 here = os.path.dirname(os.path.abspath(__file__))
@@ -21,7 +22,7 @@ PRONOUNCE = {
     'Ade': 'Ahdeh',          # Yoruba name: AH-deh, not "aid"
     'UTME': 'U. T. M. E.',   # spelled out letter by letter
     'NDLEA': 'N. D. L. E. A.',
-    'WAEC': 'Way-ek',        # said as one word (way-ek), not letters
+    'WAEC': 'Wah-ek',        # said as one word: wa-ek, not letters
 }
 
 CTA = "Get twenty-five practice questions for every chapter on the Prep50 app. Prep50. Leading you through!"
@@ -181,6 +182,11 @@ def build(vid, scenes, voice):
             r = tts(say, spoken(scenes[i - 1]['text']) if i else None,
                     spoken(scenes[i + 1]['text']) if i + 1 < len(scenes) else None, voice)
             open(mp3, 'wb').write(base64.b64decode(r['audio_base64']))
+            # level every voice clip to -16 LUFS so the voice always sits well above music and SFX
+            tmp = mp3 + '.tmp.mp3'
+            subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', mp3, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11',
+                            '-ar', '44100', '-b:a', '192k', tmp], check=True)
+            os.replace(tmp, mp3)
             a = r['alignment']
             words, cur = [], None
             for ch, st, en in zip(a['characters'], a['character_start_times_seconds'], a['character_end_times_seconds']):

@@ -1,59 +1,59 @@
 {
  "key": [
   "Wounds to Wings, episode four. Daddy, you are not dying!",
-  "HxtSj8afoLyuiTlf3fcY"
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 4.226,
+ "duration": 5.28,
  "words": [
   {
    "word": "Wounds",
    "start": 0.0,
-   "end": 0.313
+   "end": 0.4
   },
   {
    "word": "to",
-   "start": 0.36,
-   "end": 0.476
+   "start": 0.48,
+   "end": 0.56
   },
   {
    "word": "Wings,",
-   "start": 0.557,
-   "end": 0.975
+   "start": 0.64,
+   "end": 1.44
   },
   {
    "word": "episode",
-   "start": 1.068,
-   "end": 1.66
+   "start": 1.52,
+   "end": 1.92
   },
   {
    "word": "four.",
-   "start": 1.73,
-   "end": 2.148
+   "start": 2.08,
+   "end": 2.48
   },
   {
    "word": "Daddy,",
-   "start": 2.473,
-   "end": 2.798
+   "start": 3.04,
+   "end": 3.68
   },
   {
    "word": "you",
-   "start": 2.821,
-   "end": 2.926
+   "start": 3.76,
+   "end": 3.84
   },
   {
    "word": "are",
-   "start": 2.972,
-   "end": 3.077
+   "start": 3.96,
+   "end": 4.08
   },
   {
    "word": "not",
-   "start": 3.123,
-   "end": 3.262
+   "start": 4.16,
+   "end": 4.4
   },
   {
    "word": "dying!",
-   "start": 3.332,
-   "end": 4.226
+   "start": 4.48,
+   "end": 5.28
   }
  ]
 }

@@ -1,129 +1,129 @@
 {
  "key": [
-  "Before the hospital, there was good news. Ahdeh passed his Way-ek with eight A's out of nine subjects. The last one was a B.",
-  "HxtSj8afoLyuiTlf3fcY"
+  "Before the hospital, there was good news. Ahdeh passed his Wah-ek with eight A's out of nine subjects. The last one was a B.",
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 8.266,
+ "duration": 9.44,
  "words": [
   {
    "word": "Before",
    "start": 0.0,
-   "end": 0.36
+   "end": 0.32
   },
   {
    "word": "the",
-   "start": 0.395,
-   "end": 0.464
+   "start": 0.4,
+   "end": 0.48
   },
   {
    "word": "hospital,",
-   "start": 0.534,
-   "end": 1.022
+   "start": 0.76,
+   "end": 1.36
   },
   {
    "word": "there",
-   "start": 1.057,
-   "end": 1.196
+   "start": 1.44,
+   "end": 1.52
   },
   {
    "word": "was",
-   "start": 1.231,
-   "end": 1.347
+   "start": 1.64,
+   "end": 1.76
   },
   {
    "word": "good",
-   "start": 1.405,
-   "end": 1.602
+   "start": 1.88,
+   "end": 2.0
   },
   {
    "word": "news.",
-   "start": 1.66,
-   "end": 2.09
+   "start": 2.24,
+   "end": 3.04
   },
   {
    "word": "Ade",
-   "start": 2.415,
-   "end": 2.81
+   "start": 3.16,
+   "end": 3.44
   },
   {
    "word": "passed",
-   "start": 2.879,
-   "end": 3.158
+   "start": 3.52,
+   "end": 3.84
   },
   {
    "word": "his",
-   "start": 3.204,
-   "end": 3.32
+   "start": 3.92,
+   "end": 4.0
   },
   {
    "word": "WAEC",
-   "start": 3.39,
-   "end": 3.843
+   "start": 4.08,
+   "end": 4.48
   },
   {
    "word": "with",
-   "start": 3.913,
-   "end": 4.063
+   "start": 4.56,
+   "end": 4.88
   },
   {
    "word": "eight",
-   "start": 4.145,
-   "end": 4.4
+   "start": 4.96,
+   "end": 5.2
   },
   {
    "word": "A's",
-   "start": 4.493,
-   "end": 4.737
+   "start": 5.28,
+   "end": 5.6
   },
   {
    "word": "out",
-   "start": 4.818,
-   "end": 5.016
+   "start": 5.68,
+   "end": 5.76
   },
   {
    "word": "of",
-   "start": 5.085,
-   "end": 5.19
+   "start": 5.84,
+   "end": 6.08
   },
   {
    "word": "nine",
-   "start": 5.283,
-   "end": 5.48
+   "start": 6.24,
+   "end": 6.4
   },
   {
    "word": "subjects.",
-   "start": 5.515,
-   "end": 6.118
+   "start": 6.48,
+   "end": 7.573
   },
   {
    "word": "The",
-   "start": 6.56,
-   "end": 6.687
+   "start": 7.627,
+   "end": 7.68
   },
   {
    "word": "last",
-   "start": 6.745,
-   "end": 6.954
+   "start": 7.8,
+   "end": 7.92
   },
   {
    "word": "one",
-   "start": 7.024,
-   "end": 7.175
+   "start": 8.0,
+   "end": 8.16
   },
   {
    "word": "was",
-   "start": 7.21,
-   "end": 7.326
+   "start": 8.24,
+   "end": 8.32
   },
   {
    "word": "a",
-   "start": 7.396,
-   "end": 7.419
+   "start": 8.36,
+   "end": 8.4
   },
   {
    "word": "B.",
-   "start": 7.5,
-   "end": 8.266
+   "start": 8.48,
+   "end": 9.44
   }
  ]
 }

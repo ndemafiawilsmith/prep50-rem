@@ -1,119 +1,119 @@
 {
  "key": [
   "JAMB-style question. The person who grabbed the steering wheel and parked the car was... a doctor, Uncle Deji, Ahdeh, or a nurse?",
-  "HxtSj8afoLyuiTlf3fcY"
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 9.242,
+ "duration": 10.32,
  "words": [
   {
    "word": "JAMB-style",
    "start": 0.0,
-   "end": 0.627
+   "end": 0.64
   },
   {
    "word": "question.",
-   "start": 0.65,
-   "end": 1.265
+   "start": 0.72,
+   "end": 1.84
   },
   {
    "word": "The",
-   "start": 1.649,
-   "end": 1.753
+   "start": 1.92,
+   "end": 2.0
   },
   {
    "word": "person",
-   "start": 1.811,
-   "end": 2.078
+   "start": 2.16,
+   "end": 2.32
   },
   {
    "word": "who",
-   "start": 2.113,
-   "end": 2.206
+   "start": 2.4,
+   "end": 2.56
   },
   {
    "word": "grabbed",
-   "start": 2.264,
-   "end": 2.554
+   "start": 2.68,
+   "end": 2.84
   },
   {
    "word": "the",
-   "start": 2.577,
-   "end": 2.647
+   "start": 2.88,
+   "end": 2.96
   },
   {
    "word": "steering",
-   "start": 2.682,
-   "end": 3.007
+   "start": 3.04,
+   "end": 3.36
   },
   {
    "word": "wheel",
-   "start": 3.065,
-   "end": 3.228
+   "start": 3.44,
+   "end": 3.76
   },
   {
    "word": "and",
-   "start": 3.286,
-   "end": 3.355
+   "start": 3.84,
+   "end": 3.92
   },
   {
    "word": "parked",
-   "start": 3.413,
-   "end": 3.68
+   "start": 4.0,
+   "end": 4.24
   },
   {
    "word": "the",
-   "start": 3.704,
-   "end": 3.773
+   "start": 4.32,
+   "end": 4.4
   },
   {
    "word": "car",
-   "start": 3.831,
-   "end": 4.087
+   "start": 4.6,
+   "end": 4.8
   },
   {
    "word": "was...",
-   "start": 4.168,
-   "end": 4.667
+   "start": 5.32,
+   "end": 5.893
   },
   {
    "word": "a",
-   "start": 5.05,
-   "end": 5.132
+   "start": 5.947,
+   "end": 6.0
   },
   {
    "word": "doctor,",
-   "start": 5.224,
-   "end": 5.84
+   "start": 6.2,
+   "end": 6.88
   },
   {
    "word": "Uncle",
-   "start": 6.014,
-   "end": 6.304
+   "start": 7.0,
+   "end": 7.2
   },
   {
    "word": "Deji,",
-   "start": 6.362,
-   "end": 6.92
+   "start": 7.28,
+   "end": 8.08
   },
   {
    "word": "Ade,",
-   "start": 7.198,
-   "end": 7.86
+   "start": 8.16,
+   "end": 8.92
   },
   {
    "word": "or",
-   "start": 8.104,
-   "end": 8.266
+   "start": 8.96,
+   "end": 9.04
   },
   {
    "word": "a",
-   "start": 8.313,
-   "end": 8.336
+   "start": 9.12,
+   "end": 9.2
   },
   {
    "word": "nurse?",
-   "start": 8.406,
-   "end": 9.242
+   "start": 9.24,
+   "end": 10.32
   }
  ]
 }

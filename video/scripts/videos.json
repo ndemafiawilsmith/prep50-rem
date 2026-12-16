@@ -1,7 +1,7 @@
 {
- "voice_id": "HxtSj8afoLyuiTlf3fcY",
- "voice_name": "Lumina (young Nigerian female, ElevenLabs library)",
- "model_id": "eleven_multilingual_v2",
+ "voice_id": "b8XX4QShLFkd3yZQlz8T",
+ "voice_name": "Ify - Clear, Confident, Expressive (young Nigerian female)",
+ "model_id": "eleven_v4",
  "videos": {
   "novel-switch": [
    {

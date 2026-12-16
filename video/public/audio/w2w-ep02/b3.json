@@ -1,154 +1,154 @@
 {
  "key": [
   "That Monday, Dad was driving, Uncle Deji sat beside him, and the road stretched before them, serenaded with the drone of the engine. JAMB loves that line. It's personification.",
-  "HxtSj8afoLyuiTlf3fcY"
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 12.632,
+ "duration": 12.8,
  "words": [
   {
    "word": "That",
    "start": 0.0,
-   "end": 0.255
+   "end": 0.24
   },
   {
    "word": "Monday,",
-   "start": 0.325,
-   "end": 0.662
+   "start": 0.32,
+   "end": 1.067
   },
   {
    "word": "Dad",
-   "start": 0.708,
-   "end": 0.917
+   "start": 1.093,
+   "end": 1.28
   },
   {
    "word": "was",
-   "start": 0.964,
-   "end": 1.091
+   "start": 1.36,
+   "end": 1.52
   },
   {
    "word": "driving,",
-   "start": 1.149,
-   "end": 1.753
+   "start": 1.6,
+   "end": 2.44
   },
   {
    "word": "Uncle",
-   "start": 2.078,
-   "end": 2.403
+   "start": 2.48,
+   "end": 2.72
   },
   {
    "word": "Deji",
-   "start": 2.461,
-   "end": 2.786
+   "start": 2.8,
+   "end": 3.12
   },
   {
    "word": "sat",
-   "start": 2.833,
-   "end": 3.03
+   "start": 3.24,
+   "end": 3.36
   },
   {
    "word": "beside",
-   "start": 3.088,
-   "end": 3.495
+   "start": 3.48,
+   "end": 3.76
   },
   {
    "word": "him,",
-   "start": 3.541,
-   "end": 3.843
+   "start": 3.84,
+   "end": 4.373
   },
   {
    "word": "and",
-   "start": 4.284,
-   "end": 4.435
+   "start": 4.427,
+   "end": 4.48
   },
   {
    "word": "the",
-   "start": 4.481,
-   "end": 4.563
+   "start": 4.56,
+   "end": 4.64
   },
   {
    "word": "road",
-   "start": 4.644,
-   "end": 4.853
+   "start": 4.84,
+   "end": 5.04
   },
   {
    "word": "stretched",
-   "start": 4.899,
-   "end": 5.248
+   "start": 5.2,
+   "end": 5.6
   },
   {
    "word": "before",
-   "start": 5.294,
-   "end": 5.584
+   "start": 5.8,
+   "end": 6.0
   },
   {
    "word": "them,",
-   "start": 5.631,
-   "end": 5.991
+   "start": 6.08,
+   "end": 6.52
   },
   {
    "word": "serenaded",
-   "start": 6.316,
-   "end": 6.954
+   "start": 6.56,
+   "end": 7.2
   },
   {
    "word": "with",
-   "start": 7.012,
-   "end": 7.175
+   "start": 7.28,
+   "end": 7.36
   },
   {
    "word": "the",
-   "start": 7.21,
-   "end": 7.279
+   "start": 7.44,
+   "end": 7.52
   },
   {
    "word": "drone",
-   "start": 7.338,
-   "end": 7.674
+   "start": 7.6,
+   "end": 7.84
   },
   {
    "word": "of",
-   "start": 7.721,
-   "end": 7.802
+   "start": 7.92,
+   "end": 8.0
   },
   {
    "word": "the",
-   "start": 7.86,
-   "end": 7.93
+   "start": 8.08,
+   "end": 8.16
   },
   {
    "word": "engine.",
-   "start": 8.011,
-   "end": 8.638
+   "start": 8.72,
+   "end": 9.32
   },
   {
    "word": "JAMB",
-   "start": 9.149,
-   "end": 9.485
+   "start": 9.36,
+   "end": 9.76
   },
   {
    "word": "loves",
-   "start": 9.578,
-   "end": 9.892
+   "start": 9.84,
+   "end": 10.16
   },
   {
    "word": "that",
-   "start": 9.938,
-   "end": 10.089
+   "start": 10.24,
+   "end": 10.4
   },
   {
    "word": "line.",
-   "start": 10.17,
-   "end": 10.6
+   "start": 10.48,
+   "end": 11.147
   },
   {
    "word": "It's",
-   "start": 10.983,
-   "end": 11.169
+   "start": 11.173,
+   "end": 11.28
   },
   {
    "word": "personification.",
-   "start": 11.215,
-   "end": 12.632
+   "start": 11.44,
+   "end": 12.8
   }
  ]
 }

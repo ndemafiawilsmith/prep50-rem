@@ -1,64 +1,64 @@
 {
  "key": [
-  "Question two. How many A's did Ahdeh get in his Way-ek?",
-  "HxtSj8afoLyuiTlf3fcY"
+  "Question two. How many A's did Ahdeh get in his Wah-ek?",
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 4.551,
+ "duration": 4.8,
  "words": [
   {
    "word": "Question",
    "start": 0.0,
-   "end": 0.464
+   "end": 0.32
   },
   {
    "word": "two.",
-   "start": 0.534,
-   "end": 0.917
+   "start": 0.56,
+   "end": 1.52
   },
   {
    "word": "How",
-   "start": 1.358,
-   "end": 1.521
+   "start": 1.6,
+   "end": 1.68
   },
   {
    "word": "many",
-   "start": 1.567,
-   "end": 1.765
+   "start": 1.76,
+   "end": 2.08
   },
   {
    "word": "A's",
-   "start": 1.834,
-   "end": 2.009
+   "start": 2.24,
+   "end": 2.48
   },
   {
    "word": "did",
-   "start": 2.055,
-   "end": 2.183
+   "start": 2.6,
+   "end": 2.72
   },
   {
    "word": "Ade",
-   "start": 2.252,
-   "end": 2.485
+   "start": 2.8,
+   "end": 3.04
   },
   {
    "word": "get",
-   "start": 2.543,
-   "end": 2.717
+   "start": 3.16,
+   "end": 3.28
   },
   {
    "word": "in",
-   "start": 2.786,
-   "end": 2.844
+   "start": 3.36,
+   "end": 3.44
   },
   {
    "word": "his",
-   "start": 2.902,
-   "end": 3.019
+   "start": 3.52,
+   "end": 3.6
   },
   {
    "word": "WAEC?",
-   "start": 3.1,
-   "end": 4.551
+   "start": 3.68,
+   "end": 4.8
   }
  ]
 }

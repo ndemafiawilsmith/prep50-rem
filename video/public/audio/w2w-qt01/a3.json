@@ -1,89 +1,89 @@
 {
  "key": [
   "A! Personification. A road can't be serenaded. Giving a human action to a thing is personification.",
-  "HxtSj8afoLyuiTlf3fcY"
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 8.591,
+ "duration": 9.2,
  "words": [
   {
    "word": "A!",
    "start": 0.0,
-   "end": 0.372
+   "end": 0.8
   },
   {
    "word": "Personification.",
-   "start": 0.755,
-   "end": 1.881
+   "start": 0.96,
+   "end": 2.56
   },
   {
    "word": "A",
-   "start": 2.322,
-   "end": 2.438
+   "start": 2.64,
+   "end": 2.72
   },
   {
    "word": "road",
-   "start": 2.496,
-   "end": 2.694
+   "start": 2.88,
+   "end": 3.04
   },
   {
    "word": "can't",
-   "start": 2.775,
-   "end": 2.984
+   "start": 3.12,
+   "end": 3.44
   },
   {
    "word": "be",
-   "start": 3.019,
-   "end": 3.1
+   "start": 3.52,
+   "end": 3.6
   },
   {
    "word": "serenaded.",
-   "start": 3.158,
-   "end": 3.959
+   "start": 3.72,
+   "end": 4.88
   },
   {
    "word": "Giving",
-   "start": 4.4,
-   "end": 4.714
+   "start": 5.0,
+   "end": 5.12
   },
   {
    "word": "a",
-   "start": 4.76,
-   "end": 4.795
+   "start": 5.2,
+   "end": 5.28
   },
   {
    "word": "human",
-   "start": 4.853,
-   "end": 5.166
+   "start": 5.36,
+   "end": 5.68
   },
   {
    "word": "action",
-   "start": 5.236,
-   "end": 5.55
+   "start": 5.76,
+   "end": 6.08
   },
   {
    "word": "to",
-   "start": 5.608,
-   "end": 5.689
+   "start": 6.16,
+   "end": 6.24
   },
   {
    "word": "a",
-   "start": 5.805,
-   "end": 5.84
+   "start": 6.32,
+   "end": 6.4
   },
   {
    "word": "thing",
-   "start": 5.933,
-   "end": 6.235
+   "start": 6.48,
+   "end": 6.96
   },
   {
    "word": "is",
-   "start": 6.838,
-   "end": 7.036
+   "start": 7.04,
+   "end": 7.12
   },
   {
    "word": "personification.",
-   "start": 7.117,
-   "end": 8.591
+   "start": 7.2,
+   "end": 9.2
   }
  ]
 }

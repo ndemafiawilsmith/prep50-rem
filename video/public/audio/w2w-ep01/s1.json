@@ -1,79 +1,79 @@
 {
  "key": [
   "Wounds to Wings, episode one. JAMB's new novel, scene by scene. He's choking, please!",
-  "HxtSj8afoLyuiTlf3fcY"
+  "b8XX4QShLFkd3yZQlz8T"
  ],
- "duration": 5.387,
+ "duration": 7.92,
  "words": [
   {
    "word": "Wounds",
    "start": 0.0,
-   "end": 0.244
+   "end": 0.4
   },
   {
    "word": "to",
-   "start": 0.29,
-   "end": 0.372
+   "start": 0.48,
+   "end": 0.56
   },
   {
    "word": "Wings,",
-   "start": 0.453,
-   "end": 0.743
+   "start": 0.64,
+   "end": 1.28
   },
   {
    "word": "episode",
-   "start": 0.778,
-   "end": 1.254
+   "start": 1.44,
+   "end": 1.92
   },
   {
    "word": "one.",
-   "start": 1.312,
-   "end": 1.614
+   "start": 2.0,
+   "end": 2.64
   },
   {
    "word": "JAMB's",
-   "start": 1.939,
-   "end": 2.206
+   "start": 2.96,
+   "end": 3.36
   },
   {
    "word": "new",
-   "start": 2.264,
-   "end": 2.392
+   "start": 3.44,
+   "end": 3.6
   },
   {
    "word": "novel,",
-   "start": 2.438,
-   "end": 2.775
+   "start": 3.68,
+   "end": 4.08
   },
   {
    "word": "scene",
-   "start": 2.81,
-   "end": 3.065
+   "start": 4.48,
+   "end": 4.8
   },
   {
    "word": "by",
-   "start": 3.111,
-   "end": 3.216
+   "start": 4.88,
+   "end": 5.04
   },
   {
    "word": "scene.",
-   "start": 3.286,
-   "end": 3.634
+   "start": 5.12,
+   "end": 5.8
   },
   {
    "word": "He's",
-   "start": 3.913,
-   "end": 4.098
+   "start": 6.08,
+   "end": 6.24
   },
   {
    "word": "choking,",
-   "start": 4.145,
-   "end": 4.598
+   "start": 6.4,
+   "end": 7.04
   },
   {
    "word": "please!",
-   "start": 4.621,
-   "end": 5.387
+   "start": 7.36,
+   "end": 7.92
   }
  ]
 }
