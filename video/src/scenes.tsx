@@ -727,13 +727,13 @@ export const SCENES: Record<string, React.FC<SceneProps>> = {
 	'ep-quiz-q': ({durationInFrames, scene}) => (
 		<>
 			<QuizCard quiz={scene.quiz!} reveal={false} countdownFrom={durationInFrames - 6} />
-			<InAppBanner />
+			{scene.inApp === false ? null : <InAppBanner />}
 		</>
 	),
 	'ep-quiz-a': ({scene}) => (
 		<>
 			<QuizCard quiz={scene.quiz!} reveal />
-			<InAppBanner />
+			{scene.inApp === false ? null : <InAppBanner />}
 		</>
 	),
 	cta: ({video, scene}) =>

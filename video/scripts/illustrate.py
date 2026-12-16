@@ -72,7 +72,10 @@ def jobs_episodes(ids):
             if 'reuse' in im: continue
             cast = im.get('cast', [])
             refs = tuple(os.path.join(ILL, 'characters', f'{c}.png') for c in cast)
-            who = ' '.join(f"Reference image {i+1} shows {C['characters'][c].split(',')[0]}; keep the same face, hair, build and outfit." for i, c in enumerate(cast))
+            outfits = im.get('outfits', {})
+            who = ' '.join(f"Reference image {i+1} shows {C['characters'][c].split(',')[0]}; "
+                           + (f"keep the same face, hair and build, but here wears {outfits[c]}." if c in outfits else "keep the same face, hair, build and outfit.")
+                           for i, c in enumerate(cast))
             prompt = f"{C['style']} Vertical 2:3 scene illustration for a story video. {who} Scene: {im['prompt']} Leave the lower third slightly darker and uncluttered for captions."
             yield (os.path.join(ILL, e['id'], f"{b['id']}.jpg"), prompt, refs)
 

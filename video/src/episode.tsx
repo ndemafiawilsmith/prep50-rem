@@ -177,7 +177,7 @@ export const EpNext: React.FC<{scene: Scene; durationInFrames: number}> = ({scen
 			</Pop>
 			<Pop delay={6}>
 				<div style={{fontFamily, fontWeight: 900, fontSize: 150, color: C.yellow, textShadow: '0 10px 40px rgba(0,0,0,0.6)'}}>
-					EP {(scene.episode ?? 0) + 1}
+					{scene.line1 ?? `EP ${(scene.episode ?? 0) + 1}`}
 				</div>
 			</Pop>
 			<Pop delay={12}>

@@ -46,6 +46,52 @@
      "why": "He drove 'at an insane speed to the nearest hospital'."
     }
    ]
+  },
+  {
+   "id": "w2w-qt02",
+   "number": 2,
+   "episodes": [
+    4,
+    5,
+    6
+   ],
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "music": "hype-afrobeats",
+   "questions": [
+    {
+     "id": "W2W-01-06",
+     "from": 4,
+     "spoken": "When they arrived at the hospital, the nurses rushed out with...?",
+     "why": "One nurse was 'wheeling a stretcher to place him on'."
+    },
+    {
+     "id": "W2W-01-FS03",
+     "from": 4,
+     "question": "\"Is he dying? If yes, why can't I share my breath with him and restore his life?\" The figure of speech here is ...",
+     "spoken": "Is he dying? If yes, why can't I share my breath with him? What figure of speech is that?",
+     "why": "A question asked for effect, not for an answer = rhetorical question.",
+     "whySpoken": "It's a question asked for effect, not for an answer. That's a rhetorical question."
+    },
+    {
+     "id": "W2W-01-08",
+     "from": 5,
+     "spoken": "Who said, 'You have a point sha'?",
+     "why": "Jerry said it after Ade's argument about success and greed."
+    },
+    {
+     "id": "W2W-01-11",
+     "from": 6,
+     "spoken": "Jerry visited Ade to discuss...?",
+     "why": "'It's about the competition. The talent hunt.'"
+    },
+    {
+     "id": "W2W-01-13",
+     "from": 6,
+     "spoken": "Ade's father joined the conversation because...?",
+     "why": "'The door was just partially closed so your voices echoed through.'"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,85 @@
+{
+ "key": [
+  "JAMB-style question. In the context of the novel, 'avariciously' means... carelessly, happily, kindly, or greedily?",
+  "b8XX4QShLFkd3yZQlz8T",
+  1.1
+ ],
+ "duration": 10.327272727272726,
+ "words": [
+  {
+   "word": "JAMB-style",
+   "start": 0.0,
+   "end": 1.0909090909090908
+  },
+  {
+   "word": "question.",
+   "start": 1.1636363636363636,
+   "end": 2.1818181818181817
+  },
+  {
+   "word": "In",
+   "start": 2.218181818181818,
+   "end": 2.2545454545454544
+  },
+  {
+   "word": "the",
+   "start": 2.327272727272727,
+   "end": 2.4
+  },
+  {
+   "word": "context",
+   "start": 2.6181818181818177,
+   "end": 2.8363636363636364
+  },
+  {
+   "word": "of",
+   "start": 2.8727272727272726,
+   "end": 2.909090909090909
+  },
+  {
+   "word": "the",
+   "start": 2.9818181818181815,
+   "end": 3.0545454545454542
+  },
+  {
+   "word": "novel,",
+   "start": 3.127272727272727,
+   "end": 3.8545454545454545
+  },
+  {
+   "word": "'avariciously'",
+   "start": 3.9518181818181817,
+   "end": 4.727272727272727
+  },
+  {
+   "word": "means...",
+   "start": 4.9818181818181815,
+   "end": 5.818181818181818
+  },
+  {
+   "word": "carelessly,",
+   "start": 5.927272727272727,
+   "end": 6.909090909090908
+  },
+  {
+   "word": "happily,",
+   "start": 6.945454545454544,
+   "end": 7.927272727272727
+  },
+  {
+   "word": "kindly,",
+   "start": 8.0,
+   "end": 8.872727272727271
+  },
+  {
+   "word": "or",
+   "start": 8.945454545454545,
+   "end": 9.018181818181818
+  },
+  {
+   "word": "greedily?",
+   "start": 9.09090909090909,
+   "end": 10.327272727272726
+  }
+ ]
+}

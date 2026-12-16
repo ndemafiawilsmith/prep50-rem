@@ -296,6 +296,300 @@
     "title": "Success Without Greed",
     "text": "Next episode: before all this, Ade and Jerry argue about money and success."
    }
+  },
+  {
+   "id": "w2w-ep05",
+   "episode": 5,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "Success Without Greed",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode five. Success without greed.",
+   "previously": {
+    "text": "Previously: Ade's father was rushed into the hospital, and the nurses fought to save him.",
+    "image": "w2w-ep04/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Flashback · Jerry: money is the biggest achievement",
+     "style": "card",
+     "text": "Now the story goes back in time. At home, Ade's friend Jerry says money is the biggest achievement. Imagine your name written on 'the surface on which eraser does not work'.",
+     "sfx": [
+      "rm-whoosh"
+     ],
+     "image": {
+      "cast": [
+       "jerry",
+       "ade"
+      ],
+      "prompt": "Flashback, warm nostalgic tone. A modest Nigerian living room in the evening: Jerry sprawled confidently in an armchair, gesturing grandly as he talks about fame and money, while Ade sits opposite, listening with a sceptical half-smile."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Ade: wealth is a by-product of impact",
+     "style": "card",
+     "text": "Ade disagrees. The history makers, he says, saw wealth as a by-product. They were driven by the zeal to make an impact, and the joy of using their skills.",
+     "image": {
+      "cast": [
+       "ade"
+      ],
+      "prompt": "Ade leaning forward in the living room, speaking with passion and conviction, one hand raised as he makes his point, warm lamp light on his face."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "The athlete who chased the food lost the medal",
+     "style": "card",
+     "text": "His example: two athletes. One eats to gain the strength to run. The other focuses on the food itself, eats too much, and misses the greater food ahead: the medal.",
+     "image": {
+      "prompt": "Storybook illustration of an imagined scene on a sunny stadium track: one lean Nigerian athlete crossing the finish line and receiving a gold medal, while in the foreground another athlete sits at a table piled high with food, too full to run. Playful, symbolic."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'Avariciously' = greedily",
+     "style": "big",
+     "text": "Jerry gives in: 'You have a point sha.' But Ade goes further. History won't forgive the one who avariciously, that means greedily, neglected his potential.",
+     "image": {
+      "cast": [
+       "jerry"
+      ],
+      "prompt": "Jerry shifting uneasily in his armchair, brows furrowed, jaw tense, averting his gaze, as if the conversation has touched a nerve. Moody living room light."
+     }
+    }
+   ],
+   "questionId": "W2W-01-09",
+   "spokenQuestion": "In the context of the novel, 'avariciously' means... carelessly, happily, kindly, or greedily?",
+   "next": {
+    "title": "Jerry's Stage Fright",
+    "text": "Next episode: why Jerry is scared."
+   }
+  },
+  {
+   "id": "w2w-ep06",
+   "episode": 6,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "Jerry's Stage Fright",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode six. Jerry's stage fright.",
+   "previously": {
+    "text": "Previously: Ade told Jerry that true success comes from passion and impact, not greed.",
+    "image": "w2w-ep05/b2"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Why Jerry came: the talent hunt",
+     "style": "card",
+     "text": "Then Jerry changes the topic. He actually came about the competition: the talent hunt. He smiles, but Ade can tell it's forced.",
+     "image": {
+      "cast": [
+       "jerry"
+      ],
+      "prompt": "Jerry in the living room giving a forced, nervous smile, fidgeting with his hands, worry in his eyes."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Someone paid for his form · someone bought his outfit",
+     "style": "card",
+     "text": "'I feel scared,' he says. People already believe he'll emerge the best. Someone paid for his form, and another person got him an outfit.",
+     "sfx": [
+      "heartbeat"
+     ],
+     "image": {
+      "cast": [
+       "jerry"
+      ],
+      "prompt": "Jerry sitting on the edge of a sofa, running his fingers through his hair, overwhelmed, a stage outfit on a hanger and a printed competition entry form beside him (no readable text)."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'Use the pressure... it's a privilege.'",
+     "style": "quote",
+     "text": "Ade's reply? 'Use the pressure, Jerry. Put it to work, because it's a privilege.' Focus on what you control: giving your very best.",
+     "image": {
+      "cast": [
+       "ade",
+       "jerry"
+      ],
+      "prompt": "Ade with a reassuring hand on Jerry's shoulder, smiling and encouraging him; Jerry looking up, starting to believe. Warm, uplifting light."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "Dad heard them: the door was partially closed",
+     "style": "card",
+     "text": "Just then, Dad walks in from work. The door was only partially closed, so their voices echoed through. He heard everything.",
+     "sfx": [
+      "door-slam"
+     ],
+     "image": {
+      "cast": [
+       "dad",
+       "ade"
+      ],
+      "outfits": {
+       "dad": "a crisp white long-sleeve work shirt, slightly rumpled, and dark trousers"
+      },
+      "prompt": "Ade's father, tired after work, stepping through a partially open living room door holding a briefcase; Ade getting up to receive the briefcase from him. Evening light, warm family moment."
+     }
+    }
+   ],
+   "questionId": "W2W-01-12",
+   "spokenQuestion": "Jerry felt scared about the competition because... people believed he would win, he lacked talent, he had no costume, or his parents disapproved?",
+   "next": {
+    "title": "Question Time: Episodes 4–6",
+    "label": "QUIZ",
+    "text": "Next: question time! Five questions from episodes four to six. Get ready.",
+    "image": "w2w-ep06/b3"
+   }
+  },
+  {
+   "id": "w2w-ep07",
+   "episode": 7,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "Failure Is Part of the Road",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode seven. Failure is part of the road.",
+   "previously": {
+    "text": "Previously: Jerry was scared of the talent hunt, and Dad walked in, having heard everything.",
+    "image": "w2w-ep06/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Dad's promise: time with Ade every day, and never to remarry",
+     "style": "card",
+     "text": "Dad is tired, but he never misses a chance to talk with Ade. He regrets being too busy for Ade's late mother, so he promised to spend time with Ade every day, and never to remarry.",
+     "image": {
+      "cast": [
+       "dad",
+       "ade"
+      ],
+      "outfits": {
+       "dad": "a crisp white long-sleeve work shirt, slightly rumpled, and dark trousers"
+      },
+      "prompt": "Ade's father sitting down tiredly, loosening the top two buttons of his shirt, smiling gently at Ade beside him. A framed photo of a smiling woman (Ade's late mother) on the wall behind. Tender, bittersweet."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "'Yesterday is gone forever...' — Napoleon Hill",
+     "style": "quote",
+     "text": "Jerry admits the others seem more experienced. Dad quotes Napoleon Hill: 'Yesterday is gone forever. Make the most of today and tomorrow, if you want to make up for lost time.'",
+     "image": {
+      "cast": [
+       "dad",
+       "jerry"
+      ],
+      "outfits": {
+       "dad": "a crisp white long-sleeve work shirt, slightly rumpled, and dark trousers"
+      },
+      "prompt": "Ade's father speaking calmly and wisely to Jerry in the living room, one hand open as he explains; Jerry listening closely."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Failure is ON the road to success · 60/60 beats 65/70",
+     "style": "card",
+     "text": "His big lesson: failure is not the opposite of success. It happens along the road to success. And true success is how much of your potential you use.",
+     "sfx": [
+      "swoosh-up"
+     ],
+     "image": {
+      "prompt": "Symbolic storybook painting: a long road winding up a hill toward a bright sunrise; along the road, a young Nigerian student who has stumbled is getting back up, while ahead the same student walks on with confidence. Hopeful, inspiring."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'...I was a painter and I became Picasso.'",
+     "style": "quote",
+     "text": "How do you use your full potential? Dad quotes Pablo Picasso: 'If you are a soldier, you will become a general... I was a painter, and I became Picasso.'",
+     "image": {
+      "cast": [
+       "jerry",
+       "ade"
+      ],
+      "prompt": "Jerry and Ade on the sofa, inspired and wide-eyed; behind them, like a dream bubble in the warm light, faint painterly images of a soldier, a general and an artist at an easel."
+     }
+    }
+   ],
+   "questionId": "W2W-01-15",
+   "spokenQuestion": "The person who said, 'My mother said to me, if you are a soldier, you will become a general,' was... Pablo Picasso, Napoleon Hill, Warren Buffett, or Norman Cousins?",
+   "next": {
+    "title": "Ten Blocks, Ten Days",
+    "text": "Next episode: Dad's story of the ten blocks."
+   }
+  },
+  {
+   "id": "w2w-ep08",
+   "episode": 8,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "Ten Blocks, Ten Days",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode eight. Ten blocks, ten days.",
+   "previously": {
+    "text": "Previously: Dad taught that failure happens on the road to success, and that true success means using your full potential.",
+    "image": "w2w-ep07/b3"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Agbara: power · Ara: discipline",
+     "style": "card",
+     "text": "Dad tells a story. Two men must move ten blocks in ten days. Agbara says he's powerful enough to do it in two. Ara says he's disciplined enough to move one block a day.",
+     "image": {
+      "prompt": "Storybook scene in a sunny Nigerian building site: a neat stack of ten cement blocks. Agbara, a very muscular broad-shouldered young Nigerian man in a sleeveless red vest flexes his arms proudly; beside him Ara, a slim calm young Nigerian man in a plain grey T-shirt stands calmly with arms folded. A dirt path leads far into the distance."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Day 9: Agbara lifts five blocks at once",
+     "style": "card",
+     "text": "Every day, Ara carries one block. Agbara goes to the gym instead. On the ninth day, he finally starts, carrying five blocks at once.",
+     "image": {
+      "prompt": "Split storybook scene: on the left Ara, a slim calm young Nigerian man in a plain grey T-shirt calmly carrying a single cement block along a dirt path at sunrise; on the right Agbara, a very muscular broad-shouldered young Nigerian man in a sleeveless red vest straining as he lifts a tall stack of five cement blocks, sweat on his brow."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Halfway... his strength fails",
+     "style": "stamp",
+     "text": "On day ten, Ara delivers his tenth block. Agbara, panting and sweating, grabs his last five. Halfway there, his strength fails him.",
+     "sfx": [
+      "impact-hit"
+     ],
+     "image": {
+      "prompt": "Agbara, a very muscular broad-shouldered young Nigerian man in a sleeveless red vest collapsed and exhausted halfway along a dusty path, five cement blocks dropped around him, panting under a hot sun. In the distance, Ara, a slim calm young Nigerian man in a plain grey T-shirt has finished and stands by a complete stack of blocks."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'Hard work does not mean self-sabotage.'",
+     "style": "quote",
+     "text": "The consultant pays Ara and leaves. Then a contractor offers double pay to move two blocks. Agbara is too tired, so Ara gets that job too. Hard work, Dad says, does not mean self-sabotage.",
+     "sfx": [
+      "cash"
+     ],
+     "image": {
+      "prompt": "A smiling contractor in a hard hat handing a stack of naira notes to Ara, a slim calm young Nigerian man in a plain grey T-shirt, while Agbara, a very muscular broad-shouldered young Nigerian man in a sleeveless red vest sits slumped and exhausted on the ground nearby. Warm late-afternoon light, a clear moral."
+     }
+    }
+   ],
+   "questionId": "W2W-01-16",
+   "spokenQuestion": "In the story told by Ade's father, the person who completed the task of moving the blocks was... Agbara, Ara, the contractor, or the consultant?",
+   "next": {
+    "title": "Chapter 1 in 60 Seconds",
+    "label": "RECAP",
+    "text": "Next: all of chapter one, in sixty seconds."
+   }
   }
  ]
 }

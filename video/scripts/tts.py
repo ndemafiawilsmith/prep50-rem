@@ -25,6 +25,8 @@ PRONOUNCE = {
     'WAEC': 'Wah-ek',        # said as one word: wa-ek, not letters
 }
 
+TEMPO = cfg.get('tempo', 1.0)  # playback speed applied after TTS (pitch kept); v4 ignores the API speed setting
+
 CTA = "Get twenty-five practice questions for every chapter on the Prep50 app. Prep50. Leading you through!"
 
 
@@ -56,9 +58,10 @@ def load_bank():
 
 
 def episode_scenes(e, bank, nxt=None):
-    q = bank[e['questionId']]
-    cap = lambda t: t[:1].upper() + t[1:]
-    quiz = {'question': q['question'].replace('\n', ' ').strip() + ' ...', 'options': {k: cap(q[f'option_{k.lower()}']) for k in 'ABCD'}, 'answer': q['correct_option']}
+    quiz, in_app = get_question(e['questionId'], bank, load_our_bank())
+    if not quiz['question'].rstrip().endswith(('?', '...')):
+        quiz['question'] = quiz['question'].rstrip() + ' ...'
+    q = {'correct_option': quiz['answer']}
     common = {'chapter': e['chapter'], 'chapterTitle': e['chapterTitle'], 'episode': e['episode']}
     img = lambda ref: f"ill/{ref}.jpg"
     first = img(f"{e['id']}/{e['beats'][0]['id']}")
@@ -72,9 +75,10 @@ def episode_scenes(e, bank, nxt=None):
                        'style': b.get('style', 'card'), 'sfx': b.get('sfx', []), **common})
     ans = q['correct_option']
     scenes += [
-        {'id': 'q', 'visual': 'ep-quiz-q', 'quiz': quiz, **common, 'text': f"JAMB-style question. {e.get('spokenQuestion', q['question'])}"},
-        {'id': 'a', 'visual': 'ep-quiz-a', 'quiz': quiz, **common, 'text': f"The answer is {ans}. {quiz['options'][ans]}. This exact question is on the Prep50 app."},
-        {'id': 'next', 'visual': 'ep-next', 'title': e['next']['title'], 'image': img(e['next'].get('image') or (f"{nxt['id']}/{nxt['beats'][0]['id']}" if nxt else f"{e['id']}/{e['beats'][-1]['id']}")), 'text': e['next']['text'], **common},
+        {'id': 'q', 'visual': 'ep-quiz-q', 'quiz': quiz, 'inApp': in_app, **common, 'text': f"JAMB-style question. {e.get('spokenQuestion', quiz['question'])}"},
+        {'id': 'a', 'visual': 'ep-quiz-a', 'quiz': quiz, 'inApp': in_app, **common,
+         'text': f"The answer is {ans}. {quiz['options'][ans]}." + (" This exact question is on the Prep50 app." if in_app else "")},
+        {'id': 'next', 'visual': 'ep-next', 'title': e['next']['title'], 'line1': e['next'].get('label'), 'image': img(e['next'].get('image') or (f"{nxt['id']}/{nxt['beats'][0]['id']}" if nxt else f"{e['id']}/{e['beats'][-1]['id']}")), 'text': e['next']['text'], **common},
         {'id': 'cta', 'visual': 'cta', 'line1': 'Every W2W question', 'line2': 'Download Prep50', 'text': EP_CTA},
     ]
     return scenes
@@ -177,14 +181,15 @@ def build(vid, scenes, voice):
     for i, s in enumerate(scenes):
         say = spoken(s['text'])
         mp3, meta = os.path.join(d, f"{s['id']}.mp3"), os.path.join(d, f"{s['id']}.json")
-        cached = os.path.exists(mp3) and os.path.exists(meta) and json.load(open(meta)).get('key') == [say, voice]
+        key = [say, voice] if TEMPO == 1.0 else [say, voice, TEMPO]
+        cached = os.path.exists(mp3) and os.path.exists(meta) and json.load(open(meta)).get('key') == key
         if not cached:
             r = tts(say, spoken(scenes[i - 1]['text']) if i else None,
                     spoken(scenes[i + 1]['text']) if i + 1 < len(scenes) else None, voice)
             open(mp3, 'wb').write(base64.b64decode(r['audio_base64']))
             # level every voice clip to -16 LUFS so the voice always sits well above music and SFX
             tmp = mp3 + '.tmp.mp3'
-            subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', mp3, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11',
+            subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', mp3, '-af', (f'atempo={TEMPO},' if TEMPO != 1.0 else '') + 'loudnorm=I=-16:TP=-1.5:LRA=11',
                             '-ar', '44100', '-b:a', '192k', tmp], check=True)
             os.replace(tmp, mp3)
             a = r['alignment']
@@ -198,7 +203,10 @@ def build(vid, scenes, voice):
                     words.append(cur)
                 cur['word'] += ch
                 cur['end'] = en
-            json.dump({"key": [say, voice], "duration": a['character_end_times_seconds'][-1],
+            for w in words:
+                w['start'] /= TEMPO
+                w['end'] /= TEMPO
+            json.dump({"key": key, "duration": a['character_end_times_seconds'][-1] / TEMPO,
                        "words": restore(words)}, open(meta, 'w'), indent=1)
             print('  voiced', vid, s['id'])
         m = json.load(open(meta))

@@ -1,0 +1,50 @@
+{
+ "key": [
+  "Question five. Ahdeh's father joined the conversation because...?",
+  "b8XX4QShLFkd3yZQlz8T",
+  1.1
+ ],
+ "duration": 5.018181818181818,
+ "words": [
+  {
+   "word": "Question",
+   "start": 0.0,
+   "end": 0.36363636363636365
+  },
+  {
+   "word": "five.",
+   "start": 0.5090909090909091,
+   "end": 1.5272727272727271
+  },
+  {
+   "word": "Ade's",
+   "start": 1.5999999999999999,
+   "end": 1.9636363636363636
+  },
+  {
+   "word": "father",
+   "start": 2.0363636363636366,
+   "end": 2.4
+  },
+  {
+   "word": "joined",
+   "start": 2.545454545454545,
+   "end": 2.7636363636363632
+  },
+  {
+   "word": "the",
+   "start": 2.8,
+   "end": 2.8363636363636364
+  },
+  {
+   "word": "conversation",
+   "start": 2.909090909090909,
+   "end": 3.5636363636363635
+  },
+  {
+   "word": "because...?",
+   "start": 3.709090909090909,
+   "end": 5.018181818181818
+  }
+ ]
+}
