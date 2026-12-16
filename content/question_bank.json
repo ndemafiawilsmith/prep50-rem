@@ -900,6 +900,24 @@
   "chapter_title": "Fragility"
  },
  {
+  "id": "WTW-CH02-Q26",
+  "type": "recall",
+  "difficulty": "medium",
+  "question": "In the doctor-and-patient game, what name did Ade call his father?",
+  "options": {
+   "A": "Mr Mike",
+   "B": "Mr Moses",
+   "C": "Mr Gideon",
+   "D": "Mr Fredrick"
+  },
+  "answer": "A",
+  "explanation": "Ade said: 'Oh! Mr Mike, would you like to visit one of our branches?'",
+  "evidence": "'Oh! Mr Mike, would you like to visit one of our branches?' I replied softly",
+  "novel": "Wounds to Wings",
+  "chapter": 2,
+  "chapter_title": "Fragility"
+ },
+ {
   "id": "WTW-CH03-Q01",
   "type": "who_said",
   "difficulty": "easy",

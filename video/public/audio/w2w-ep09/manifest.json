@@ -1,0 +1,1119 @@
+[
+ {
+  "id": "s1",
+  "visual": "ep-open",
+  "title": "The Doctors Could Not Save Him",
+  "image": "ill/w2w-ep09/b1.jpg",
+  "music": "story-emotional",
+  "text": "Wounds to Wings, episode nine. The Doctors Could Not Save Him.",
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 9,
+  "audio": "audio/w2w-ep09/s1.mp3",
+  "duration": 4.727272727272727,
+  "words": [
+   {
+    "word": "Wounds",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "to",
+    "start": 0.4363636363636363,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "Wings,",
+    "start": 0.6545454545454544,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "episode",
+    "start": 1.3818181818181816,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "nine.",
+    "start": 1.8909090909090909,
+    "end": 2.509090909090909
+   },
+   {
+    "word": "The",
+    "start": 2.7636363636363632,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "Doctors",
+    "start": 2.909090909090909,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "Could",
+    "start": 3.4909090909090903,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "Not",
+    "start": 3.7818181818181817,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "Save",
+    "start": 4.072727272727273,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "Him.",
+    "start": 4.363636363636363,
+    "end": 4.727272727272727
+   }
+  ]
+ },
+ {
+  "id": "prev",
+  "visual": "ep-prev",
+  "image": "ill/w2w-ep04/b2.jpg",
+  "text": "Previously: at the hospital, the nurses fought to save Ade's father, while Ade begged him not to die.",
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 9,
+  "audio": "audio/w2w-ep09/prev.mp3",
+  "duration": 7.8545454545454545,
+  "words": [
+   {
+    "word": "Previously:",
+    "start": 0.0,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "at",
+    "start": 1.3090909090909089,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "the",
+    "start": 1.4545454545454546,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "hospital,",
+    "start": 1.7818181818181817,
+    "end": 2.4
+   },
+   {
+    "word": "the",
+    "start": 2.4363636363636365,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "nurses",
+    "start": 2.545454545454545,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "fought",
+    "start": 3.0545454545454542,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "to",
+    "start": 3.3454545454545452,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "save",
+    "start": 3.4909090909090903,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "Ade's",
+    "start": 3.7818181818181817,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "father,",
+    "start": 4.145454545454545,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "while",
+    "start": 4.9818181818181815,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "Ade",
+    "start": 5.163636363636363,
+    "end": 5.6
+   },
+   {
+    "word": "begged",
+    "start": 5.672727272727273,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "him",
+    "start": 5.963636363636363,
+    "end": 6.181818181818181
+   },
+   {
+    "word": "not",
+    "start": 6.254545454545454,
+    "end": 6.472727272727273
+   },
+   {
+    "word": "to",
+    "start": 6.545454545454545,
+    "end": 6.618181818181818
+   },
+   {
+    "word": "die.",
+    "start": 6.763636363636364,
+    "end": 7.8545454545454545
+   }
+  ]
+ },
+ {
+  "id": "b1",
+  "visual": "ill-beat",
+  "beat": 0,
+  "image": "ill/w2w-ep09/b1.jpg",
+  "text": "Chapter two. Ade waits in the hospital reception. Then Uncle Deji walks in, slowly, trying hard to hold himself together.",
+  "card": "Chapter 2: Fragility",
+  "style": "card",
+  "sfx": [
+   "heartbeat"
+  ],
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 9,
+  "audio": "audio/w2w-ep09/b1.mp3",
+  "duration": 9.672727272727272,
+  "words": [
+   {
+    "word": "Chapter",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "two.",
+    "start": 0.4363636363636363,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "Ade",
+    "start": 1.3818181818181816,
+    "end": 1.6363636363636362
+   },
+   {
+    "word": "waits",
+    "start": 1.6727272727272726,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "in",
+    "start": 2.109090909090909,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "the",
+    "start": 2.218181818181818,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "hospital",
+    "start": 2.327272727272727,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "reception.",
+    "start": 2.7636363636363632,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "Then",
+    "start": 4.0,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "Uncle",
+    "start": 4.581818181818181,
+    "end": 4.8
+   },
+   {
+    "word": "Deji",
+    "start": 4.872727272727273,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "walks",
+    "start": 5.2727272727272725,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "in,",
+    "start": 5.5272727272727264,
+    "end": 6.1090909090909085
+   },
+   {
+    "word": "slowly,",
+    "start": 6.181818181818181,
+    "end": 7.054545454545454
+   },
+   {
+    "word": "trying",
+    "start": 7.127272727272727,
+    "end": 7.49090909090909
+   },
+   {
+    "word": "hard",
+    "start": 7.5636363636363635,
+    "end": 7.8545454545454545
+   },
+   {
+    "word": "to",
+    "start": 7.927272727272727,
+    "end": 8.0
+   },
+   {
+    "word": "hold",
+    "start": 8.072727272727272,
+    "end": 8.145454545454546
+   },
+   {
+    "word": "himself",
+    "start": 8.218181818181817,
+    "end": 8.58181818181818
+   },
+   {
+    "word": "together.",
+    "start": 8.654545454545454,
+    "end": 9.672727272727272
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "visual": "ill-beat",
+  "beat": 1,
+  "image": "ill/w2w-ep09/b2.jpg",
+  "text": "He puts a hand on Ade's shoulder. Eyes clouded, voice trembling, he whispers: The doctors tried. They could not save him.",
+  "card": "'The doctors tried. They could not save him.'",
+  "style": "quote",
+  "sfx": [],
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 9,
+  "audio": "audio/w2w-ep09/b2.mp3",
+  "duration": 9.6,
+  "words": [
+   {
+    "word": "He",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "puts",
+    "start": 0.21818181818181814,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "a",
+    "start": 0.4363636363636363,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "hand",
+    "start": 0.6545454545454544,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "on",
+    "start": 0.8727272727272726,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "Ade's",
+    "start": 1.0181818181818183,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "shoulder.",
+    "start": 1.3818181818181816,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "Eyes",
+    "start": 2.4,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "clouded,",
+    "start": 2.7636363636363632,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "voice",
+    "start": 3.6363636363636362,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "trembling,",
+    "start": 4.0,
+    "end": 4.836363636363636
+   },
+   {
+    "word": "he",
+    "start": 4.872727272727273,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "whispers:",
+    "start": 5.018181818181818,
+    "end": 6.1090909090909085
+   },
+   {
+    "word": "The",
+    "start": 6.181818181818181,
+    "end": 6.254545454545454
+   },
+   {
+    "word": "doctors",
+    "start": 6.327272727272727,
+    "end": 6.763636363636364
+   },
+   {
+    "word": "tried.",
+    "start": 6.836363636363635,
+    "end": 7.829999999999999
+   },
+   {
+    "word": "They",
+    "start": 7.879090909090908,
+    "end": 7.927272727272727
+   },
+   {
+    "word": "could",
+    "start": 8.0,
+    "end": 8.145454545454546
+   },
+   {
+    "word": "not",
+    "start": 8.254545454545454,
+    "end": 8.363636363636362
+   },
+   {
+    "word": "save",
+    "start": 8.436363636363636,
+    "end": 8.654545454545454
+   },
+   {
+    "word": "him.",
+    "start": 8.727272727272727,
+    "end": 9.6
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "visual": "ill-beat",
+  "beat": 2,
+  "image": "ill/w2w-ep09/b3.jpg",
+  "text": "Ade freezes. The statement hit me like a wave, he says. A comparison using like. That's a simile, and exam setters love it.",
+  "card": "'Hit me like a wave' = Simile",
+  "style": "stamp",
+  "sfx": [
+   "impact-hit"
+  ],
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 9,
+  "audio": "audio/w2w-ep09/b3.mp3",
+  "duration": 9.745454545454546,
+  "words": [
+   {
+    "word": "Ade",
+    "start": 0.0,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "freezes.",
+    "start": 0.5090909090909091,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "The",
+    "start": 1.7454545454545451,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "statement",
+    "start": 2.0363636363636366,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "hit",
+    "start": 2.327272727272727,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "me",
+    "start": 2.545454545454545,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "like",
+    "start": 2.727272727272727,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "a",
+    "start": 2.909090909090909,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "wave,",
+    "start": 3.0545454545454542,
+    "end": 3.745454545454545
+   },
+   {
+    "word": "he",
+    "start": 3.7818181818181817,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "says.",
+    "start": 4.0,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "A",
+    "start": 4.763636363636364,
+    "end": 4.8
+   },
+   {
+    "word": "comparison",
+    "start": 4.872727272727273,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "using",
+    "start": 5.5272727272727264,
+    "end": 5.818181818181818
+   },
+   {
+    "word": "like.",
+    "start": 5.890909090909091,
+    "end": 6.666363636363636
+   },
+   {
+    "word": "That's",
+    "start": 6.715454545454545,
+    "end": 6.836363636363635
+   },
+   {
+    "word": "a",
+    "start": 6.909090909090908,
+    "end": 6.981818181818181
+   },
+   {
+    "word": "simile,",
+    "start": 7.054545454545454,
+    "end": 7.588181818181817
+   },
+   {
+    "word": "and",
+    "start": 7.6118181818181805,
+    "end": 7.636363636363636
+   },
+   {
+    "word": "exam",
+    "start": 7.709090909090909,
+    "end": 8.072727272727272
+   },
+   {
+    "word": "setters",
+    "start": 8.145454545454546,
+    "end": 8.727272727272727
+   },
+   {
+    "word": "love",
+    "start": 8.799999999999999,
+    "end": 8.945454545454545
+   },
+   {
+    "word": "it.",
+    "start": 9.018181818181818,
+    "end": 9.745454545454546
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "visual": "ill-beat",
+  "beat": 3,
+  "image": "ill/w2w-ep09/b4.jpg",
+  "text": "Uncle Deji hugs him tight, and his tears fall on Ade's shoulder. Other relatives in the reception come to console them. People care, Ade learns, even with problems of their own.",
+  "card": "Strangers in the reception console them",
+  "style": "card",
+  "sfx": [],
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 9,
+  "audio": "audio/w2w-ep09/b4.mp3",
+  "duration": 12.07272727272727,
+  "words": [
+   {
+    "word": "Uncle",
+    "start": 0.0,
+    "end": 0.2545454545454546
+   },
+   {
+    "word": "Deji",
+    "start": 0.2909090909090909,
+    "end": 0.6545454545454544
+   },
+   {
+    "word": "hugs",
+    "start": 0.6909090909090908,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "him",
+    "start": 1.0545454545454545,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "tight,",
+    "start": 1.4545454545454546,
+    "end": 1.7936363636363635
+   },
+   {
+    "word": "and",
+    "start": 1.8427272727272728,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "his",
+    "start": 2.0,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "tears",
+    "start": 2.1818181818181817,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "fall",
+    "start": 2.6545454545454543,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "on",
+    "start": 2.8363636363636364,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "Ade's",
+    "start": 2.9818181818181815,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "shoulder.",
+    "start": 3.4909090909090903,
+    "end": 4.472727272727273
+   },
+   {
+    "word": "Other",
+    "start": 4.509090909090909,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "relatives",
+    "start": 4.8,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "in",
+    "start": 5.199999999999999,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "the",
+    "start": 5.309090909090909,
+    "end": 5.345454545454545
+   },
+   {
+    "word": "reception",
+    "start": 5.381818181818181,
+    "end": 5.963636363636363
+   },
+   {
+    "word": "come",
+    "start": 6.036363636363635,
+    "end": 6.1090909090909085
+   },
+   {
+    "word": "to",
+    "start": 6.181818181818181,
+    "end": 6.254545454545454
+   },
+   {
+    "word": "console",
+    "start": 6.472727272727273,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "them.",
+    "start": 6.763636363636364,
+    "end": 7.599999999999999
+   },
+   {
+    "word": "People",
+    "start": 7.636363636363636,
+    "end": 8.0
+   },
+   {
+    "word": "care,",
+    "start": 8.072727272727272,
+    "end": 8.690909090909091
+   },
+   {
+    "word": "Ade",
+    "start": 8.727272727272727,
+    "end": 8.981818181818182
+   },
+   {
+    "word": "learns,",
+    "start": 9.018181818181818,
+    "end": 9.818181818181818
+   },
+   {
+    "word": "even",
+    "start": 9.89090909090909,
+    "end": 10.109090909090908
+   },
+   {
+    "word": "with",
+    "start": 10.18181818181818,
+    "end": 10.327272727272726
+   },
+   {
+    "word": "problems",
+    "start": 10.509090909090908,
+    "end": 10.69090909090909
+   },
+   {
+    "word": "of",
+    "start": 10.763636363636362,
+    "end": 10.836363636363636
+   },
+   {
+    "word": "their",
+    "start": 10.945454545454544,
+    "end": 11.054545454545453
+   },
+   {
+    "word": "own.",
+    "start": 11.527272727272726,
+    "end": 12.07272727272727
+   }
+  ]
+ },
+ {
+  "id": "q",
+  "visual": "ep-quiz-q",
+  "quiz": {
+   "question": "The person who walked into the reception and informed Ade of his father's death was ...",
+   "options": {
+    "A": "A doctor",
+    "B": "Uncle Deji",
+    "C": "A visitor",
+    "D": "A nurse"
+   },
+   "answer": "B"
+  },
+  "inApp": true,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 9,
+  "text": "JAMB-style question. Who walked into the reception and told Ade his father had died? A doctor, Uncle Deji, a visitor, or a nurse?",
+  "audio": "audio/w2w-ep09/q.mp3",
+  "duration": 10.763636363636362,
+  "words": [
+   {
+    "word": "JAMB-style",
+    "start": 0.0,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "question.",
+    "start": 1.6727272727272726,
+    "end": 2.218181818181818
+   },
+   {
+    "word": "Who",
+    "start": 2.2545454545454544,
+    "end": 2.4
+   },
+   {
+    "word": "walked",
+    "start": 2.4727272727272727,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "into",
+    "start": 2.8,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "the",
+    "start": 2.9454545454545453,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "reception",
+    "start": 3.0545454545454542,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "and",
+    "start": 3.709090909090909,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "told",
+    "start": 3.8545454545454545,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "Ade",
+    "start": 4.218181818181818,
+    "end": 4.472727272727273
+   },
+   {
+    "word": "his",
+    "start": 4.509090909090909,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "father",
+    "start": 4.727272727272727,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "had",
+    "start": 5.09090909090909,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "died?",
+    "start": 5.236363636363635,
+    "end": 6.218181818181818
+   },
+   {
+    "word": "A",
+    "start": 6.254545454545454,
+    "end": 6.327272727272727
+   },
+   {
+    "word": "doctor,",
+    "start": 6.763636363636364,
+    "end": 7.248181818181817
+   },
+   {
+    "word": "Uncle",
+    "start": 7.297272727272726,
+    "end": 7.49090909090909
+   },
+   {
+    "word": "Deji,",
+    "start": 7.599999999999999,
+    "end": 8.327272727272726
+   },
+   {
+    "word": "a",
+    "start": 8.363636363636362,
+    "end": 8.436363636363636
+   },
+   {
+    "word": "visitor,",
+    "start": 8.509090909090908,
+    "end": 9.345454545454544
+   },
+   {
+    "word": "or",
+    "start": 9.381818181818181,
+    "end": 9.454545454545453
+   },
+   {
+    "word": "a",
+    "start": 9.527272727272727,
+    "end": 9.563636363636363
+   },
+   {
+    "word": "nurse?",
+    "start": 9.6,
+    "end": 10.763636363636362
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "visual": "ep-quiz-a",
+  "quiz": {
+   "question": "The person who walked into the reception and informed Ade of his father's death was ...",
+   "options": {
+    "A": "A doctor",
+    "B": "Uncle Deji",
+    "C": "A visitor",
+    "D": "A nurse"
+   },
+   "answer": "B"
+  },
+  "inApp": true,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 9,
+  "text": "The answer is B. Uncle Deji. This exact question is on the Prep50 app.",
+  "audio": "audio/w2w-ep09/a.mp3",
+  "duration": 6.181818181818181,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.07272727272727272
+   },
+   {
+    "word": "answer",
+    "start": 0.21818181818181814,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "is",
+    "start": 0.7272727272727273,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "B.",
+    "start": 0.9454545454545454,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "Uncle",
+    "start": 1.6727272727272726,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "Deji.",
+    "start": 1.9636363636363636,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "This",
+    "start": 2.9818181818181815,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "exact",
+    "start": 3.2727272727272725,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "question",
+    "start": 3.7818181818181817,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "is",
+    "start": 4.29090909090909,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "on",
+    "start": 4.436363636363636,
+    "end": 4.472727272727273
+   },
+   {
+    "word": "the",
+    "start": 4.509090909090909,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "Prep50",
+    "start": 4.727272727272727,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "app.",
+    "start": 5.309090909090909,
+    "end": 6.181818181818181
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "visual": "ep-next",
+  "title": "Question Time: Episodes 7–9",
+  "line1": "QUIZ",
+  "image": "ill/w2w-ep09/b2.jpg",
+  "text": "Next: question time! Five questions from episodes 7 to 9. Get ready.",
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 9,
+  "audio": "audio/w2w-ep09/next.mp3",
+  "duration": 5.890909090909091,
+  "words": [
+   {
+    "word": "Next:",
+    "start": 0.0,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "question",
+    "start": 0.9454545454545454,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "time!",
+    "start": 1.2363636363636363,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "Five",
+    "start": 2.145454545454545,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "questions",
+    "start": 2.4,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "from",
+    "start": 2.909090909090909,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "episodes",
+    "start": 3.0545454545454542,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "7",
+    "start": 3.6363636363636362,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "to",
+    "start": 4.0,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "9.",
+    "start": 4.218181818181818,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "Get",
+    "start": 4.945454545454545,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "ready.",
+    "start": 5.163636363636363,
+    "end": 5.890909090909091
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-ep09/cta.mp3",
+  "duration": 5.672727272727273,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "for",
+    "start": 0.36363636363636365,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "the",
+    "start": 0.5454545454545454,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "next",
+    "start": 0.7272727272727273,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "episode.",
+    "start": 1.0181818181818183,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "And",
+    "start": 1.9636363636363636,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "practise",
+    "start": 2.1818181818181817,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "every",
+    "start": 2.7636363636363632,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "Wounds",
+    "start": 3.127272727272727,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "to",
+    "start": 3.381818181818182,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "Wings",
+    "start": 3.4909090909090903,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "question",
+    "start": 3.7818181818181817,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "on",
+    "start": 4.29090909090909,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "the",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "Prep50",
+    "start": 4.581818181818181,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "app.",
+    "start": 5.236363636363635,
+    "end": 5.672727272727273
+   }
+  ]
+ }
+]

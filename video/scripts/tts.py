@@ -23,6 +23,7 @@ PRONOUNCE = {
     'UTME': 'U. T. M. E.',   # spelled out letter by letter
     'NDLEA': 'N. D. L. E. A.',
     'WAEC': 'Wah-ek',        # said as one word: wa-ek, not letters
+    'JSS2': 'J. S. S. two',
 }
 
 TEMPO = cfg.get('tempo', 1.0)  # playback speed applied after TTS (pitch kept); v4 ignores the API speed setting

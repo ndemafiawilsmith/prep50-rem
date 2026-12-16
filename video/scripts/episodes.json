@@ -590,6 +590,551 @@
     "label": "RECAP",
     "text": "Next: all of chapter one, in sixty seconds."
    }
+  },
+  {
+   "id": "w2w-ep09",
+   "episode": 9,
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "title": "The Doctors Could Not Save Him",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode nine. The Doctors Could Not Save Him.",
+   "previously": {
+    "text": "Previously: at the hospital, the nurses fought to save Ade's father, while Ade begged him not to die.",
+    "image": "w2w-ep04/b2"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Chapter 2: Fragility",
+     "style": "card",
+     "text": "Chapter two. Ade waits in the hospital reception. Then Uncle Deji walks in, slowly, trying hard to hold himself together.",
+     "image": {
+      "prompt": "A Nigerian hospital reception waiting room with plastic chairs and other worried relatives. Uncle Deji walks in slowly with a heavy, grieving face towards Ade, who sits on a bench and looks up anxiously.",
+      "cast": [
+       "uncle-deji",
+       "ade"
+      ]
+     },
+     "sfx": [
+      "heartbeat"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "'The doctors tried. They could not save him.'",
+     "style": "quote",
+     "text": "He puts a hand on Ade's shoulder. Eyes clouded, voice trembling, he whispers: The doctors tried. They could not save him.",
+     "image": {
+      "prompt": "Close emotional moment in a hospital reception: Uncle Deji, eyes wet, rests one hand on Ade's shoulder and whispers to him. Ade, seated, looks up in shock. Soft, sombre light.",
+      "cast": [
+       "uncle-deji",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'Hit me like a wave' = Simile",
+     "style": "stamp",
+     "text": "Ade freezes. The statement hit me like a wave, he says. A comparison using like. That's a simile, and exam setters love it.",
+     "image": {
+      "prompt": "Ade sits frozen and wide-eyed on a hospital bench while a huge symbolic wave of deep blue water rises and crashes behind him, filling the background. Dramatic but tasteful storybook art.",
+      "cast": [
+       "ade"
+      ]
+     },
+     "sfx": [
+      "impact-hit"
+     ]
+    },
+    {
+     "id": "b4",
+     "card": "Strangers in the reception console them",
+     "style": "card",
+     "text": "Uncle Deji hugs him tight, and his tears fall on Ade's shoulder. Other relatives in the reception come to console them. People care, Ade learns, even with problems of their own.",
+     "image": {
+      "prompt": "In a hospital reception, Uncle Deji and Ade hug tightly in tears while two or three kind Nigerian strangers, other patients' relatives, gather around to comfort them, one with a hand on Uncle Deji's back.",
+      "cast": [
+       "uncle-deji",
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "W2W-02-01",
+   "spokenQuestion": "Who walked into the reception and told Ade his father had died? A doctor, Uncle Deji, a visitor, or a nurse?",
+   "next": {
+    "title": "Question Time: Episodes 7–9",
+    "label": "QUIZ",
+    "text": "Next: question time! Five questions from episodes 7 to 9. Get ready.",
+    "image": "w2w-ep09/b2"
+   }
+  },
+  {
+   "id": "w2w-ep10",
+   "episode": 10,
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "title": "Don't Call Her Yet",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode ten. Don't Call Her Yet.",
+   "previously": {
+    "text": "Previously: Uncle Deji whispered the news in the reception. The doctors could not save Ade's father.",
+    "image": "w2w-ep09/b2"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Uncle Deji just lost his only brother",
+     "style": "card",
+     "text": "Ade hugs his uncle back. Uncle Deji needs comfort too. He has just lost his only brother.",
+     "image": {
+      "prompt": "Ade and Uncle Deji in a long, tearful embrace in a hospital reception, Ade's arms holding his uncle up. Quiet, emotional.",
+      "cast": [
+       "ade",
+       "uncle-deji"
+      ]
+     },
+     "sfx": [
+      "sad-piano"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "'Let me call my wife.'",
+     "style": "quote",
+     "text": "With shaking hands, Uncle Deji reaches for his phone. Let me call my wife, he says.",
+     "image": {
+      "prompt": "Close-up of Uncle Deji's trembling hands holding a mobile phone, his thumb near the dial button; his tearful face slightly blurred behind it.",
+      "cast": [
+       "uncle-deji"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'If you do, then everything becomes true.'",
+     "style": "quote",
+     "text": "Ade rushes to stop him before he can dial. No, sir. If you do, then everything becomes true. And he weeps.",
+     "image": {
+      "prompt": "Ade, crying, grabs Uncle Deji's wrist to stop him dialling a phone. Uncle Deji looks at him, startled and heartbroken. Hospital reception background.",
+      "cast": [
+       "ade",
+       "uncle-deji"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'My legs refused to budge' = Personification",
+     "style": "stamp",
+     "text": "Then a covered body is wheeled down the corridor to the morgue. Ade knows that shape. He can't scream. His legs refused to budge. Legs can't refuse. That's personification.",
+     "image": {
+      "prompt": "A long hospital corridor: two orderlies wheel a trolley with a body fully covered by a white sheet away towards a door marked MORTUARY. In the foreground, Ade stands frozen, seen from behind. Cold, quiet light.",
+      "cast": [
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "WTW-CH02-Q02",
+   "spokenQuestion": "If you do, then everything becomes true. Who said this? Uncle Deji, Uncle Deji's wife, Ade, or a visitor in the reception?",
+   "next": {
+    "title": "Three Left, Only Two Returned",
+    "text": "Next episode: the guilt Ade carried home."
+   }
+  },
+  {
+   "id": "w2w-ep11",
+   "episode": 11,
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "title": "Three Left, Only Two Returned",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode eleven. Three Left, Only Two Returned.",
+   "previously": {
+    "text": "Previously: Ade stopped Uncle Deji calling his wife, then watched his father's body wheeled to the morgue.",
+    "image": "w2w-ep10/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'What if I had not... stressed him for an excursion?'",
+     "style": "quote",
+     "text": "A thousand what-ifs fill Ade's head. The loudest: what if I had not stressed him for an excursion? He blames himself for the zoo trip.",
+     "image": {
+      "prompt": "Ade sits alone on a hospital corridor bench, head in his hands. Faded ghostly memory images float around him: the family car on a road and a zoo signboard with animals.",
+      "cast": [
+       "ade"
+      ]
+     },
+     "sfx": [
+      "heartbeat"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "Inevitability = it cannot be avoided",
+     "style": "card",
+     "text": "He hates the grief. He hates that he couldn't save him. In the end he accepts the inevitability of death. Inevitable means it cannot be avoided.",
+     "image": {
+      "prompt": "Ade stands at a hospital window at dusk, tears on his cheeks, looking out at an orange sunset over a Nigerian city. Quiet acceptance.",
+      "cast": [
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Three men left home. Only two returned.",
+     "style": "stamp",
+     "text": "Hours later, Ade and his uncle drive home. Three men left home, Ade notes. Only two returned.",
+     "image": {
+      "prompt": "Inside a car at dusk: Uncle Deji driving, Ade in the front passenger seat staring blankly ahead, the back seat empty. Streetlights glow outside. (Nigeria is left-hand drive: steering wheel on the LEFT side of the car.)",
+      "cast": [
+       "ade",
+       "uncle-deji"
+      ]
+     },
+     "sfx": [
+      "whoosh-soft"
+     ]
+    },
+    {
+     "id": "b4",
+     "card": "Burial: the next day",
+     "style": "card",
+     "text": "His father's body stays in the mortuary, to be buried the next day. By evening, the house is full of visitors, most of them strangers to Ade.",
+     "image": {
+      "prompt": "Evening in a modest Nigerian living and dining room crowded with mourning visitors in dark clothes, some seated round the dining table talking quietly. Ade sits among them, looking lost.",
+      "cast": [
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "W2W-02-07",
+   "spokenQuestion": "After leaving the hospital, Ade noted that three men left home, but only... a woman returned, two returned, none returned, or one returned?",
+   "next": {
+    "title": "The Doctor and Patient Game",
+    "text": "Next episode: a happy memory. The game Ade and his dad used to play."
+   }
+  },
+  {
+   "id": "w2w-ep12",
+   "episode": 12,
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "title": "The Doctor and Patient Game",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode twelve. The Doctor and Patient Game.",
+   "previously": {
+    "text": "Previously: three men left home, but only two returned. Now the house is full of visitors.",
+    "image": "w2w-ep11/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'Doctor, please come.'",
+     "style": "quote",
+     "text": "Looking at the visitors round the dining table, Ade remembers a Saturday morning. After breakfast, Dad calls him back: Doctor, please come.",
+     "image": {
+      "prompt": "Warm golden flashback: a bright Saturday morning in a Nigerian dining room. Dad sits at the breakfast table wiping his mouth with a serviette, smiling and beckoning to Ade, who is walking away.",
+      "cast": [
+       "dad",
+       "ade"
+      ]
+     },
+     "sfx": [
+      "reveal-shimmer"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "Dad's nickname for Ade: 'Doctor'",
+     "style": "card",
+     "text": "Dad called him Doctor most of the time, especially when he wanted his attention. Ade plays along: My patient, here I am.",
+     "image": {
+      "prompt": "Warm flashback: Ade turns back with a playful grin and stands up straight like a doctor on duty; Dad laughs at the dining table.",
+      "cast": [
+       "ade",
+       "dad"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'Mr Mike' gets a pretend prescription",
+     "style": "card",
+     "text": "Dad says his eyes are itchy. Ade calls him Mr Mike and scribbles a made-up address for one of our branches. They both laugh.",
+     "image": {
+      "prompt": "Warm flashback at a dining table: Dad touches one eye and lifts his eyelid; Ade, pretending to be a doctor, scribbles on a small piece of paper. Both are laughing.",
+      "cast": [
+       "dad",
+       "ade"
+      ]
+     },
+     "sfx": [
+      "paper-rustle"
+     ]
+    },
+    {
+     "id": "b4",
+     "card": "'My doctor, please, where is your license?'",
+     "style": "quote",
+     "text": "Then Dad says it: doctors don't get the title first. They earn it after years of learning. And, smiling: My doctor, please, where is your license?",
+     "image": {
+      "prompt": "Warm flashback: Dad points playfully at Ade with a big smile, as if asking a question; Ade laughs out loud. Breakfast plates on the table, morning sunlight.",
+      "cast": [
+       "dad",
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "WTW-CH02-Q06",
+   "spokenQuestion": "What did Ade's father often call him, especially when he wanted his attention? Professor, Champion, Doctor, or Engineer?",
+   "next": {
+    "title": "Question Time: Episodes 10–12",
+    "label": "QUIZ",
+    "text": "Next: question time! Five questions from episodes 10 to 12. Get ready.",
+    "image": "w2w-ep12/b4"
+   }
+  },
+  {
+   "id": "w2w-ep13",
+   "episode": 13,
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "title": "The Drummer Who Couldn't See",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode thirteen. The Drummer Who Couldn't See.",
+   "previously": {
+    "text": "Previously: the doctor and patient game. Dad always called Ade, Doctor.",
+    "image": "w2w-ep12/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "The dream: ophthalmologist (eye doctor)",
+     "style": "card",
+     "text": "Ade's dream is to become an ophthalmologist, an eye doctor. He loves optics and light, and he spots tiny missing details, even in a masterpiece.",
+     "image": {
+      "prompt": "Ade at a study desk, fascinated, holding a glass prism that splits sunlight into a rainbow across an open textbook showing a diagram of the human eye.",
+      "cast": [
+       "ade"
+      ]
+     },
+     "sfx": [
+      "reveal-shimmer"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "Talent hunt at Dad's company · Dad = secretary",
+     "style": "card",
+     "text": "It began at a talent hunt hosted by the company where Dad worked as a secretary. One drummer captivated Ade: unique style, perfect composure.",
+     "image": {
+      "prompt": "A lively Nigerian company talent-hunt event on a stage: a smartly dressed drummer in dark goggles plays talking drums with flair. In the audience, Ade and Dad watch, amazed and clapping.",
+      "cast": [
+       "ade",
+       "dad"
+      ]
+     },
+     "sfx": [
+      "drum-roll"
+     ]
+    },
+    {
+     "id": "b3",
+     "card": "'Best dancers know when to leave the stage.'",
+     "style": "quote",
+     "text": "His assistant says: He knows not just how to beat the drum, but when exactly to stop. Ade answers: Best dancers know when to leave the stage.",
+     "image": {
+      "prompt": "After the show, backstage: Ade warmly hugs the drummer, a smartly dressed man in dark goggles, while the drummer's assistant smiles beside them. Dad watches, pleased.",
+      "cast": [
+       "ade",
+       "dad"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'He can't see that.' · 'He is blind.'",
+     "style": "stamp",
+     "text": "Ade stretches out his hand. The assistant shakes his head: He can't see that. Dad whispers: He is blind. An eye illness, not diagnosed early. That's how the dream began.",
+     "image": {
+      "prompt": "Ade holds out his hand for a handshake, looking confused. The drummer, in dark goggles, faces slightly away; his assistant gently lifts the drummer's hand towards Ade's. Dad leans to whisper in Ade's ear.",
+      "cast": [
+       "ade",
+       "dad"
+      ]
+     },
+     "sfx": [
+      "impact-hit"
+     ]
+    }
+   ],
+   "questionId": "W2W-02-09",
+   "spokenQuestion": "Ade's passion for becoming an ophthalmologist was stirred up by an event featuring a... school competition, blind drummer, dancing group, or famous doctor?",
+   "next": {
+    "title": "Dad's Promise and the Autopsy",
+    "text": "Next episode: Dad's biggest promise, and what really killed him."
+   }
+  },
+  {
+   "id": "w2w-ep14",
+   "episode": 14,
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "title": "Dad's Promise and the Autopsy",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode fourteen. Dad's Promise and the Autopsy.",
+   "previously": {
+    "text": "Previously: a blind drummer at Dad's company talent hunt sparked Ade's dream of becoming an eye doctor.",
+    "image": "w2w-ep13/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'I will sell my car and trek for you.'",
+     "style": "quote",
+     "text": "Dad was not poor, but not rich. They rented a house and owned a car. He'd say: I will sell my car and trek for you, so you can drive safely to your dreams.",
+     "image": {
+      "prompt": "Dad rests a hand on Ade's shoulder as they stand beside their modest family car outside a simple rented Nigerian house, Dad speaking earnestly, Ade listening.",
+      "cast": [
+       "dad",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Decision: Ade will live with Uncle Deji's family",
+     "style": "card",
+     "text": "That night, Dad's friends meet with Uncle Deji. Ade will live with his uncle's family. Uncle Deji was Dad's only sibling, and Ade's mother was an orphan.",
+     "image": {
+      "prompt": "Evening in a Nigerian living room: Uncle Deji and three older Nigerian men in traditional attire sit in a serious, quiet discussion. Ade listens from the doorway.",
+      "cast": [
+       "uncle-deji",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "David ≈ 15 · Simi: 11, just finished JSS2",
+     "style": "card",
+     "text": "Uncle Deji has two children. David, about fifteen, two years younger than Ade. And Simi, eleven, very nice, who just finished JSS2.",
+     "image": {
+      "prompt": "Two framed photographs on a living-room wall: one of a lanky, unsmiling 15-year-old Nigerian boy in a T-shirt (David), and one of Simi smiling warmly in a school uniform.",
+      "cast": [
+       "simi"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "Autopsy: asphyxia · airway obstruction",
+     "style": "stamp",
+     "text": "Then the autopsy: asphyxia, due to laryngospasm-induced airway obstruction. His airway closed, and no medical help came within thirty minutes.",
+     "image": {
+      "prompt": "A sombre still life: a medical autopsy report on a clipboard on a desk beside a simple anatomical diagram of the throat and airway, under a desk lamp. No people."
+     },
+     "sfx": [
+      "paper-rustle"
+     ]
+    }
+   ],
+   "questionId": "W2W-02-14",
+   "spokenQuestion": "The autopsy revealed that Ade's father died from... brain haemorrhage, a heart attack, airway obstruction, or car accident injuries?",
+   "next": {
+    "title": "Chapter 2 in 60 Seconds",
+    "label": "RECAP",
+    "text": "Next: all of chapter two, in sixty seconds."
+   }
+  },
+  {
+   "id": "w2w-ep15",
+   "episode": 15,
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "title": "Welcome to Uncle Deji's House",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode fifteen. Welcome to Uncle Deji's House.",
+   "previously": {
+    "text": "Previously: the autopsy showed airway obstruction, and Ade was to live with Uncle Deji's family.",
+    "image": "w2w-ep14/b2"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'Ekabo, baba okomi.'",
+     "style": "quote",
+     "text": "Chapter three. Ade arrives at his uncle's house. Mrs Deji embraces him in fluent Yoruba: Ekabo, baba okomi. Welcome.",
+     "image": {
+      "prompt": "The front of a comfortable Nigerian family house in the morning. Mrs Deji warmly embraces Ade at the door with a bright smile while Uncle Deji stands behind carrying a bag.",
+      "cast": [
+       "mrs-deji",
+       "ade",
+       "uncle-deji"
+      ]
+     },
+     "sfx": [
+      "reveal-shimmer"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "Simi = Ade's cousin sister",
+     "style": "card",
+     "text": "A fair, chubby girl takes his bag with a warm smile. Welcome, bro Ade. That's Simi, his cousin sister.",
+     "image": {
+      "prompt": "Inside a Nigerian home, Simi smiles warmly as she takes Ade's travel bag from him; Ade smiles and waves back.",
+      "cast": [
+       "simi",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "David: just got into university",
+     "style": "card",
+     "text": "And David? Uncle Deji says he has just gotten admission. He's in university now, and might come home anytime soon.",
+     "image": {
+      "prompt": "Uncle Deji walks Ade down a hallway of the house, talking proudly and gesturing; on the wall, a framed photo of a lanky teenage boy (David).",
+      "cast": [
+       "uncle-deji",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "Mrs Deji: lawyer + drinks business = bigger earner",
+     "style": "card",
+     "text": "Uncle Deji runs a small business and travels a lot. Mrs Deji is a lawyer with a drinks business. She earns more, and that makes her boss everyone around.",
+     "image": {
+      "prompt": "Mrs Deji stands confidently in her busy drinks shop stacked with crates of soft drinks, phone in hand, pointing and giving orders to a shop worker.",
+      "cast": [
+       "mrs-deji"
+      ]
+     },
+     "sfx": [
+      "cash"
+     ]
+    }
+   ],
+   "questionId": "W2W-03-01",
+   "spokenQuestion": "Mrs Deji embraced Ade and greeted him in Yoruba. What did she say? Pick from the four options on screen.",
+   "next": {
+    "title": "Question Time: Episodes 13–15",
+    "label": "QUIZ",
+    "text": "Next: question time! Five questions from episodes 13 to 15. Get ready.",
+    "image": "w2w-ep15/b1"
+   }
   }
  ]
 }

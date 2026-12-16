@@ -1,0 +1,135 @@
+{
+ "key": [
+  "JAMB-style question. Ahdeh's passion for becoming an ophthalmologist was stirred up by an event featuring a... school competition, blind drummer, dancing group, or famous doctor?",
+  "b8XX4QShLFkd3yZQlz8T",
+  1.1
+ ],
+ "duration": 12.872727272727271,
+ "words": [
+  {
+   "word": "JAMB-style",
+   "start": 0.0,
+   "end": 1.1636363636363636
+  },
+  {
+   "word": "question.",
+   "start": 1.2363636363636363,
+   "end": 2.327272727272727
+  },
+  {
+   "word": "Ade's",
+   "start": 2.4,
+   "end": 2.6909090909090905
+  },
+  {
+   "word": "passion",
+   "start": 2.7636363636363632,
+   "end": 3.127272727272727
+  },
+  {
+   "word": "for",
+   "start": 3.1999999999999997,
+   "end": 3.2727272727272725
+  },
+  {
+   "word": "becoming",
+   "start": 3.381818181818182,
+   "end": 3.6363636363636362
+  },
+  {
+   "word": "an",
+   "start": 3.709090909090909,
+   "end": 3.7818181818181817
+  },
+  {
+   "word": "ophthalmologist",
+   "start": 3.8545454545454545,
+   "end": 4.654545454545454
+  },
+  {
+   "word": "was",
+   "start": 5.018181818181818,
+   "end": 5.163636363636363
+  },
+  {
+   "word": "stirred",
+   "start": 5.236363636363635,
+   "end": 5.5272727272727264
+  },
+  {
+   "word": "up",
+   "start": 5.6,
+   "end": 5.745454545454545
+  },
+  {
+   "word": "by",
+   "start": 5.818181818181818,
+   "end": 5.890909090909091
+  },
+  {
+   "word": "an",
+   "start": 5.927272727272727,
+   "end": 5.963636363636363
+  },
+  {
+   "word": "event",
+   "start": 6.036363636363635,
+   "end": 6.3999999999999995
+  },
+  {
+   "word": "featuring",
+   "start": 6.472727272727273,
+   "end": 6.909090909090908
+  },
+  {
+   "word": "a...",
+   "start": 7.054545454545454,
+   "end": 7.927272727272727
+  },
+  {
+   "word": "school",
+   "start": 8.0,
+   "end": 8.072727272727272
+  },
+  {
+   "word": "competition,",
+   "start": 8.145454545454546,
+   "end": 9.127272727272725
+  },
+  {
+   "word": "blind",
+   "start": 9.163636363636362,
+   "end": 9.454545454545453
+  },
+  {
+   "word": "drummer,",
+   "start": 9.527272727272727,
+   "end": 10.218181818181817
+  },
+  {
+   "word": "dancing",
+   "start": 10.254545454545454,
+   "end": 10.618181818181817
+  },
+  {
+   "word": "group,",
+   "start": 10.69090909090909,
+   "end": 11.236363636363635
+  },
+  {
+   "word": "or",
+   "start": 11.272727272727272,
+   "end": 11.345454545454546
+  },
+  {
+   "word": "famous",
+   "start": 11.418181818181818,
+   "end": 11.709090909090909
+  },
+  {
+   "word": "doctor?",
+   "start": 11.781818181818181,
+   "end": 12.872727272727271
+  }
+ ]
+}

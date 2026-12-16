@@ -16,8 +16,18 @@ import v12 from '../public/audio/w2w-ep05/manifest.json';
 import v13 from '../public/audio/w2w-ep06/manifest.json';
 import v14 from '../public/audio/w2w-ep07/manifest.json';
 import v15 from '../public/audio/w2w-ep08/manifest.json';
-import v16 from '../public/audio/w2w-qt01/manifest.json';
-import v17 from '../public/audio/w2w-qt02/manifest.json';
+import v16 from '../public/audio/w2w-ep09/manifest.json';
+import v17 from '../public/audio/w2w-ep10/manifest.json';
+import v18 from '../public/audio/w2w-ep11/manifest.json';
+import v19 from '../public/audio/w2w-ep12/manifest.json';
+import v20 from '../public/audio/w2w-ep13/manifest.json';
+import v21 from '../public/audio/w2w-ep14/manifest.json';
+import v22 from '../public/audio/w2w-ep15/manifest.json';
+import v23 from '../public/audio/w2w-qt01/manifest.json';
+import v24 from '../public/audio/w2w-qt02/manifest.json';
+import v25 from '../public/audio/w2w-qt03/manifest.json';
+import v26 from '../public/audio/w2w-qt04/manifest.json';
+import v27 from '../public/audio/w2w-qt05/manifest.json';
 
 export const VIDEOS: Record<string, Scene[]> = {
 	'novel-switch': v0 as unknown as Scene[],
@@ -36,6 +46,16 @@ export const VIDEOS: Record<string, Scene[]> = {
 	'w2w-ep06': v13 as unknown as Scene[],
 	'w2w-ep07': v14 as unknown as Scene[],
 	'w2w-ep08': v15 as unknown as Scene[],
-	'w2w-qt01': v16 as unknown as Scene[],
-	'w2w-qt02': v17 as unknown as Scene[],
+	'w2w-ep09': v16 as unknown as Scene[],
+	'w2w-ep10': v17 as unknown as Scene[],
+	'w2w-ep11': v18 as unknown as Scene[],
+	'w2w-ep12': v19 as unknown as Scene[],
+	'w2w-ep13': v20 as unknown as Scene[],
+	'w2w-ep14': v21 as unknown as Scene[],
+	'w2w-ep15': v22 as unknown as Scene[],
+	'w2w-qt01': v23 as unknown as Scene[],
+	'w2w-qt02': v24 as unknown as Scene[],
+	'w2w-qt03': v25 as unknown as Scene[],
+	'w2w-qt04': v26 as unknown as Scene[],
+	'w2w-qt05': v27 as unknown as Scene[],
 };

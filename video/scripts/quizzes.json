@@ -92,6 +92,141 @@
      "why": "'The door was just partially closed so your voices echoed through.'"
     }
    ]
+  },
+  {
+   "id": "w2w-qt03",
+   "number": 3,
+   "episodes": [
+    7,
+    8,
+    9
+   ],
+   "chapter": 2,
+   "chapterTitle": "Reality Check · Fragility",
+   "music": "hype-afrobeats",
+   "questions": [
+    {
+     "id": "WTW-CH01-Q20",
+     "from": 7,
+     "spoken": "Why did Ade's father promise never to remarry?",
+     "why": "He was committed to spending time with Ade, every single day."
+    },
+    {
+     "id": "W2W-01-17",
+     "from": 8,
+     "spoken": "Who said: Hard work does not mean self-sabotage, Jerry?",
+     "why": "Dad said it, at the end of the Agbara and Ara story."
+    },
+    {
+     "id": "W2W-01-18",
+     "from": 8,
+     "spoken": "The story of Ara and Agbara shows the importance of...?",
+     "why": "Ara moved one block a day and won: discipline and consistency."
+    },
+    {
+     "id": "W2W-02-02",
+     "from": 9,
+     "spoken": "Uncle Deji told Ade that the doctors...?",
+     "why": "'The doctors tried. They could not save him.'"
+    },
+    {
+     "id": "W2W-02-FS02",
+     "from": 9,
+     "spoken": "The statement hit me like a wave. What figure of speech is that?",
+     "why": "It compares using 'like', so it's a simile."
+    }
+   ]
+  },
+  {
+   "id": "w2w-qt04",
+   "number": 4,
+   "episodes": [
+    10,
+    11,
+    12
+   ],
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "music": "hype-afrobeats",
+   "questions": [
+    {
+     "id": "W2W-02-04",
+     "from": 10,
+     "spoken": "Ade saw his father's body being wheeled to the...?",
+     "why": "Down the corridor, to the morgue."
+    },
+    {
+     "id": "WTW-CH02-Q22",
+     "from": 10,
+     "spoken": "I wanted to move but my legs refused to budge. What figure of speech?",
+     "why": "Legs can't 'refuse': a human action given to a thing = personification.",
+     "whySpoken": "Legs can't refuse. Giving a human action to a thing is personification."
+    },
+    {
+     "id": "W2W-02-05",
+     "from": 11,
+     "spoken": "Ade blamed himself for his father's death because he had...?",
+     "why": "'What if I had not... stressed him for an excursion?'",
+     "whySpoken": "What if I had not stressed him for an excursion?"
+    },
+    {
+     "id": "W2W-02-08",
+     "from": 11,
+     "spoken": "Ade's father was to be buried...?",
+     "why": "His body was kept in the mortuary, to be buried the next day."
+    },
+    {
+     "id": "WTW-CH02-Q26",
+     "from": 12,
+     "spoken": "In the doctor and patient game, what name did Ade call his father?",
+     "why": "'Oh! Mr Mike, would you like to visit one of our branches?'",
+     "whySpoken": "Oh, Mr Mike, would you like to visit one of our branches?"
+    }
+   ]
+  },
+  {
+   "id": "w2w-qt05",
+   "number": 5,
+   "episodes": [
+    13,
+    14,
+    15
+   ],
+   "chapter": 3,
+   "chapterTitle": "Fragility · The Tides",
+   "music": "hype-afrobeats",
+   "questions": [
+    {
+     "id": "WTW-CH02-Q08",
+     "from": 13,
+     "spoken": "At the company that hosted the talent hunt, Ade's father worked as a...?",
+     "why": "He worked there as a secretary."
+    },
+    {
+     "id": "WTW-CH02-Q04",
+     "from": 13,
+     "spoken": "Who said: Best dancers know when to leave the stage?",
+     "why": "Ade said it, applauding the blind drummer."
+    },
+    {
+     "id": "W2W-02-11",
+     "from": 14,
+     "spoken": "Ade's father said he would make Ade's dream happen, even if it meant he would...?",
+     "why": "'I will sell my car and trek for you.'"
+    },
+    {
+     "id": "W2W-02-13",
+     "from": 14,
+     "spoken": "Ade's mother was...?",
+     "why": "An orphan, so Uncle Deji was all the family Ade had."
+    },
+    {
+     "id": "W2W-03-03",
+     "from": 15,
+     "spoken": "Simi was Ade's...?",
+     "why": "'That's Simi, your cousin sister.'"
+    }
+   ]
   }
  ]
 }
