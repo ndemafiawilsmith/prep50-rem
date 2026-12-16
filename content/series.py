@@ -38,7 +38,14 @@ for i,(kind,ch,title,covers,facts,existing) in enumerate(E):
     if i==0: d,slot=START,"19:00"
     elif i<5: d,slot=START+dt.timedelta(days=1+(i-1)//2), SLOTS[(i-1)%2]
     else: d,slot=RESUME+dt.timedelta(days=(i-4)//2), SLOTS[(i-4)%2]
-    drive = "JAMB Novel Switch 01.mp4" if kind=="trailer" else f"{title.replace(':','')} {post:02d}.mp4".replace("?","")
+    # Drive names sort in watching order: "00 - JAMB Novel Switch", "Episode 01 - <title>", ...; Question Time and recaps
+    # live in their own folders with their own counters.
+    clean = lambda t: t.replace("?", "").replace(":", "")
+    if kind=="trailer": drive = "00 - JAMB Novel Switch.mp4"
+    elif kind=="episode": drive = f"Episode {ep:02d} - {clean(title)}.mp4"
+    elif kind=="quiz": nq = sum(1 for e in E[:i+1] if e[0]=="quiz"); drive = f"Question Time/Question Time {nq:02d} - Episodes {title.split('Episodes ')[1]}.mp4"
+    elif kind=="recap": drive = f"Recap {int(ch):02d} - Chapter {ch} in 60 Seconds.mp4"
+    else: drive = "Finale - The Whole Book in 90 Seconds.mp4"
     status = "on Drive" if title in DONE else ("ready" if kind=="quiz" and post==6 else ("rebuild (series format)" if existing else "new"))
     rows.append(dict(post=post,date=d.isoformat(),day=d.strftime("%a"),time=slot,label=label,kind=kind,chapters=ch,
         title=title,covers=covers,exam_facts=facts,next_teaser=nxt,drive_name=drive,existing_render=existing or "",status=status))
