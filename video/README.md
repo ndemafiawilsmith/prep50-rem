@@ -46,5 +46,17 @@ in `content/series.json` (`drive_name`).
 | 09 | Question Time/02 - Question Time (Ep 4-6).mp4 | out/w2w-qt02.mp4 |
 | 10 | Episode 07 - Failure Is Part of the Road.mp4 | out/w2w-ep07.mp4 |
 | 11 | Episode 08 - Ten Blocks, Ten Days.mp4 | out/w2w-ep08.mp4 |
+| 12 | Recap 01 - Chapter 1 in 60 Seconds.mp4 | not built yet |
+| 13 | Episode 09 - The Doctors Could Not Save Him.mp4 | out/w2w-ep09.mp4 |
+| 14 | Question Time/03 - Question Time (Ep 7-9).mp4 | out/w2w-qt03.mp4 |
+| 15 | Episode 10 - Don't Call Her Yet.mp4 | out/w2w-ep10.mp4 |
+| 16 | Episode 11 - Three Left, Only Two Returned.mp4 | out/w2w-ep11.mp4 |
+| 17 | Episode 12 - The Doctor and Patient Game.mp4 | out/w2w-ep12.mp4 |
+| 18 | Question Time/04 - Question Time (Ep 10-12).mp4 | out/w2w-qt04.mp4 |
+| 19 | Episode 13 - The Drummer Who Couldn't See.mp4 | out/w2w-ep13.mp4 |
+| 20 | Episode 14 - Dad's Promise and the Autopsy.mp4 | out/w2w-ep14.mp4 |
+| 21 | Recap 02 - Chapter 2 in 60 Seconds.mp4 | not built yet |
+| 22 | Episode 15 - Welcome to Uncle Deji's House.mp4 | out/w2w-ep15.mp4 |
+| 23 | Question Time/05 - Question Time (Ep 13-15).mp4 | out/w2w-qt05.mp4 |
 
 Upload with `scripts/drive-upload.sh out/<video>.mp4 "<Title NN>.mp4"`.
