@@ -27,6 +27,7 @@ The ElevenLabs key is injected by the cloud environment's network proxy and is n
 
 ## Google Drive
 Videos go in **Prep50 · Wounds to Wings / Wounds to Wings Videos** (folder ID `1qTDlN43flZyak6M5BNqydmLKBNFAu1jz`).
+Question Time videos go in the **Question Time** subfolder (folder ID `191YqsFYnV_Px8Da5mL-_2yP5FUg0M8d4`): `scripts/drive-upload.sh <file> "<name>" 191YqsFYnV_Px8Da5mL-_2yP5FUg0M8d4`.
 Name each upload `<Title> NN.mp4`, numbered in posting order:
 
 | # | Drive name | Source |
@@ -36,5 +37,11 @@ Name each upload `<Title> NN.mp4`, numbered in posting order:
 | 03 | 8 A's and a Zoo Trip 03.mp4 | out/w2w-ep02.mp4 (uploaded 2026-12-12) |
 | 04 | Seizure at the Wheel 04.mp4 | out/w2w-ep03.mp4 (uploaded 2026-12-12) |
 | 05 | Daddy, You Are Not Dying! 05.mp4 | out/w2w-ep04.mp4 (uploaded 2026-12-12) |
+| 06 | Question Time Episodes 1-3 06.mp4 (Question Time folder) | out/w2w-qt01.mp4 |
+| 07 | Success Without Greed 07.mp4 | out/w2w-ep05.mp4 |
+| 08 | Jerry's Stage Fright 08.mp4 | out/w2w-ep06.mp4 |
+| 09 | Question Time Episodes 4-6 09.mp4 (Question Time folder) | out/w2w-qt02.mp4 |
+| 10 | Failure Is Part of the Road 10.mp4 | out/w2w-ep07.mp4 |
+| 11 | Ten Blocks, Ten Days 11.mp4 | out/w2w-ep08.mp4 |
 
 Upload with `scripts/drive-upload.sh out/<video>.mp4 "<Title NN>.mp4"`.
