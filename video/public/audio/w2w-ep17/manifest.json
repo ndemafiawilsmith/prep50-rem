@@ -1,0 +1,1122 @@
+[
+ {
+  "id": "s1",
+  "visual": "ep-open",
+  "title": "Work or Skill?",
+  "image": "ill/w2w-ep17/b1.jpg",
+  "music": "story-emotional",
+  "text": "Wounds to Wings, episode seventeen. Work or Skill?.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 17,
+  "audio": "audio/w2w-ep17/s1.mp3",
+  "duration": 4.363636363636363,
+  "words": [
+   {
+    "word": "Wounds",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "to",
+    "start": 0.4363636363636363,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "Wings,",
+    "start": 0.5818181818181818,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "episode",
+    "start": 1.3090909090909089,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "seventeen.",
+    "start": 1.7454545454545451,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "Work",
+    "start": 2.9818181818181815,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "or",
+    "start": 3.5636363636363635,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "Skill?.",
+    "start": 3.7818181818181817,
+    "end": 4.363636363636363
+   }
+  ]
+ },
+ {
+  "id": "prev",
+  "visual": "ep-prev",
+  "image": "ill/w2w-ep16/b4.jpg",
+  "text": "Previously: Mrs Deji said her husband paid only thirty percent, and Uncle Deji blocked Ade's supermarket job.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 17,
+  "audio": "audio/w2w-ep17/prev.mp3",
+  "duration": 7.709090909090909,
+  "words": [
+   {
+    "word": "Previously:",
+    "start": 0.0,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "Mrs",
+    "start": 1.1636363636363636,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "Deji",
+    "start": 1.4545454545454546,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "said",
+    "start": 1.9272727272727272,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "her",
+    "start": 2.109090909090909,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "husband",
+    "start": 2.2909090909090906,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "paid",
+    "start": 2.7636363636363632,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "only",
+    "start": 2.9818181818181815,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "thirty",
+    "start": 3.3454545454545452,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "percent,",
+    "start": 4.072727272727273,
+    "end": 4.557272727272727
+   },
+   {
+    "word": "and",
+    "start": 4.606363636363636,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "Uncle",
+    "start": 4.727272727272727,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "Deji",
+    "start": 5.018181818181818,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "blocked",
+    "start": 5.5636363636363635,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "Ade's",
+    "start": 5.818181818181818,
+    "end": 6.1090909090909085
+   },
+   {
+    "word": "supermarket",
+    "start": 6.254545454545454,
+    "end": 6.763636363636364
+   },
+   {
+    "word": "job.",
+    "start": 7.199999999999999,
+    "end": 7.709090909090909
+   }
+  ]
+ },
+ {
+  "id": "b1",
+  "visual": "ill-beat",
+  "beat": 0,
+  "image": "ill/w2w-ep17/b1.jpg",
+  "text": "One Saturday after breakfast, they call Ade to the dining room. Uncle Deji is travelling for a business deal, this time for about nine months.",
+  "card": "Uncle Deji travels: about nine months",
+  "style": "card",
+  "sfx": [],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 17,
+  "audio": "audio/w2w-ep17/b1.mp3",
+  "duration": 9.09090909090909,
+  "words": [
+   {
+    "word": "One",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "Saturday",
+    "start": 0.5090909090909091,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "after",
+    "start": 0.7999999999999999,
+    "end": 1.0181818181818183
+   },
+   {
+    "word": "breakfast,",
+    "start": 1.0909090909090908,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "they",
+    "start": 2.0363636363636366,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "call",
+    "start": 2.218181818181818,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "Ade",
+    "start": 2.4,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "to",
+    "start": 2.727272727272727,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "the",
+    "start": 2.8363636363636364,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "dining",
+    "start": 2.9454545454545453,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "room.",
+    "start": 3.3454545454545452,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "Uncle",
+    "start": 4.29090909090909,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "Deji",
+    "start": 4.509090909090909,
+    "end": 4.8
+   },
+   {
+    "word": "is",
+    "start": 4.909090909090909,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "travelling",
+    "start": 5.09090909090909,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "for",
+    "start": 5.49090909090909,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "a",
+    "start": 5.6,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "business",
+    "start": 5.8545454545454545,
+    "end": 6.036363636363635
+   },
+   {
+    "word": "deal,",
+    "start": 6.1090909090909085,
+    "end": 6.727272727272727
+   },
+   {
+    "word": "this",
+    "start": 6.763636363636364,
+    "end": 6.909090909090908
+   },
+   {
+    "word": "time",
+    "start": 6.981818181818181,
+    "end": 7.2727272727272725
+   },
+   {
+    "word": "for",
+    "start": 7.309090909090908,
+    "end": 7.345454545454545
+   },
+   {
+    "word": "about",
+    "start": 7.418181818181818,
+    "end": 7.781818181818181
+   },
+   {
+    "word": "nine",
+    "start": 7.927272727272727,
+    "end": 8.072727272727272
+   },
+   {
+    "word": "months.",
+    "start": 8.545454545454545,
+    "end": 9.09090909090909
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "visual": "ill-beat",
+  "beat": 1,
+  "image": "ill/w2w-ep17/b2.jpg",
+  "text": "They give him a choice: work and save for school, or learn a skill. You can work in my shop, Mrs Deji offers.",
+  "card": "Work and save, or learn a skill?",
+  "style": "card",
+  "sfx": [],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 17,
+  "audio": "audio/w2w-ep17/b2.mp3",
+  "duration": 8.072727272727272,
+  "words": [
+   {
+    "word": "They",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "give",
+    "start": 0.21818181818181814,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "him",
+    "start": 0.4363636363636363,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "a",
+    "start": 0.5818181818181818,
+    "end": 0.6545454545454544
+   },
+   {
+    "word": "choice:",
+    "start": 0.8727272727272726,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "work",
+    "start": 1.6727272727272726,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "and",
+    "start": 2.109090909090909,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "save",
+    "start": 2.2545454545454544,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "for",
+    "start": 2.545454545454545,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "school,",
+    "start": 2.6909090909090905,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "or",
+    "start": 3.4909090909090903,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "learn",
+    "start": 3.6363636363636362,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "a",
+    "start": 3.8545454545454545,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "skill.",
+    "start": 4.0,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "You",
+    "start": 5.09090909090909,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "can",
+    "start": 5.236363636363635,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "work",
+    "start": 5.381818181818181,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "in",
+    "start": 5.5636363636363635,
+    "end": 5.6
+   },
+   {
+    "word": "my",
+    "start": 5.672727272727273,
+    "end": 5.818181818181818
+   },
+   {
+    "word": "shop,",
+    "start": 5.999999999999999,
+    "end": 6.472727272727273
+   },
+   {
+    "word": "Mrs",
+    "start": 6.581818181818181,
+    "end": 6.763636363636364
+   },
+   {
+    "word": "Deji",
+    "start": 6.836363636363635,
+    "end": 7.127272727272727
+   },
+   {
+    "word": "offers.",
+    "start": 7.199999999999999,
+    "end": 8.072727272727272
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "visual": "ill-beat",
+  "beat": 2,
+  "image": "ill/w2w-ep17/b3.jpg",
+  "text": "Ade chooses the skill. With my skill, I can be independent. If I just work for money now, I can easily be replaced. Uncle Deji is impressed: That's very smart of you.",
+  "card": "'With my skill, I can be independent.'",
+  "style": "quote",
+  "sfx": [
+   "reveal-shimmer"
+  ],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 17,
+  "audio": "audio/w2w-ep17/b3.mp3",
+  "duration": 12.145454545454545,
+  "words": [
+   {
+    "word": "Ade",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "chooses",
+    "start": 0.4363636363636363,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "the",
+    "start": 0.8727272727272726,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "skill.",
+    "start": 1.0181818181818183,
+    "end": 1.939090909090909
+   },
+   {
+    "word": "With",
+    "start": 1.9881818181818178,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "my",
+    "start": 2.109090909090909,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "skill,",
+    "start": 2.4,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "I",
+    "start": 2.9818181818181815,
+    "end": 3.03
+   },
+   {
+    "word": "can",
+    "start": 3.0790909090909087,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "be",
+    "start": 3.1999999999999997,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "independent.",
+    "start": 3.3454545454545452,
+    "end": 4.472727272727273
+   },
+   {
+    "word": "If",
+    "start": 4.509090909090909,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "I",
+    "start": 4.727272727272727,
+    "end": 4.763636363636364
+   },
+   {
+    "word": "just",
+    "start": 4.8,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "work",
+    "start": 5.054545454545454,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "for",
+    "start": 5.236363636363635,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "money",
+    "start": 5.454545454545454,
+    "end": 5.6
+   },
+   {
+    "word": "now,",
+    "start": 5.8545454545454545,
+    "end": 6.181818181818181
+   },
+   {
+    "word": "I",
+    "start": 6.254545454545454,
+    "end": 6.327272727272727
+   },
+   {
+    "word": "can",
+    "start": 6.3999999999999995,
+    "end": 6.472727272727273
+   },
+   {
+    "word": "easily",
+    "start": 6.545454545454545,
+    "end": 6.836363636363635
+   },
+   {
+    "word": "be",
+    "start": 6.909090909090908,
+    "end": 6.981818181818181
+   },
+   {
+    "word": "replaced.",
+    "start": 7.054545454545454,
+    "end": 8.181818181818182
+   },
+   {
+    "word": "Uncle",
+    "start": 8.218181818181817,
+    "end": 8.436363636363636
+   },
+   {
+    "word": "Deji",
+    "start": 8.509090909090908,
+    "end": 8.872727272727271
+   },
+   {
+    "word": "is",
+    "start": 8.945454545454545,
+    "end": 9.018181818181818
+   },
+   {
+    "word": "impressed:",
+    "start": 9.127272727272725,
+    "end": 10.157272727272726
+   },
+   {
+    "word": "That's",
+    "start": 10.206363636363635,
+    "end": 10.47272727272727
+   },
+   {
+    "word": "very",
+    "start": 10.545454545454545,
+    "end": 10.836363636363636
+   },
+   {
+    "word": "smart",
+    "start": 10.909090909090908,
+    "end": 11.2
+   },
+   {
+    "word": "of",
+    "start": 11.272727272727272,
+    "end": 11.345454545454546
+   },
+   {
+    "word": "you.",
+    "start": 11.418181818181818,
+    "end": 12.145454545454545
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "visual": "ill-beat",
+  "beat": 3,
+  "image": "ill/w2w-ep17/b4.jpg",
+  "text": "The next week, Uncle Deji travels abroad, and Ade starts graphic design training. His boss, Mr Gideon, never ignores a question, however small.",
+  "card": "Graphic design · boss: Mr Gideon",
+  "style": "card",
+  "sfx": [],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 17,
+  "audio": "audio/w2w-ep17/b4.mp3",
+  "duration": 10.109090909090908,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.07272727272727272
+   },
+   {
+    "word": "next",
+    "start": 0.14545454545454545,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "week,",
+    "start": 0.5818181818181818,
+    "end": 1.0181818181818183
+   },
+   {
+    "word": "Uncle",
+    "start": 1.0909090909090908,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "Deji",
+    "start": 1.3090909090909089,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "travels",
+    "start": 1.6727272727272726,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "abroad,",
+    "start": 2.0363636363636366,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "and",
+    "start": 2.909090909090909,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "Ade",
+    "start": 3.0545454545454542,
+    "end": 3.309090909090909
+   },
+   {
+    "word": "starts",
+    "start": 3.3454545454545452,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "graphic",
+    "start": 3.8545454545454545,
+    "end": 4.0
+   },
+   {
+    "word": "design",
+    "start": 4.072727272727273,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "training.",
+    "start": 4.945454545454545,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "His",
+    "start": 5.6,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "boss,",
+    "start": 5.745454545454545,
+    "end": 6.181818181818181
+   },
+   {
+    "word": "Mr",
+    "start": 6.218181818181818,
+    "end": 6.3999999999999995
+   },
+   {
+    "word": "Gideon,",
+    "start": 6.472727272727273,
+    "end": 7.163636363636363
+   },
+   {
+    "word": "never",
+    "start": 7.199999999999999,
+    "end": 7.49090909090909
+   },
+   {
+    "word": "ignores",
+    "start": 7.5636363636363635,
+    "end": 7.8545454545454545
+   },
+   {
+    "word": "a",
+    "start": 7.89090909090909,
+    "end": 7.927272727272727
+   },
+   {
+    "word": "question,",
+    "start": 8.0,
+    "end": 8.618181818181817
+   },
+   {
+    "word": "however",
+    "start": 8.654545454545454,
+    "end": 9.09090909090909
+   },
+   {
+    "word": "small.",
+    "start": 9.163636363636362,
+    "end": 10.109090909090908
+   }
+  ]
+ },
+ {
+  "id": "q",
+  "visual": "ep-quiz-q",
+  "quiz": {
+   "question": "Ade chose to learn a skill because with it he could be ...",
+   "options": {
+    "A": "Highly paid",
+    "B": "Independent",
+    "C": "Famous",
+    "D": "Respected"
+   },
+   "answer": "B"
+  },
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 17,
+  "text": "JAMB-style question. Ade chose to learn a skill because with it he could be... highly paid, independent, famous, or respected?",
+  "audio": "audio/w2w-ep17/q.mp3",
+  "duration": 10.327272727272726,
+  "words": [
+   {
+    "word": "JAMB-style",
+    "start": 0.0,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "question.",
+    "start": 1.5636363636363635,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "Ade",
+    "start": 2.6181818181818177,
+    "end": 2.8727272727272726
+   },
+   {
+    "word": "chose",
+    "start": 2.909090909090909,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "to",
+    "start": 3.1999999999999997,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "learn",
+    "start": 3.381818181818182,
+    "end": 3.4909090909090903
+   },
+   {
+    "word": "a",
+    "start": 3.527272727272727,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "skill",
+    "start": 3.6363636363636362,
+    "end": 4.0
+   },
+   {
+    "word": "because",
+    "start": 4.072727272727273,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "with",
+    "start": 4.436363636363636,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "it",
+    "start": 4.654545454545454,
+    "end": 4.8
+   },
+   {
+    "word": "he",
+    "start": 4.872727272727273,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "could",
+    "start": 5.127272727272727,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "be...",
+    "start": 5.309090909090909,
+    "end": 6.181818181818181
+   },
+   {
+    "word": "highly",
+    "start": 6.254545454545454,
+    "end": 6.472727272727273
+   },
+   {
+    "word": "paid,",
+    "start": 6.545454545454545,
+    "end": 7.248181818181817
+   },
+   {
+    "word": "independent,",
+    "start": 7.297272727272726,
+    "end": 8.254545454545454
+   },
+   {
+    "word": "famous,",
+    "start": 8.29090909090909,
+    "end": 8.993636363636364
+   },
+   {
+    "word": "or",
+    "start": 9.042727272727271,
+    "end": 9.09090909090909
+   },
+   {
+    "word": "respected?",
+    "start": 9.2,
+    "end": 10.327272727272726
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "visual": "ep-quiz-a",
+  "quiz": {
+   "question": "Ade chose to learn a skill because with it he could be ...",
+   "options": {
+    "A": "Highly paid",
+    "B": "Independent",
+    "C": "Famous",
+    "D": "Respected"
+   },
+   "answer": "B"
+  },
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 17,
+  "text": "The answer is B. Independent. This exact question is on the Prep50 app.",
+  "audio": "audio/w2w-ep17/a.mp3",
+  "duration": 6.181818181818181,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.07272727272727272
+   },
+   {
+    "word": "answer",
+    "start": 0.21818181818181814,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "is",
+    "start": 0.6545454545454544,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "B.",
+    "start": 0.8727272727272726,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "Independent.",
+    "start": 1.9636363636363636,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "This",
+    "start": 2.9818181818181815,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "exact",
+    "start": 3.2727272727272725,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "question",
+    "start": 3.7818181818181817,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "is",
+    "start": 4.29090909090909,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "on",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "the",
+    "start": 4.581818181818181,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "Prep50",
+    "start": 4.727272727272727,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "app.",
+    "start": 5.309090909090909,
+    "end": 6.181818181818181
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "visual": "ep-next",
+  "title": "Amaka's Nursing Books",
+  "line1": null,
+  "image": "ill/w2w-ep18/b1.jpg",
+  "text": "Next episode: a new friend, and the books that keep Ade's dream alive.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 17,
+  "audio": "audio/w2w-ep17/next.mp3",
+  "duration": 5.381818181818181,
+  "words": [
+   {
+    "word": "Next",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "episode:",
+    "start": 0.36363636363636365,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "a",
+    "start": 1.3454545454545452,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "new",
+    "start": 1.4545454545454546,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "friend,",
+    "start": 1.7454545454545451,
+    "end": 2.4
+   },
+   {
+    "word": "and",
+    "start": 2.4727272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "the",
+    "start": 2.5818181818181816,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "books",
+    "start": 2.7636363636363632,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "that",
+    "start": 3.0545454545454542,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "keep",
+    "start": 3.2727272727272725,
+    "end": 3.4909090909090903
+   },
+   {
+    "word": "Ade's",
+    "start": 3.5999999999999996,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "dream",
+    "start": 4.0,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "alive.",
+    "start": 4.363636363636363,
+    "end": 5.381818181818181
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-ep17/cta.mp3",
+  "duration": 5.745454545454545,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.21818181818181814
+   },
+   {
+    "word": "for",
+    "start": 0.36363636363636365,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "the",
+    "start": 0.4727272727272727,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "next",
+    "start": 0.5818181818181818,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "episode.",
+    "start": 0.8727272727272726,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "And",
+    "start": 1.9636363636363636,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "practise",
+    "start": 2.109090909090909,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "every",
+    "start": 2.6909090909090905,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "Wounds",
+    "start": 3.0545454545454542,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "to",
+    "start": 3.309090909090909,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "Wings",
+    "start": 3.4181818181818175,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "question",
+    "start": 3.709090909090909,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "on",
+    "start": 4.254545454545454,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "the",
+    "start": 4.363636363636363,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "Prep50",
+    "start": 4.509090909090909,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "app.",
+    "start": 5.163636363636363,
+    "end": 5.745454545454545
+   }
+  ]
+ }
+]

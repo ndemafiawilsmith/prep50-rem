@@ -1,0 +1,1249 @@
+[
+ {
+  "id": "s1",
+  "visual": "ep-open",
+  "title": "The Night Hustle",
+  "image": "ill/w2w-ep20/b1.jpg",
+  "music": "story-emotional",
+  "text": "Wounds to Wings, episode twenty. The Night Hustle.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 20,
+  "audio": "audio/w2w-ep20/s1.mp3",
+  "duration": 3.8545454545454545,
+  "words": [
+   {
+    "word": "Wounds",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "to",
+    "start": 0.36363636363636365,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "Wings,",
+    "start": 0.5090909090909091,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "episode",
+    "start": 1.2363636363636363,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "twenty.",
+    "start": 1.7454545454545451,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "The",
+    "start": 2.7636363636363632,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "Night",
+    "start": 2.9818181818181815,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "Hustle.",
+    "start": 3.2727272727272725,
+    "end": 3.8545454545454545
+   }
+  ]
+ },
+ {
+  "id": "prev",
+  "visual": "ep-prev",
+  "image": "ill/w2w-ep19/b3.jpg",
+  "text": "Previously: no laptop, so Ade left training to work two months in Mrs Deji's drinks shop, for thirty thousand naira.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 20,
+  "audio": "audio/w2w-ep20/prev.mp3",
+  "duration": 8.29090909090909,
+  "words": [
+   {
+    "word": "Previously:",
+    "start": 0.0,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "no",
+    "start": 1.3818181818181816,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "laptop,",
+    "start": 1.5999999999999999,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "so",
+    "start": 2.4,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "Ade",
+    "start": 2.6181818181818177,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "left",
+    "start": 2.9454545454545453,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "training",
+    "start": 3.127272727272727,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "to",
+    "start": 3.6363636363636362,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "work",
+    "start": 3.8545454545454545,
+    "end": 4.0
+   },
+   {
+    "word": "two",
+    "start": 4.072727272727273,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "months",
+    "start": 4.29090909090909,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "in",
+    "start": 4.654545454545454,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "Mrs",
+    "start": 4.8,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "Deji's",
+    "start": 5.127272727272727,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "drinks",
+    "start": 5.5272727272727264,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "shop,",
+    "start": 5.818181818181818,
+    "end": 6.29090909090909
+   },
+   {
+    "word": "for",
+    "start": 6.327272727272727,
+    "end": 6.545454545454545
+   },
+   {
+    "word": "thirty",
+    "start": 6.581818181818181,
+    "end": 6.909090909090908
+   },
+   {
+    "word": "thousand",
+    "start": 6.981818181818181,
+    "end": 7.345454545454545
+   },
+   {
+    "word": "naira.",
+    "start": 7.381818181818181,
+    "end": 8.29090909090909
+   }
+  ]
+ },
+ {
+  "id": "b1",
+  "visual": "ill-beat",
+  "beat": 0,
+  "image": "ill/w2w-ep20/b1.jpg",
+  "text": "The shop closes at seven p.m. Ade asks the manager, Mr Moses, to let him sell a pack of drinks on the street and pay back after. Mr Moses agrees: If you will not disappoint, then that's fine by me.",
+  "card": "'If you will not disappoint, then that's fine by me.'",
+  "style": "quote",
+  "sfx": [
+   "cash"
+  ],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 20,
+  "audio": "audio/w2w-ep20/b1.mp3",
+  "duration": 13.6,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "shop",
+    "start": 0.21818181818181814,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "closes",
+    "start": 0.4727272727272727,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "at",
+    "start": 0.9818181818181818,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "seven",
+    "start": 1.2363636363636363,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "p.m.",
+    "start": 1.4545454545454546,
+    "end": 2.4
+   },
+   {
+    "word": "Ade",
+    "start": 2.4727272727272727,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "asks",
+    "start": 2.8363636363636364,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "the",
+    "start": 3.127272727272727,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "manager,",
+    "start": 3.2727272727272725,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "Mr",
+    "start": 3.8909090909090907,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "Moses,",
+    "start": 4.145454545454545,
+    "end": 4.836363636363636
+   },
+   {
+    "word": "to",
+    "start": 4.872727272727273,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "let",
+    "start": 5.018181818181818,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "him",
+    "start": 5.163636363636363,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "sell",
+    "start": 5.381818181818181,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "a",
+    "start": 5.6,
+    "end": 5.6481818181818175
+   },
+   {
+    "word": "pack",
+    "start": 5.697272727272727,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "of",
+    "start": 5.818181818181818,
+    "end": 5.963636363636363
+   },
+   {
+    "word": "drinks",
+    "start": 5.999999999999999,
+    "end": 6.254545454545454
+   },
+   {
+    "word": "on",
+    "start": 6.29090909090909,
+    "end": 6.327272727272727
+   },
+   {
+    "word": "the",
+    "start": 6.3999999999999995,
+    "end": 6.472727272727273
+   },
+   {
+    "word": "street",
+    "start": 6.545454545454545,
+    "end": 6.909090909090908
+   },
+   {
+    "word": "and",
+    "start": 6.981818181818181,
+    "end": 7.054545454545454
+   },
+   {
+    "word": "pay",
+    "start": 7.127272727272727,
+    "end": 7.2727272727272725
+   },
+   {
+    "word": "back",
+    "start": 7.381818181818181,
+    "end": 7.49090909090909
+   },
+   {
+    "word": "after.",
+    "start": 7.636363636363636,
+    "end": 8.533636363636363
+   },
+   {
+    "word": "Mr",
+    "start": 8.557272727272727,
+    "end": 8.727272727272727
+   },
+   {
+    "word": "Moses",
+    "start": 8.799999999999999,
+    "end": 9.09090909090909
+   },
+   {
+    "word": "agrees:",
+    "start": 9.163636363636362,
+    "end": 10.218181818181817
+   },
+   {
+    "word": "If",
+    "start": 10.254545454545454,
+    "end": 10.399999999999999
+   },
+   {
+    "word": "you",
+    "start": 10.436363636363636,
+    "end": 10.47272727272727
+   },
+   {
+    "word": "will",
+    "start": 10.545454545454545,
+    "end": 10.618181818181817
+   },
+   {
+    "word": "not",
+    "start": 10.727272727272727,
+    "end": 10.836363636363636
+   },
+   {
+    "word": "disappoint,",
+    "start": 10.909090909090908,
+    "end": 11.6
+   },
+   {
+    "word": "then",
+    "start": 11.636363636363637,
+    "end": 11.781818181818181
+   },
+   {
+    "word": "that's",
+    "start": 11.854545454545454,
+    "end": 11.999999999999998
+   },
+   {
+    "word": "fine",
+    "start": 12.07272727272727,
+    "end": 12.29090909090909
+   },
+   {
+    "word": "by",
+    "start": 12.4,
+    "end": 12.509090909090908
+   },
+   {
+    "word": "me.",
+    "start": 13.018181818181818,
+    "end": 13.6
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "visual": "ill-beat",
+  "beat": 1,
+  "image": "ill/w2w-ep20/b2.jpg",
+  "text": "Night after night, he sells drinks in pieces under the streetlights. By the last week of the two months, he has made nine thousand naira.",
+  "card": "Night sales: ₦9,000 so far",
+  "style": "card",
+  "sfx": [],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 20,
+  "audio": "audio/w2w-ep20/b2.mp3",
+  "duration": 9.163636363636362,
+  "words": [
+   {
+    "word": "Night",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "after",
+    "start": 0.4363636363636363,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "night,",
+    "start": 0.7999999999999999,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "he",
+    "start": 1.4545454545454546,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "sells",
+    "start": 1.5999999999999999,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "drinks",
+    "start": 1.9636363636363636,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "in",
+    "start": 2.3636363636363633,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "pieces",
+    "start": 2.727272727272727,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "under",
+    "start": 3.0545454545454542,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "the",
+    "start": 3.2727272727272725,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "streetlights.",
+    "start": 3.4181818181818175,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "By",
+    "start": 4.727272727272727,
+    "end": 4.8
+   },
+   {
+    "word": "the",
+    "start": 4.872727272727273,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "last",
+    "start": 5.09090909090909,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "week",
+    "start": 5.309090909090909,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "of",
+    "start": 5.49090909090909,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "the",
+    "start": 5.6,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "two",
+    "start": 5.745454545454545,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "months,",
+    "start": 5.963636363636363,
+    "end": 6.581818181818181
+   },
+   {
+    "word": "he",
+    "start": 6.618181818181818,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "has",
+    "start": 6.8,
+    "end": 6.909090909090908
+   },
+   {
+    "word": "made",
+    "start": 7.054545454545454,
+    "end": 7.199999999999999
+   },
+   {
+    "word": "nine",
+    "start": 7.2727272727272725,
+    "end": 7.5636363636363635
+   },
+   {
+    "word": "thousand",
+    "start": 7.599999999999999,
+    "end": 8.0
+   },
+   {
+    "word": "naira.",
+    "start": 8.036363636363635,
+    "end": 9.163636363636362
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "visual": "ill-beat",
+  "beat": 2,
+  "image": "ill/w2w-ep20/b3.jpg",
+  "text": "One night, a kind man asks why he's selling at such an hour. Ade explains his plan. The man, Mr Fredrick, promises him five thousand naira.",
+  "card": "Mr Fredrick: ₦5,000",
+  "style": "card",
+  "sfx": [],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 20,
+  "audio": "audio/w2w-ep20/b3.mp3",
+  "duration": 10.399999999999999,
+  "words": [
+   {
+    "word": "One",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "night,",
+    "start": 0.2909090909090909,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "a",
+    "start": 0.8727272727272726,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "kind",
+    "start": 1.0909090909090908,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "man",
+    "start": 1.3090909090909089,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "asks",
+    "start": 1.5999999999999999,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "why",
+    "start": 2.0363636363636366,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "he's",
+    "start": 2.327272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "selling",
+    "start": 2.6909090909090905,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "at",
+    "start": 2.909090909090909,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "such",
+    "start": 3.0545454545454542,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "an",
+    "start": 3.2727272727272725,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "hour.",
+    "start": 3.4909090909090903,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "Ade",
+    "start": 4.29090909090909,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "explains",
+    "start": 4.654545454545454,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "his",
+    "start": 5.2727272727272725,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "plan.",
+    "start": 5.5636363636363635,
+    "end": 6.254545454545454
+   },
+   {
+    "word": "The",
+    "start": 6.327272727272727,
+    "end": 6.3999999999999995
+   },
+   {
+    "word": "man,",
+    "start": 6.472727272727273,
+    "end": 6.981818181818181
+   },
+   {
+    "word": "Mr",
+    "start": 7.018181818181818,
+    "end": 7.199999999999999
+   },
+   {
+    "word": "Fredrick,",
+    "start": 7.2727272727272725,
+    "end": 8.072727272727272
+   },
+   {
+    "word": "promises",
+    "start": 8.145454545454546,
+    "end": 8.509090909090908
+   },
+   {
+    "word": "him",
+    "start": 8.654545454545454,
+    "end": 8.799999999999999
+   },
+   {
+    "word": "five",
+    "start": 8.872727272727271,
+    "end": 9.09090909090909
+   },
+   {
+    "word": "thousand",
+    "start": 9.163636363636362,
+    "end": 9.527272727272727
+   },
+   {
+    "word": "naira.",
+    "start": 9.563636363636363,
+    "end": 10.399999999999999
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "visual": "ill-beat",
+  "beat": 3,
+  "image": "ill/w2w-ep20/b4.jpg",
+  "text": "Mr Gideon is impressed, and quotes a Yoruba proverb: The child who spreads his arms is the one we carry. Then he adds the last six thousand naira himself.",
+  "card": "'The child who spreads his arms is the one we carry.'",
+  "style": "quote",
+  "sfx": [
+   "rm-yippee"
+  ],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 20,
+  "audio": "audio/w2w-ep20/b4.mp3",
+  "duration": 10.618181818181817,
+  "words": [
+   {
+    "word": "Mr",
+    "start": 0.0,
+    "end": 0.21818181818181814
+   },
+   {
+    "word": "Gideon",
+    "start": 0.36363636363636365,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "is",
+    "start": 0.7999999999999999,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "impressed,",
+    "start": 0.9454545454545454,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "and",
+    "start": 1.8181818181818181,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "quotes",
+    "start": 1.9636363636363636,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "a",
+    "start": 2.2545454545454544,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "Yoruba",
+    "start": 2.4,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "proverb:",
+    "start": 2.8363636363636364,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "The",
+    "start": 3.9272727272727272,
+    "end": 4.0
+   },
+   {
+    "word": "child",
+    "start": 4.181818181818181,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "who",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "spreads",
+    "start": 4.581818181818181,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "his",
+    "start": 4.9818181818181815,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "arms",
+    "start": 5.163636363636363,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "is",
+    "start": 5.6,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "the",
+    "start": 5.745454545454545,
+    "end": 5.818181818181818
+   },
+   {
+    "word": "one",
+    "start": 5.890909090909091,
+    "end": 6.036363636363635
+   },
+   {
+    "word": "we",
+    "start": 6.1090909090909085,
+    "end": 6.254545454545454
+   },
+   {
+    "word": "carry.",
+    "start": 6.6909090909090905,
+    "end": 7.163636363636363
+   },
+   {
+    "word": "Then",
+    "start": 7.199999999999999,
+    "end": 7.5636363636363635
+   },
+   {
+    "word": "he",
+    "start": 7.636363636363636,
+    "end": 7.781818181818181
+   },
+   {
+    "word": "adds",
+    "start": 7.8545454545454545,
+    "end": 8.0
+   },
+   {
+    "word": "the",
+    "start": 8.072727272727272,
+    "end": 8.218181818181817
+   },
+   {
+    "word": "last",
+    "start": 8.363636363636362,
+    "end": 8.509090909090908
+   },
+   {
+    "word": "six",
+    "start": 8.618181818181817,
+    "end": 8.727272727272727
+   },
+   {
+    "word": "thousand",
+    "start": 8.763636363636364,
+    "end": 9.09090909090909
+   },
+   {
+    "word": "naira",
+    "start": 9.127272727272725,
+    "end": 9.381818181818181
+   },
+   {
+    "word": "himself.",
+    "start": 9.454545454545453,
+    "end": 10.618181818181817
+   }
+  ]
+ },
+ {
+  "id": "q",
+  "visual": "ep-quiz-q",
+  "quiz": {
+   "question": "Ade negotiated with the manager to allow him to sell drinks on the street by getting a pack and paying back after sales; the manager's name was ...",
+   "options": {
+    "A": "Mr Nagoma",
+    "B": "Mr Gideon",
+    "C": "Mr Moses",
+    "D": "Mr Fredrick"
+   },
+   "answer": "C"
+  },
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 20,
+  "text": "JAMB-style question. The manager who let Ade sell drinks on the street and pay back after sales was... Mr Nagoma, Mr Gideon, Mr Moses, or Mr Fredrick?",
+  "audio": "audio/w2w-ep20/q.mp3",
+  "duration": 12.945454545454545,
+  "words": [
+   {
+    "word": "JAMB-style",
+    "start": 0.0,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "question.",
+    "start": 1.2363636363636363,
+    "end": 2.4
+   },
+   {
+    "word": "The",
+    "start": 2.4727272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "manager",
+    "start": 2.7636363636363632,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "who",
+    "start": 3.0545454545454542,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "let",
+    "start": 3.1999999999999997,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "Ade",
+    "start": 3.4181818181818175,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "sell",
+    "start": 3.9272727272727272,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "drinks",
+    "start": 4.145454545454545,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "on",
+    "start": 4.472727272727273,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "the",
+    "start": 4.581818181818181,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "street",
+    "start": 4.8,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "and",
+    "start": 5.2727272727272725,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "pay",
+    "start": 5.49090909090909,
+    "end": 5.6
+   },
+   {
+    "word": "back",
+    "start": 5.709090909090909,
+    "end": 5.818181818181818
+   },
+   {
+    "word": "after",
+    "start": 5.890909090909091,
+    "end": 6.181818181818181
+   },
+   {
+    "word": "sales",
+    "start": 6.436363636363636,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "was...",
+    "start": 7.236363636363635,
+    "end": 7.8181818181818175
+   },
+   {
+    "word": "Mr",
+    "start": 7.8545454545454545,
+    "end": 8.072727272727272
+   },
+   {
+    "word": "Nagoma,",
+    "start": 8.109090909090908,
+    "end": 8.981818181818182
+   },
+   {
+    "word": "Mr",
+    "start": 9.018181818181818,
+    "end": 9.236363636363636
+   },
+   {
+    "word": "Gideon,",
+    "start": 9.309090909090909,
+    "end": 10.072727272727272
+   },
+   {
+    "word": "Mr",
+    "start": 10.109090909090908,
+    "end": 10.327272727272726
+   },
+   {
+    "word": "Moses,",
+    "start": 10.399999999999999,
+    "end": 11.248181818181816
+   },
+   {
+    "word": "or",
+    "start": 11.297272727272725,
+    "end": 11.345454545454546
+   },
+   {
+    "word": "Mr",
+    "start": 11.381818181818181,
+    "end": 11.563636363636363
+   },
+   {
+    "word": "Fredrick?",
+    "start": 11.636363636363637,
+    "end": 12.945454545454545
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "visual": "ep-quiz-a",
+  "quiz": {
+   "question": "Ade negotiated with the manager to allow him to sell drinks on the street by getting a pack and paying back after sales; the manager's name was ...",
+   "options": {
+    "A": "Mr Nagoma",
+    "B": "Mr Gideon",
+    "C": "Mr Moses",
+    "D": "Mr Fredrick"
+   },
+   "answer": "C"
+  },
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 20,
+  "text": "The answer is C. Mr Moses. This exact question is on the Prep50 app.",
+  "audio": "audio/w2w-ep20/a.mp3",
+  "duration": 6.327272727272727,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.07272727272727272
+   },
+   {
+    "word": "answer",
+    "start": 0.21818181818181814,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "is",
+    "start": 0.7272727272727273,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "C.",
+    "start": 0.9454545454545454,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "Mr",
+    "start": 1.6363636363636362,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "Moses.",
+    "start": 1.9636363636363636,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "This",
+    "start": 3.1999999999999997,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "exact",
+    "start": 3.4181818181818175,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "question",
+    "start": 3.9272727272727272,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "is",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "on",
+    "start": 4.581818181818181,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "the",
+    "start": 4.727272727272727,
+    "end": 4.8
+   },
+   {
+    "word": "Prep50",
+    "start": 4.872727272727273,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "app.",
+    "start": 5.454545454545454,
+    "end": 6.327272727272727
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "visual": "ep-next",
+  "title": "The Receipt",
+  "line1": null,
+  "image": "ill/w2w-ep20/b4.jpg",
+  "text": "Next episode: payday. And a receipt that breaks Ade's heart.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 20,
+  "audio": "audio/w2w-ep20/next.mp3",
+  "duration": 5.309090909090909,
+  "words": [
+   {
+    "word": "Next",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "episode:",
+    "start": 0.36363636363636365,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "payday.",
+    "start": 1.4545454545454546,
+    "end": 2.4
+   },
+   {
+    "word": "And",
+    "start": 2.4727272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "a",
+    "start": 2.6181818181818177,
+    "end": 2.6545454545454543
+   },
+   {
+    "word": "receipt",
+    "start": 2.6909090909090905,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "that",
+    "start": 3.2727272727272725,
+    "end": 3.4909090909090903
+   },
+   {
+    "word": "breaks",
+    "start": 3.6363636363636362,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "Ade's",
+    "start": 4.0,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "heart.",
+    "start": 4.581818181818181,
+    "end": 5.309090909090909
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-ep20/cta.mp3",
+  "duration": 5.672727272727273,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "for",
+    "start": 0.36363636363636365,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "the",
+    "start": 0.5090909090909091,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "next",
+    "start": 0.6545454545454544,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "episode.",
+    "start": 0.9454545454545454,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "And",
+    "start": 1.9636363636363636,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "practise",
+    "start": 2.109090909090909,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "every",
+    "start": 2.6909090909090905,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "Wounds",
+    "start": 3.0545454545454542,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "to",
+    "start": 3.3454545454545452,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "Wings",
+    "start": 3.4909090909090903,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "question",
+    "start": 3.7818181818181817,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "on",
+    "start": 4.29090909090909,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "the",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "Prep50",
+    "start": 4.581818181818181,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "app.",
+    "start": 5.236363636363635,
+    "end": 5.672727272727273
+   }
+  ]
+ }
+]

@@ -1135,6 +1135,399 @@
     "text": "Next: question time! Five questions from episodes 13 to 15. Get ready.",
     "image": "w2w-ep15/b1"
    }
+  },
+  {
+   "id": "w2w-ep16",
+   "episode": 16,
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "title": "You Paid Only 30 Percent",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode sixteen. You Paid Only thirty Percent.",
+   "previously": {
+    "text": "Previously: Mrs Deji welcomed Ade with Ekabo, Simi took his bag, and we learned Mrs Deji earns more than her husband.",
+    "image": "w2w-ep15/b1"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'Your contribution was just thirty percent.'",
+     "style": "quote",
+     "text": "One day, Mrs Deji explodes at her husband: I am responsible for the welfare of these children. Even in the last school fees, your contribution was just thirty percent.",
+     "image": {
+      "prompt": "A tense argument in a Nigerian living room: Mrs Deji, angry and sweating, points a finger at Uncle Deji, who stands with an embarrassed, defeated face.",
+      "cast": [
+       "mrs-deji",
+       "uncle-deji"
+      ]
+     },
+     "sfx": [
+      "gavel"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "Ade walks in · Uncle Deji is embarrassed",
+     "style": "card",
+     "text": "When Ade steps out of his room, she drops her hand and storms off. Uncle Deji glances at Ade, embarrassed. At least Simi wasn't home to see it.",
+     "image": {
+      "prompt": "In a living room, Mrs Deji walks away fast towards a bedroom door, angry. Uncle Deji casts an embarrassed glance at Ade, who has just stepped out of his room in the hallway.",
+      "cast": [
+       "mrs-deji",
+       "uncle-deji",
+       "ade"
+      ]
+     },
+     "sfx": [
+      "door-slam"
+     ]
+    },
+    {
+     "id": "b3",
+     "card": "Months at home become one year",
+     "style": "card",
+     "text": "Months at home turn into a whole year. Washing plates, cleaning the house. Chores that will never build his dream.",
+     "image": {
+      "prompt": "Ade, looking weary, washes a tall pile of plates at a kitchen sink in a Nigerian home. On the wall, a calendar with pages flying off to show time passing.",
+      "cast": [
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'This will not happen under my roof.'",
+     "style": "quote",
+     "text": "So Ade writes a letter to work as an attendant at a nearby supermarket. Uncle Deji's reply: This will not happen under my roof. He squeezes the letter into his jeans pocket.",
+     "image": {
+      "prompt": "Uncle Deji, firm, squeezes a folded letter into the pocket of his tight blue jeans while Ade watches, disappointed. Living-room setting.",
+      "cast": [
+       "uncle-deji",
+       "ade"
+      ],
+      "outfits": {
+       "uncle-deji": "a cream long-sleeve shirt with sleeves rolled up and tight-fitting blue jeans"
+      }
+     },
+     "sfx": [
+      "paper-rustle"
+     ]
+    }
+   ],
+   "questionId": "W2W-03-05",
+   "spokenQuestion": "Mrs Deji made it clear in an argument that she was responsible for... the family's savings, her husband's business, the welfare of the children, or the house rent?",
+   "next": {
+    "title": "Work or Skill?",
+    "text": "Next episode: Uncle Deji is travelling, and Ade must choose. Work, or learn a skill?"
+   }
+  },
+  {
+   "id": "w2w-ep17",
+   "episode": 17,
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "title": "Work or Skill?",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode seventeen. Work or Skill?.",
+   "previously": {
+    "text": "Previously: Mrs Deji said her husband paid only thirty percent, and Uncle Deji blocked Ade's supermarket job.",
+    "image": "w2w-ep16/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Uncle Deji travels: about nine months",
+     "style": "card",
+     "text": "One Saturday after breakfast, they call Ade to the dining room. Uncle Deji is travelling for a business deal, this time for about nine months.",
+     "image": {
+      "prompt": "A Nigerian dining room on a Saturday morning: Uncle Deji and Mrs Deji sit side by side at the table, Mrs Deji's eyes fixed on Ade, who sits across from them listening.",
+      "cast": [
+       "uncle-deji",
+       "mrs-deji",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Work and save, or learn a skill?",
+     "style": "card",
+     "text": "They give him a choice: work and save for school, or learn a skill. You can work in my shop, Mrs Deji offers.",
+     "image": {
+      "prompt": "Mrs Deji leans forward at a dining table, offering something with an open hand; Ade, thoughtful, considers the choice. Two paths are suggested in the background: a drinks shop and a computer studio.",
+      "cast": [
+       "mrs-deji",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'With my skill, I can be independent.'",
+     "style": "quote",
+     "text": "Ade chooses the skill. With my skill, I can be independent. If I just work for money now, I can easily be replaced. Uncle Deji is impressed: That's very smart of you.",
+     "image": {
+      "prompt": "Ade speaks confidently to Uncle Deji in a living room; Uncle Deji, seated, looks up impressed and smiling.",
+      "cast": [
+       "ade",
+       "uncle-deji"
+      ]
+     },
+     "sfx": [
+      "reveal-shimmer"
+     ]
+    },
+    {
+     "id": "b4",
+     "card": "Graphic design · boss: Mr Gideon",
+     "style": "card",
+     "text": "The next week, Uncle Deji travels abroad, and Ade starts graphic design training. His boss, Mr Gideon, never ignores a question, however small.",
+     "image": {
+      "prompt": "A small, busy Nigerian graphic design training studio with desktop computers and colourful posters on the wall. Mr Gideon teaches a group of seven young trainees; Ade raises his hand to ask a question.",
+      "cast": [
+       "mr-gideon",
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "W2W-03-10",
+   "spokenQuestion": "Ade chose to learn a skill because with it he could be... highly paid, independent, famous, or respected?",
+   "next": {
+    "title": "Amaka's Nursing Books",
+    "text": "Next episode: a new friend, and the books that keep Ade's dream alive."
+   }
+  },
+  {
+   "id": "w2w-ep18",
+   "episode": 18,
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "title": "Amaka's Nursing Books",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode eighteen. Amaka's Nursing Books.",
+   "previously": {
+    "text": "Previously: Ade chose to learn a skill, graphic design, under Mr Gideon.",
+    "image": "w2w-ep17/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Why graphic design? Colours + light",
+     "style": "card",
+     "text": "Ade picked graphic design for his love of colours and the light spectrum, and because everyone around him needs it for their business. But the eye-doctor dream still burns.",
+     "image": {
+      "prompt": "Ade at a desktop computer in a design studio, creating a bright colourful poster with a colour wheel on screen; a faint glowing illustration of a human eye floats above him like a dream.",
+      "cast": [
+       "ade"
+      ]
+     },
+     "sfx": [
+      "reveal-shimmer"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "'My real passion lies in Nursing.'",
+     "style": "quote",
+     "text": "At training he meets Amaka. She loves design, but she's waiting for admission to study Nursing. My real passion lies in Nursing, she says. A profession to serve humanity.",
+     "image": {
+      "prompt": "In a graphic design studio, Amaka chats warmly with Ade beside a computer, holding a thick Nursing textbook to her chest.",
+      "cast": [
+       "amaka",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Free time = reading Nursing books together",
+     "style": "card",
+     "text": "Amaka brings her Nursing textbooks to work. In their free time, Ade reads with her. Anatomy, medical-surgical, all of it.",
+     "image": {
+      "prompt": "Amaka and Ade sit side by side at a studio desk during a break, reading a large open anatomy textbook with diagrams of the human body, both absorbed.",
+      "cast": [
+       "amaka",
+       "ade"
+      ]
+     },
+     "sfx": [
+      "rm-page-turn"
+     ]
+    },
+    {
+     "id": "b4",
+     "card": "A hope that does not waver",
+     "style": "card",
+     "text": "Reading with Amaka brings back the feeling of fulfilment. It reminds him of his dream, and lights a hope that does not waver.",
+     "image": {
+      "prompt": "Ade at a window at golden hour, holding a borrowed medical textbook to his chest, smiling with quiet hope as warm light falls on his face.",
+      "cast": [
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "W2W-03-13",
+   "spokenQuestion": "The acquaintance Ade met at training, who loved graphic design but whose real passion was Nursing, was... Zani, Margret, Amaka, or Simi?",
+   "next": {
+    "title": "Question Time: Episodes 16–18",
+    "label": "QUIZ",
+    "text": "Next: question time! Five questions from episodes sixteen to eighteen. Get ready.",
+    "image": "w2w-ep18/b2"
+   }
+  },
+  {
+   "id": "w2w-ep19",
+   "episode": 19,
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "title": "Water in a Knitted Basket",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode nineteen. Water in a Knitted Basket.",
+   "previously": {
+    "text": "Previously: Ade met Amaka at training, and began reading her Nursing books.",
+    "image": "w2w-ep18/b3"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'You are pouring water into a tightly knitted basket.'",
+     "style": "quote",
+     "text": "Two months in, Ade still has no laptop. He jots notes in class, then practises on Amaka's laptop. Mr Gideon warns him: You are pouring water into a tightly knitted basket.",
+     "image": {
+      "prompt": "In a graphic design studio, Mr Gideon stands beside Ade, who is writing notes in a jotter while the other trainees work on laptops. Mr Gideon gestures, giving a serious warning.",
+      "cast": [
+       "mr-gideon",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "card": "No 'like', no 'as' = Metaphor",
+     "style": "stamp",
+     "text": "That's a metaphor. No like, no as. However tight the basket, the water leaks out sooner or later. Without a laptop, his learning leaks away too.",
+     "image": {
+      "prompt": "Symbolic storybook image: a tightly woven traditional Nigerian basket with water being poured into it and slowly leaking out through the weave onto the floor. Ade watches it, worried.",
+      "cast": [
+       "ade"
+      ]
+     },
+     "sfx": [
+      "impact-hit"
+     ]
+    },
+    {
+     "id": "b3",
+     "card": "Plan: 2 months in the drinks shop = ₦30,000",
+     "style": "card",
+     "text": "Mrs Deji does nothing about it. So Ade pauses training to work two months in her wholesale drinks shop, for thirty thousand naira.",
+     "image": {
+      "prompt": "Ade carries a heavy crate of soft drinks in a busy wholesale drinks warehouse shop stacked with crates; Mrs Deji watches sternly from the counter.",
+      "cast": [
+       "ade",
+       "mrs-deji"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'We don't climb our ladders from the top.'",
+     "style": "quote",
+     "text": "Used laptops cost thirty-five or fifty thousand naira. Mr Gideon says: we don't climb our ladders from the top. But raise your leg a bit, and start from the second step. Ade aims for fifty.",
+     "image": {
+      "prompt": "In a small office, Mr Gideon shows Ade pictures of used laptops on his phone, explaining patiently; Ade leans in, thinking hard.",
+      "cast": [
+       "mr-gideon",
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "W2W-03-15",
+   "spokenQuestion": "To save for a laptop, Ade agreed to work at Mrs Deji's shop for two months, for a payment of... forty thousand, twenty thousand, fifty thousand, or thirty thousand naira?",
+   "next": {
+    "title": "The Night Hustle",
+    "text": "Next episode: Ade needs twenty thousand naira more. So he hits the street at night."
+   }
+  },
+  {
+   "id": "w2w-ep20",
+   "episode": 20,
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "title": "The Night Hustle",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode twenty. The Night Hustle.",
+   "previously": {
+    "text": "Previously: no laptop, so Ade left training to work two months in Mrs Deji's drinks shop, for thirty thousand naira.",
+    "image": "w2w-ep19/b3"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'If you will not disappoint, then that's fine by me.'",
+     "style": "quote",
+     "text": "The shop closes at seven p.m. Ade asks the manager, Mr Moses, to let him sell a pack of drinks on the street and pay back after. Mr Moses agrees: If you will not disappoint, then that's fine by me.",
+     "image": {
+      "prompt": "Evening at a wholesale drinks shop: the manager, a plump middle-aged Nigerian man in a striped shirt, hands Ade a pack of soft drinks across the counter, nodding.",
+      "cast": [
+       "ade"
+      ]
+     },
+     "sfx": [
+      "cash"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "Night sales: ₦9,000 so far",
+     "style": "card",
+     "text": "Night after night, he sells drinks in pieces under the streetlights. By the last week of the two months, he has made nine thousand naira.",
+     "image": {
+      "prompt": "Ade at night on a busy Nigerian street under orange streetlights, holding a tray of cold drinks, selling a bottle to a driver through a car window. Headlights and traffic around.",
+      "cast": [
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Mr Fredrick: ₦5,000",
+     "style": "card",
+     "text": "One night, a kind man asks why he's selling at such an hour. Ade explains his plan. The man, Mr Fredrick, promises him five thousand naira.",
+     "image": {
+      "prompt": "Night street scene: Mr Fredrick, kind and curious, stops to talk with Ade, who holds a tray of drinks and explains earnestly under a streetlight.",
+      "cast": [
+       "mr-fredrick",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'The child who spreads his arms is the one we carry.'",
+     "style": "quote",
+     "text": "Mr Gideon is impressed, and quotes a Yoruba proverb: The child who spreads his arms is the one we carry. Then he adds the last six thousand naira himself.",
+     "image": {
+      "prompt": "In Mr Gideon's small office, Mr Gideon smiles and opens his arms in a proverb gesture; Ade, overjoyed and surprised, covers his mouth with both hands.",
+      "cast": [
+       "mr-gideon",
+       "ade"
+      ]
+     },
+     "sfx": [
+      "rm-yippee"
+     ]
+    }
+   ],
+   "questionId": "W2W-03-16",
+   "spokenQuestion": "The manager who let Ade sell drinks on the street and pay back after sales was... Mr Nagoma, Mr Gideon, Mr Moses, or Mr Fredrick?",
+   "next": {
+    "title": "The Receipt",
+    "text": "Next episode: payday. And a receipt that breaks Ade's heart."
+   }
   }
  ]
 }

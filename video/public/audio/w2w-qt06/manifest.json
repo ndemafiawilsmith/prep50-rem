@@ -1,0 +1,1188 @@
+[
+ {
+  "id": "open",
+  "visual": "qt-open",
+  "music": "hype-afrobeats",
+  "episodes": [
+   16,
+   17,
+   18
+  ],
+  "qtotal": 5,
+  "images": [
+   "ill/w2w-ep16/b1.jpg",
+   "ill/w2w-ep17/b1.jpg",
+   "ill/w2w-ep18/b1.jpg"
+  ],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "Question time! Five questions from Wounds to Wings, episodes 16 to 18. Can you get all five?",
+  "audio": "audio/w2w-qt06/open.mp3",
+  "duration": 6.472727272727273,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "time!",
+    "start": 0.5090909090909091,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "Five",
+    "start": 1.3090909090909089,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "questions",
+    "start": 1.5999999999999999,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "from",
+    "start": 2.109090909090909,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "Wounds",
+    "start": 2.327272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "to",
+    "start": 2.6181818181818177,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "Wings,",
+    "start": 2.7636363636363632,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "episodes",
+    "start": 3.1999999999999997,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "16",
+    "start": 3.709090909090909,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "to",
+    "start": 4.29090909090909,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "18.",
+    "start": 4.545454545454545,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "Can",
+    "start": 5.381818181818181,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "you",
+    "start": 5.5272727272727264,
+    "end": 5.6
+   },
+   {
+    "word": "get",
+    "start": 5.672727272727273,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "all",
+    "start": 5.8545454545454545,
+    "end": 5.963636363636363
+   },
+   {
+    "word": "five?",
+    "start": 6.145454545454545,
+    "end": 6.472727272727273
+   }
+  ]
+ },
+ {
+  "id": "q1",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "'I am responsible for the welfare of these children, even in the last school fees, your contribution was just thirty percent.' Who said this?",
+   "options": {
+    "A": "Mrs Deji",
+    "B": "Uncle Deji",
+    "C": "Ade",
+    "D": "Mr Gideon"
+   },
+   "answer": "A"
+  },
+  "qnum": 1,
+  "qtotal": 5,
+  "fromEpisode": 16,
+  "image": "ill/w2w-ep16/b2.jpg",
+  "inApp": false,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "Question one. Your contribution was just thirty percent. Who said this?",
+  "audio": "audio/w2w-qt06/q1.mp3",
+  "duration": 5.963636363636363,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "one.",
+    "start": 0.5090909090909091,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "Your",
+    "start": 1.4545454545454546,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "contribution",
+    "start": 1.5999999999999999,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "was",
+    "start": 2.2545454545454544,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "just",
+    "start": 2.545454545454545,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "thirty",
+    "start": 2.909090909090909,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "percent.",
+    "start": 3.2727272727272725,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "Who",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "said",
+    "start": 4.581818181818181,
+    "end": 4.8
+   },
+   {
+    "word": "this?",
+    "start": 4.872727272727273,
+    "end": 5.963636363636363
+   }
+  ]
+ },
+ {
+  "id": "a1",
+  "visual": "qt-a",
+  "why": "Mrs Deji, in an argument with her husband about school fees.",
+  "quiz": {
+   "question": "'I am responsible for the welfare of these children, even in the last school fees, your contribution was just thirty percent.' Who said this?",
+   "options": {
+    "A": "Mrs Deji",
+    "B": "Uncle Deji",
+    "C": "Ade",
+    "D": "Mr Gideon"
+   },
+   "answer": "A"
+  },
+  "qnum": 1,
+  "qtotal": 5,
+  "fromEpisode": 16,
+  "image": "ill/w2w-ep16/b2.jpg",
+  "inApp": false,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "A! Mrs Deji. Mrs Deji, in an argument with her husband about school fees.",
+  "audio": "audio/w2w-qt06/a1.mp3",
+  "duration": 6.618181818181818,
+  "words": [
+   {
+    "word": "A!",
+    "start": 0.0,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "Mrs",
+    "start": 0.8727272727272726,
+    "end": 0.9818181818181818
+   },
+   {
+    "word": "Deji.",
+    "start": 1.2363636363636363,
+    "end": 2.4
+   },
+   {
+    "word": "Mrs",
+    "start": 2.509090909090909,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "Deji,",
+    "start": 2.7636363636363632,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "in",
+    "start": 3.309090909090909,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "an",
+    "start": 3.4181818181818175,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "argument",
+    "start": 3.6363636363636362,
+    "end": 4.0
+   },
+   {
+    "word": "with",
+    "start": 4.072727272727273,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "her",
+    "start": 4.218181818181818,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "husband",
+    "start": 4.363636363636363,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "about",
+    "start": 4.8,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "school",
+    "start": 5.09090909090909,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "fees.",
+    "start": 5.381818181818181,
+    "end": 6.618181818181818
+   }
+  ]
+ },
+ {
+  "id": "q2",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Ade showed Uncle Deji a letter he intended to submit to work as an attendant at a ...",
+   "options": {
+    "A": "Hotel",
+    "B": "Supermarket",
+    "C": "Factory",
+    "D": "Restaurant"
+   },
+   "answer": "B"
+  },
+  "qnum": 2,
+  "qtotal": 5,
+  "fromEpisode": 16,
+  "image": "ill/w2w-ep16/b2.jpg",
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "Question two. Ade showed Uncle Deji a letter he wanted to submit, to work as an attendant at a...?",
+  "audio": "audio/w2w-qt06/q2.mp3",
+  "duration": 7.636363636363636,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "two.",
+    "start": 0.5818181818181818,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "Ade",
+    "start": 1.5999999999999999,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "showed",
+    "start": 2.0727272727272723,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "Uncle",
+    "start": 2.327272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "Deji",
+    "start": 2.6181818181818177,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "a",
+    "start": 3.127272727272727,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "letter",
+    "start": 3.381818181818182,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "he",
+    "start": 3.6363636363636362,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "wanted",
+    "start": 3.9272727272727272,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "to",
+    "start": 4.145454545454545,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "submit,",
+    "start": 4.618181818181818,
+    "end": 5.054545454545454
+   },
+   {
+    "word": "to",
+    "start": 5.09090909090909,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "work",
+    "start": 5.236363636363635,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "as",
+    "start": 5.5272727272727264,
+    "end": 5.6
+   },
+   {
+    "word": "an",
+    "start": 5.636363636363636,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "attendant",
+    "start": 5.745454545454545,
+    "end": 6.327272727272727
+   },
+   {
+    "word": "at",
+    "start": 6.3999999999999995,
+    "end": 6.618181818181818
+   },
+   {
+    "word": "a...?",
+    "start": 6.763636363636364,
+    "end": 7.636363636363636
+   }
+  ]
+ },
+ {
+  "id": "a2",
+  "visual": "qt-a",
+  "why": "A nearby supermarket. Uncle Deji: 'This will not happen under my roof.'",
+  "quiz": {
+   "question": "Ade showed Uncle Deji a letter he intended to submit to work as an attendant at a ...",
+   "options": {
+    "A": "Hotel",
+    "B": "Supermarket",
+    "C": "Factory",
+    "D": "Restaurant"
+   },
+   "answer": "B"
+  },
+  "qnum": 2,
+  "qtotal": 5,
+  "fromEpisode": 16,
+  "image": "ill/w2w-ep16/b2.jpg",
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "B! Supermarket. A nearby supermarket. And Uncle Deji said: this will not happen under my roof.",
+  "audio": "audio/w2w-qt06/a2.mp3",
+  "duration": 8.363636363636362,
+  "words": [
+   {
+    "word": "B!",
+    "start": 0.0,
+    "end": 0.6545454545454544
+   },
+   {
+    "word": "Supermarket.",
+    "start": 0.7272727272727273,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "A",
+    "start": 2.0,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "nearby",
+    "start": 2.1818181818181817,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "supermarket.",
+    "start": 2.6181818181818177,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "And",
+    "start": 4.0,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "Uncle",
+    "start": 4.145454545454545,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "Deji",
+    "start": 4.363636363636363,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "said:",
+    "start": 4.727272727272727,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "this",
+    "start": 5.454545454545454,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "will",
+    "start": 5.818181818181818,
+    "end": 5.963636363636363
+   },
+   {
+    "word": "not",
+    "start": 6.072727272727272,
+    "end": 6.181818181818181
+   },
+   {
+    "word": "happen",
+    "start": 6.254545454545454,
+    "end": 6.545454545454545
+   },
+   {
+    "word": "under",
+    "start": 6.6909090909090905,
+    "end": 6.836363636363635
+   },
+   {
+    "word": "my",
+    "start": 6.909090909090908,
+    "end": 7.127272727272727
+   },
+   {
+    "word": "roof.",
+    "start": 7.309090909090908,
+    "end": 8.363636363636362
+   }
+  ]
+ },
+ {
+  "id": "q3",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Uncle Deji informed Ade he would be travelling for about ...",
+   "options": {
+    "A": "Nine months",
+    "B": "One year",
+    "C": "Six months",
+    "D": "Three months"
+   },
+   "answer": "A"
+  },
+  "qnum": 3,
+  "qtotal": 5,
+  "fromEpisode": 17,
+  "image": "ill/w2w-ep17/b2.jpg",
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "Question three. Uncle Deji told Ade he would be travelling for about...?",
+  "audio": "audio/w2w-qt06/q3.mp3",
+  "duration": 5.5272727272727264,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "three.",
+    "start": 0.4363636363636363,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "Uncle",
+    "start": 1.5636363636363635,
+    "end": 1.7090909090909088
+   },
+   {
+    "word": "Deji",
+    "start": 1.7454545454545451,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "told",
+    "start": 2.109090909090909,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "Ade",
+    "start": 2.4,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "he",
+    "start": 2.909090909090909,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "would",
+    "start": 3.0545454545454542,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "be",
+    "start": 3.1999999999999997,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "travelling",
+    "start": 3.3454545454545452,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "for",
+    "start": 3.8545454545454545,
+    "end": 4.0
+   },
+   {
+    "word": "about...?",
+    "start": 4.29090909090909,
+    "end": 5.5272727272727264
+   }
+  ]
+ },
+ {
+  "id": "a3",
+  "visual": "qt-a",
+  "why": "'Just for about nine months though.'",
+  "quiz": {
+   "question": "Uncle Deji informed Ade he would be travelling for about ...",
+   "options": {
+    "A": "Nine months",
+    "B": "One year",
+    "C": "Six months",
+    "D": "Three months"
+   },
+   "answer": "A"
+  },
+  "qnum": 3,
+  "qtotal": 5,
+  "fromEpisode": 17,
+  "image": "ill/w2w-ep17/b2.jpg",
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "A! Nine months. 'Just for about nine months though.'",
+  "audio": "audio/w2w-qt06/a3.mp3",
+  "duration": 4.363636363636363,
+  "words": [
+   {
+    "word": "A!",
+    "start": 0.0,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "Nine",
+    "start": 0.8363636363636363,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "months.",
+    "start": 1.0181818181818183,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "'Just",
+    "start": 1.9272727272727272,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "for",
+    "start": 2.1818181818181817,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "about",
+    "start": 2.327272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "nine",
+    "start": 2.6181818181818177,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "months",
+    "start": 2.9818181818181815,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "though.'",
+    "start": 3.1999999999999997,
+    "end": 4.363636363636363
+   }
+  ]
+ },
+ {
+  "id": "q4",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Ade's boss during the graphics training was ...",
+   "options": {
+    "A": "Mr Fredrick",
+    "B": "Mr Gideon",
+    "C": "Mr Dominic",
+    "D": "Mr Moses"
+   },
+   "answer": "B"
+  },
+  "qnum": 4,
+  "qtotal": 5,
+  "fromEpisode": 17,
+  "image": "ill/w2w-ep17/b2.jpg",
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "Question four. Ade's boss during the graphics training was...?",
+  "audio": "audio/w2w-qt06/q4.mp3",
+  "duration": 4.581818181818181,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "four.",
+    "start": 0.5090909090909091,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "Ade's",
+    "start": 1.4545454545454546,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "boss",
+    "start": 2.0363636363636366,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "during",
+    "start": 2.2545454545454544,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "the",
+    "start": 2.509090909090909,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "graphics",
+    "start": 2.6181818181818177,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "training",
+    "start": 3.0545454545454542,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "was...?",
+    "start": 3.5636363636363635,
+    "end": 4.581818181818181
+   }
+  ]
+ },
+ {
+  "id": "a4",
+  "visual": "qt-a",
+  "why": "Mr Gideon, who never ignored a question, however small.",
+  "quiz": {
+   "question": "Ade's boss during the graphics training was ...",
+   "options": {
+    "A": "Mr Fredrick",
+    "B": "Mr Gideon",
+    "C": "Mr Dominic",
+    "D": "Mr Moses"
+   },
+   "answer": "B"
+  },
+  "qnum": 4,
+  "qtotal": 5,
+  "fromEpisode": 17,
+  "image": "ill/w2w-ep17/b2.jpg",
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "B! Mr Gideon. Mr Gideon, who never ignored a question, however small.",
+  "audio": "audio/w2w-qt06/a4.mp3",
+  "duration": 6.618181818181818,
+  "words": [
+   {
+    "word": "B!",
+    "start": 0.0,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "Mr",
+    "start": 0.8363636363636363,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "Gideon.",
+    "start": 1.1636363636363636,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "Mr",
+    "start": 2.2909090909090906,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "Gideon,",
+    "start": 2.6181818181818177,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "who",
+    "start": 3.1999999999999997,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "never",
+    "start": 3.4181818181818175,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "ignored",
+    "start": 3.7818181818181817,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "a",
+    "start": 4.1090909090909085,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "question,",
+    "start": 4.218181818181818,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "however",
+    "start": 5.127272727272727,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "small.",
+    "start": 5.454545454545454,
+    "end": 6.618181818181818
+   }
+  ]
+ },
+ {
+  "id": "q5",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Amaka was learning graphic design while waiting to gain admission to study ...",
+   "options": {
+    "A": "Medicine",
+    "B": "Law",
+    "C": "Nursing",
+    "D": "Pharmacy"
+   },
+   "answer": "C"
+  },
+  "qnum": 5,
+  "qtotal": 5,
+  "fromEpisode": 18,
+  "image": "ill/w2w-ep18/b2.jpg",
+  "inApp": false,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "Question five. Amaka was learning graphic design while waiting for admission to study...?",
+  "audio": "audio/w2w-qt06/q5.mp3",
+  "duration": 6.181818181818181,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "five.",
+    "start": 0.4363636363636363,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "Amaka",
+    "start": 1.5272727272727271,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "was",
+    "start": 1.9272727272727272,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "learning",
+    "start": 2.109090909090909,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "graphic",
+    "start": 2.4,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "design",
+    "start": 2.7636363636363632,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "while",
+    "start": 3.3454545454545452,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "waiting",
+    "start": 3.6363636363636362,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "for",
+    "start": 4.0,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "admission",
+    "start": 4.145454545454545,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "to",
+    "start": 4.654545454545454,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "study...?",
+    "start": 4.8,
+    "end": 6.181818181818181
+   }
+  ]
+ },
+ {
+  "id": "a5",
+  "visual": "qt-a",
+  "why": "Nursing: 'A profession I chose to serve humanity.'",
+  "quiz": {
+   "question": "Amaka was learning graphic design while waiting to gain admission to study ...",
+   "options": {
+    "A": "Medicine",
+    "B": "Law",
+    "C": "Nursing",
+    "D": "Pharmacy"
+   },
+   "answer": "C"
+  },
+  "qnum": 5,
+  "qtotal": 5,
+  "fromEpisode": 18,
+  "image": "ill/w2w-ep18/b2.jpg",
+  "inApp": false,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "C! Nursing. Nursing: 'A profession I chose to serve humanity.'",
+  "audio": "audio/w2w-qt06/a5.mp3",
+  "duration": 5.963636363636363,
+  "words": [
+   {
+    "word": "C!",
+    "start": 0.0,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "Nursing.",
+    "start": 0.7999999999999999,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "Nursing:",
+    "start": 2.0,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "'A",
+    "start": 2.9818181818181815,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "profession",
+    "start": 3.309090909090909,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "I",
+    "start": 3.709090909090909,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "chose",
+    "start": 3.8909090909090907,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "to",
+    "start": 4.218181818181818,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "serve",
+    "start": 4.509090909090909,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "humanity.'",
+    "start": 4.836363636363636,
+    "end": 5.963636363636363
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "visual": "qt-end",
+  "episodes": [
+   16,
+   17,
+   18
+  ],
+  "qtotal": 5,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "text": "How many did you get? Comment your score! Missed one? Rewatch the episodes on our page.",
+  "audio": "audio/w2w-qt06/end.mp3",
+  "duration": 5.963636363636363,
+  "words": [
+   {
+    "word": "How",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "many",
+    "start": 0.21818181818181814,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "did",
+    "start": 0.4363636363636363,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "you",
+    "start": 0.6545454545454544,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "get?",
+    "start": 0.7999999999999999,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "Comment",
+    "start": 1.5999999999999999,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "your",
+    "start": 1.8181818181818181,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "score!",
+    "start": 1.9636363636363636,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "Missed",
+    "start": 2.8363636363636364,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "one?",
+    "start": 3.127272727272727,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "Rewatch",
+    "start": 3.7818181818181817,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "the",
+    "start": 4.145454545454545,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "episodes",
+    "start": 4.29090909090909,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "on",
+    "start": 4.8,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "our",
+    "start": 4.945454545454545,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "page.",
+    "start": 5.09090909090909,
+    "end": 5.963636363636363
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-qt06/cta.mp3",
+  "duration": 5.5272727272727264,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "for",
+    "start": 0.36363636363636365,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "the",
+    "start": 0.5090909090909091,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "next",
+    "start": 0.6545454545454544,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "episode.",
+    "start": 0.9454545454545454,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "And",
+    "start": 1.8181818181818181,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "practise",
+    "start": 1.9636363636363636,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "every",
+    "start": 2.545454545454545,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "Wounds",
+    "start": 2.909090909090909,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "to",
+    "start": 3.1999999999999997,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "Wings",
+    "start": 3.3454545454545452,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "question",
+    "start": 3.6363636363636362,
+    "end": 4.0
+   },
+   {
+    "word": "on",
+    "start": 4.145454545454545,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "the",
+    "start": 4.29090909090909,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "Prep50",
+    "start": 4.436363636363636,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "app.",
+    "start": 5.09090909090909,
+    "end": 5.5272727272727264
+   }
+  ]
+ }
+]

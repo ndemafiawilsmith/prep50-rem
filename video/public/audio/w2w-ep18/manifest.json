@@ -1,0 +1,1104 @@
+[
+ {
+  "id": "s1",
+  "visual": "ep-open",
+  "title": "Amaka's Nursing Books",
+  "image": "ill/w2w-ep18/b1.jpg",
+  "music": "story-emotional",
+  "text": "Wounds to Wings, episode eighteen. Amaka's Nursing Books.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 18,
+  "audio": "audio/w2w-ep18/s1.mp3",
+  "duration": 4.436363636363636,
+  "words": [
+   {
+    "word": "Wounds",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "to",
+    "start": 0.4363636363636363,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "Wings,",
+    "start": 0.5818181818181818,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "episode",
+    "start": 1.3090909090909089,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "eighteen.",
+    "start": 1.8181818181818181,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "Amaka's",
+    "start": 2.8727272727272726,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "Nursing",
+    "start": 3.4181818181818175,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "Books.",
+    "start": 3.8545454545454545,
+    "end": 4.436363636363636
+   }
+  ]
+ },
+ {
+  "id": "prev",
+  "visual": "ep-prev",
+  "image": "ill/w2w-ep17/b4.jpg",
+  "text": "Previously: Ade chose to learn a skill, graphic design, under Mr Gideon.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 18,
+  "audio": "audio/w2w-ep18/prev.mp3",
+  "duration": 5.890909090909091,
+  "words": [
+   {
+    "word": "Previously:",
+    "start": 0.0,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "Ade",
+    "start": 1.3090909090909089,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "chose",
+    "start": 1.6727272727272726,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "to",
+    "start": 1.9636363636363636,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "learn",
+    "start": 2.145454545454545,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "a",
+    "start": 2.2909090909090906,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "skill,",
+    "start": 2.4,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "graphic",
+    "start": 3.1999999999999997,
+    "end": 3.4909090909090903
+   },
+   {
+    "word": "design,",
+    "start": 3.5636363636363635,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "under",
+    "start": 4.327272727272727,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "Mr",
+    "start": 4.509090909090909,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "Gideon.",
+    "start": 4.8,
+    "end": 5.890909090909091
+   }
+  ]
+ },
+ {
+  "id": "b1",
+  "visual": "ill-beat",
+  "beat": 0,
+  "image": "ill/w2w-ep18/b1.jpg",
+  "text": "Ade picked graphic design for his love of colours and the light spectrum, and because everyone around him needs it for their business. But the eye-doctor dream still burns.",
+  "card": "Why graphic design? Colours + light",
+  "style": "card",
+  "sfx": [
+   "reveal-shimmer"
+  ],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 18,
+  "audio": "audio/w2w-ep18/b1.mp3",
+  "duration": 10.109090909090908,
+  "words": [
+   {
+    "word": "Ade",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "picked",
+    "start": 0.4363636363636363,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "graphic",
+    "start": 0.6545454545454544,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "design",
+    "start": 1.0181818181818183,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "for",
+    "start": 1.4545454545454546,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "his",
+    "start": 1.6363636363636362,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "love",
+    "start": 1.8181818181818181,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "of",
+    "start": 2.0363636363636366,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "colours",
+    "start": 2.1818181818181817,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "and",
+    "start": 2.6545454545454543,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "the",
+    "start": 2.7636363636363632,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "light",
+    "start": 2.909090909090909,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "spectrum,",
+    "start": 3.1999999999999997,
+    "end": 4.097272727272727
+   },
+   {
+    "word": "and",
+    "start": 4.120909090909091,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "because",
+    "start": 4.218181818181818,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "everyone",
+    "start": 4.581818181818181,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "around",
+    "start": 4.945454545454545,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "him",
+    "start": 5.309090909090909,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "needs",
+    "start": 5.5272727272727264,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "it",
+    "start": 5.818181818181818,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "for",
+    "start": 5.963636363636363,
+    "end": 6.036363636363635
+   },
+   {
+    "word": "their",
+    "start": 6.1090909090909085,
+    "end": 6.181818181818181
+   },
+   {
+    "word": "business.",
+    "start": 6.6909090909090905,
+    "end": 7.236363636363635
+   },
+   {
+    "word": "But",
+    "start": 7.2727272727272725,
+    "end": 7.345454545454545
+   },
+   {
+    "word": "the",
+    "start": 7.418181818181818,
+    "end": 7.5636363636363635
+   },
+   {
+    "word": "eye-doctor",
+    "start": 7.636363636363636,
+    "end": 8.145454545454546
+   },
+   {
+    "word": "dream",
+    "start": 8.363636363636362,
+    "end": 8.58181818181818
+   },
+   {
+    "word": "still",
+    "start": 8.727272727272727,
+    "end": 9.018181818181818
+   },
+   {
+    "word": "burns.",
+    "start": 9.236363636363636,
+    "end": 10.109090909090908
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "visual": "ill-beat",
+  "beat": 1,
+  "image": "ill/w2w-ep18/b2.jpg",
+  "text": "At training he meets Amaka. She loves design, but she's waiting for admission to study Nursing. My real passion lies in Nursing, she says. A profession to serve humanity.",
+  "card": "'My real passion lies in Nursing.'",
+  "style": "quote",
+  "sfx": [],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 18,
+  "audio": "audio/w2w-ep18/b2.mp3",
+  "duration": 11.999999999999998,
+  "words": [
+   {
+    "word": "At",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "training",
+    "start": 0.21818181818181814,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "he",
+    "start": 0.7999999999999999,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "meets",
+    "start": 0.9818181818181818,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "Amaka.",
+    "start": 1.2363636363636363,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "She",
+    "start": 2.2545454545454544,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "loves",
+    "start": 2.545454545454545,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "design,",
+    "start": 2.8363636363636364,
+    "end": 3.5999999999999996
+   },
+   {
+    "word": "but",
+    "start": 3.6363636363636362,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "she's",
+    "start": 3.745454545454545,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "waiting",
+    "start": 4.072727272727273,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "for",
+    "start": 4.29090909090909,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "admission",
+    "start": 4.436363636363636,
+    "end": 4.8
+   },
+   {
+    "word": "to",
+    "start": 4.872727272727273,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "study",
+    "start": 5.018181818181818,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "Nursing.",
+    "start": 5.309090909090909,
+    "end": 6.436363636363636
+   },
+   {
+    "word": "My",
+    "start": 6.472727272727273,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "real",
+    "start": 6.763636363636364,
+    "end": 6.981818181818181
+   },
+   {
+    "word": "passion",
+    "start": 7.054545454545454,
+    "end": 7.418181818181818
+   },
+   {
+    "word": "lies",
+    "start": 7.5272727272727264,
+    "end": 7.636363636363636
+   },
+   {
+    "word": "in",
+    "start": 7.709090909090909,
+    "end": 7.781818181818181
+   },
+   {
+    "word": "Nursing,",
+    "start": 7.8545454545454545,
+    "end": 8.472727272727273
+   },
+   {
+    "word": "she",
+    "start": 8.509090909090908,
+    "end": 8.58181818181818
+   },
+   {
+    "word": "says.",
+    "start": 8.654545454545454,
+    "end": 9.418181818181816
+   },
+   {
+    "word": "A",
+    "start": 9.454545454545453,
+    "end": 9.527272727272727
+   },
+   {
+    "word": "profession",
+    "start": 9.818181818181818,
+    "end": 10.109090909090908
+   },
+   {
+    "word": "to",
+    "start": 10.18181818181818,
+    "end": 10.327272727272726
+   },
+   {
+    "word": "serve",
+    "start": 10.399999999999999,
+    "end": 10.618181818181817
+   },
+   {
+    "word": "humanity.",
+    "start": 10.69090909090909,
+    "end": 11.999999999999998
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "visual": "ill-beat",
+  "beat": 2,
+  "image": "ill/w2w-ep18/b3.jpg",
+  "text": "Amaka brings her Nursing textbooks to work. In their free time, Ade reads with her. Anatomy, medical-surgical, all of it.",
+  "card": "Free time = reading Nursing books together",
+  "style": "card",
+  "sfx": [
+   "rm-page-turn"
+  ],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 18,
+  "audio": "audio/w2w-ep18/b3.mp3",
+  "duration": 9.018181818181818,
+  "words": [
+   {
+    "word": "Amaka",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "brings",
+    "start": 0.4363636363636363,
+    "end": 0.6545454545454544
+   },
+   {
+    "word": "her",
+    "start": 0.7272727272727273,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "Nursing",
+    "start": 0.8727272727272726,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "textbooks",
+    "start": 1.3090909090909089,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "to",
+    "start": 1.8181818181818181,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "work.",
+    "start": 1.9636363636363636,
+    "end": 2.8727272727272726
+   },
+   {
+    "word": "In",
+    "start": 2.909090909090909,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "their",
+    "start": 3.0545454545454542,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "free",
+    "start": 3.1999999999999997,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "time,",
+    "start": 3.709090909090909,
+    "end": 4.036363636363636
+   },
+   {
+    "word": "Ade",
+    "start": 4.072727272727273,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "reads",
+    "start": 4.436363636363636,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "with",
+    "start": 4.727272727272727,
+    "end": 4.8
+   },
+   {
+    "word": "her.",
+    "start": 4.872727272727273,
+    "end": 5.5636363636363635
+   },
+   {
+    "word": "Anatomy,",
+    "start": 5.6,
+    "end": 6.509090909090909
+   },
+   {
+    "word": "medical-surgical,",
+    "start": 6.545454545454545,
+    "end": 7.745454545454544
+   },
+   {
+    "word": "all",
+    "start": 7.781818181818181,
+    "end": 7.927272727272727
+   },
+   {
+    "word": "of",
+    "start": 8.0,
+    "end": 8.072727272727272
+   },
+   {
+    "word": "it.",
+    "start": 8.145454545454546,
+    "end": 9.018181818181818
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "visual": "ill-beat",
+  "beat": 3,
+  "image": "ill/w2w-ep18/b4.jpg",
+  "text": "Reading with Amaka brings back the feeling of fulfilment. It reminds him of his dream, and lights a hope that does not waver.",
+  "card": "A hope that does not waver",
+  "style": "card",
+  "sfx": [],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 18,
+  "audio": "audio/w2w-ep18/b4.mp3",
+  "duration": 8.145454545454546,
+  "words": [
+   {
+    "word": "Reading",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "with",
+    "start": 0.36363636363636365,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "Amaka",
+    "start": 0.5090909090909091,
+    "end": 1.0181818181818183
+   },
+   {
+    "word": "brings",
+    "start": 1.0545454545454545,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "back",
+    "start": 1.3818181818181816,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "the",
+    "start": 1.6363636363636362,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "feeling",
+    "start": 1.7818181818181817,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "of",
+    "start": 2.1818181818181817,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "fulfilment.",
+    "start": 2.327272727272727,
+    "end": 3.5999999999999996
+   },
+   {
+    "word": "It",
+    "start": 3.6363636363636362,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "reminds",
+    "start": 3.818181818181818,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "him",
+    "start": 4.145454545454545,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "of",
+    "start": 4.29090909090909,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "his",
+    "start": 4.472727272727273,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "dream,",
+    "start": 4.654545454545454,
+    "end": 5.345454545454545
+   },
+   {
+    "word": "and",
+    "start": 5.381818181818181,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "lights",
+    "start": 5.6,
+    "end": 5.818181818181818
+   },
+   {
+    "word": "a",
+    "start": 5.963636363636363,
+    "end": 5.999999999999999
+   },
+   {
+    "word": "hope",
+    "start": 6.036363636363635,
+    "end": 6.327272727272727
+   },
+   {
+    "word": "that",
+    "start": 6.3999999999999995,
+    "end": 6.545454545454545
+   },
+   {
+    "word": "does",
+    "start": 6.654545454545454,
+    "end": 6.763636363636364
+   },
+   {
+    "word": "not",
+    "start": 6.872727272727272,
+    "end": 6.981818181818181
+   },
+   {
+    "word": "waver.",
+    "start": 7.018181818181818,
+    "end": 8.145454545454546
+   }
+  ]
+ },
+ {
+  "id": "q",
+  "visual": "ep-quiz-q",
+  "quiz": {
+   "question": "The acquaintance Ade met at training who loved Graphic Design but whose real passion was Nursing was ...",
+   "options": {
+    "A": "Zani",
+    "B": "Margret",
+    "C": "Amaka",
+    "D": "Simi"
+   },
+   "answer": "C"
+  },
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 18,
+  "text": "JAMB-style question. The acquaintance Ade met at training, who loved graphic design but whose real passion was Nursing, was... Zani, Margret, Amaka, or Simi?",
+  "audio": "audio/w2w-ep18/q.mp3",
+  "duration": 12.509090909090908,
+  "words": [
+   {
+    "word": "JAMB-style",
+    "start": 0.0,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "question.",
+    "start": 0.6545454545454544,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "The",
+    "start": 1.9272727272727272,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "acquaintance",
+    "start": 2.0363636363636366,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "Ade",
+    "start": 2.6909090909090905,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "met",
+    "start": 3.0909090909090904,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "at",
+    "start": 3.2727272727272725,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "training,",
+    "start": 3.5636363636363635,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "who",
+    "start": 4.181818181818181,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "loved",
+    "start": 4.363636363636363,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "graphic",
+    "start": 4.8,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "design",
+    "start": 5.018181818181818,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "but",
+    "start": 5.5272727272727264,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "whose",
+    "start": 5.818181818181818,
+    "end": 5.963636363636363
+   },
+   {
+    "word": "real",
+    "start": 6.1090909090909085,
+    "end": 6.254545454545454
+   },
+   {
+    "word": "passion",
+    "start": 6.363636363636363,
+    "end": 6.618181818181818
+   },
+   {
+    "word": "was",
+    "start": 6.6909090909090905,
+    "end": 6.836363636363635
+   },
+   {
+    "word": "Nursing,",
+    "start": 6.909090909090908,
+    "end": 7.599999999999999
+   },
+   {
+    "word": "was...",
+    "start": 7.636363636363636,
+    "end": 8.618181818181817
+   },
+   {
+    "word": "Zani,",
+    "start": 8.654545454545454,
+    "end": 9.454545454545453
+   },
+   {
+    "word": "Margret,",
+    "start": 9.527272727272727,
+    "end": 10.399999999999999
+   },
+   {
+    "word": "Amaka,",
+    "start": 10.47272727272727,
+    "end": 11.2
+   },
+   {
+    "word": "or",
+    "start": 11.236363636363635,
+    "end": 11.272727272727272
+   },
+   {
+    "word": "Simi?",
+    "start": 11.418181818181818,
+    "end": 12.509090909090908
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "visual": "ep-quiz-a",
+  "quiz": {
+   "question": "The acquaintance Ade met at training who loved Graphic Design but whose real passion was Nursing was ...",
+   "options": {
+    "A": "Zani",
+    "B": "Margret",
+    "C": "Amaka",
+    "D": "Simi"
+   },
+   "answer": "C"
+  },
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 18,
+  "text": "The answer is C. Amaka. This exact question is on the Prep50 app.",
+  "audio": "audio/w2w-ep18/a.mp3",
+  "duration": 6.1090909090909085,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.07272727272727272
+   },
+   {
+    "word": "answer",
+    "start": 0.21818181818181814,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "is",
+    "start": 0.7272727272727273,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "C.",
+    "start": 0.9454545454545454,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "Amaka.",
+    "start": 1.7090909090909088,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "This",
+    "start": 2.7636363636363632,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "exact",
+    "start": 3.0545454545454542,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "question",
+    "start": 3.5636363636363635,
+    "end": 4.0
+   },
+   {
+    "word": "is",
+    "start": 4.072727272727273,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "on",
+    "start": 4.218181818181818,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "the",
+    "start": 4.363636363636363,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "Prep50",
+    "start": 4.509090909090909,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "app.",
+    "start": 5.163636363636363,
+    "end": 6.1090909090909085
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "visual": "ep-next",
+  "title": "Question Time: Episodes 16–18",
+  "line1": "QUIZ",
+  "image": "ill/w2w-ep18/b2.jpg",
+  "text": "Next: question time! Five questions from episodes sixteen to eighteen. Get ready.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 18,
+  "audio": "audio/w2w-ep18/next.mp3",
+  "duration": 6.545454545454545,
+  "words": [
+   {
+    "word": "Next:",
+    "start": 0.0,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "question",
+    "start": 1.0181818181818183,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "time!",
+    "start": 1.3090909090909089,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "Five",
+    "start": 2.2909090909090906,
+    "end": 2.4
+   },
+   {
+    "word": "questions",
+    "start": 2.4727272727272727,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "from",
+    "start": 2.9818181818181815,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "episodes",
+    "start": 3.1999999999999997,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "sixteen",
+    "start": 3.7818181818181817,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "to",
+    "start": 4.363636363636363,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "eighteen.",
+    "start": 4.581818181818181,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "Get",
+    "start": 5.5272727272727264,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "ready.",
+    "start": 5.745454545454545,
+    "end": 6.545454545454545
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-ep18/cta.mp3",
+  "duration": 5.6,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "for",
+    "start": 0.36363636363636365,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "the",
+    "start": 0.5090909090909091,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "next",
+    "start": 0.6545454545454544,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "episode.",
+    "start": 0.9454545454545454,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "And",
+    "start": 1.9636363636363636,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "practise",
+    "start": 2.109090909090909,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "every",
+    "start": 2.7636363636363632,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "Wounds",
+    "start": 3.0545454545454542,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "to",
+    "start": 3.381818181818182,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "Wings",
+    "start": 3.4909090909090903,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "question",
+    "start": 3.7818181818181817,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "on",
+    "start": 4.29090909090909,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "the",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "Prep50",
+    "start": 4.581818181818181,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "app.",
+    "start": 5.163636363636363,
+    "end": 5.6
+   }
+  ]
+ }
+]

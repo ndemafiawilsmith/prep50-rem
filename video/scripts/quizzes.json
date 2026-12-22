@@ -227,6 +227,51 @@
      "why": "'That's Simi, your cousin sister.'"
     }
    ]
+  },
+  {
+   "id": "w2w-qt06",
+   "number": 6,
+   "episodes": [
+    16,
+    17,
+    18
+   ],
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "music": "hype-afrobeats",
+   "questions": [
+    {
+     "id": "WTW-CH03-Q02",
+     "from": 16,
+     "spoken": "Your contribution was just thirty percent. Who said this?",
+     "why": "Mrs Deji, in an argument with her husband about school fees."
+    },
+    {
+     "id": "W2W-03-06",
+     "from": 16,
+     "spoken": "Ade showed Uncle Deji a letter he wanted to submit, to work as an attendant at a...?",
+     "why": "A nearby supermarket. Uncle Deji: 'This will not happen under my roof.'",
+     "whySpoken": "A nearby supermarket. And Uncle Deji said: this will not happen under my roof."
+    },
+    {
+     "id": "W2W-03-08",
+     "from": 17,
+     "spoken": "Uncle Deji told Ade he would be travelling for about...?",
+     "why": "'Just for about nine months though.'"
+    },
+    {
+     "id": "W2W-03-12",
+     "from": 17,
+     "spoken": "Ade's boss during the graphics training was...?",
+     "why": "Mr Gideon, who never ignored a question, however small."
+    },
+    {
+     "id": "WTW-CH03-Q08",
+     "from": 18,
+     "spoken": "Amaka was learning graphic design while waiting for admission to study...?",
+     "why": "Nursing: 'A profession I chose to serve humanity.'"
+    }
+   ]
   }
  ]
 }
