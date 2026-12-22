@@ -23,11 +23,17 @@ import v19 from '../public/audio/w2w-ep12/manifest.json';
 import v20 from '../public/audio/w2w-ep13/manifest.json';
 import v21 from '../public/audio/w2w-ep14/manifest.json';
 import v22 from '../public/audio/w2w-ep15/manifest.json';
-import v23 from '../public/audio/w2w-qt01/manifest.json';
-import v24 from '../public/audio/w2w-qt02/manifest.json';
-import v25 from '../public/audio/w2w-qt03/manifest.json';
-import v26 from '../public/audio/w2w-qt04/manifest.json';
-import v27 from '../public/audio/w2w-qt05/manifest.json';
+import v23 from '../public/audio/w2w-ep16/manifest.json';
+import v24 from '../public/audio/w2w-ep17/manifest.json';
+import v25 from '../public/audio/w2w-ep18/manifest.json';
+import v26 from '../public/audio/w2w-ep19/manifest.json';
+import v27 from '../public/audio/w2w-ep20/manifest.json';
+import v28 from '../public/audio/w2w-qt01/manifest.json';
+import v29 from '../public/audio/w2w-qt02/manifest.json';
+import v30 from '../public/audio/w2w-qt03/manifest.json';
+import v31 from '../public/audio/w2w-qt04/manifest.json';
+import v32 from '../public/audio/w2w-qt05/manifest.json';
+import v33 from '../public/audio/w2w-qt06/manifest.json';
 
 export const VIDEOS: Record<string, Scene[]> = {
 	'novel-switch': v0 as unknown as Scene[],
@@ -53,9 +59,15 @@ export const VIDEOS: Record<string, Scene[]> = {
 	'w2w-ep13': v20 as unknown as Scene[],
 	'w2w-ep14': v21 as unknown as Scene[],
 	'w2w-ep15': v22 as unknown as Scene[],
-	'w2w-qt01': v23 as unknown as Scene[],
-	'w2w-qt02': v24 as unknown as Scene[],
-	'w2w-qt03': v25 as unknown as Scene[],
-	'w2w-qt04': v26 as unknown as Scene[],
-	'w2w-qt05': v27 as unknown as Scene[],
+	'w2w-ep16': v23 as unknown as Scene[],
+	'w2w-ep17': v24 as unknown as Scene[],
+	'w2w-ep18': v25 as unknown as Scene[],
+	'w2w-ep19': v26 as unknown as Scene[],
+	'w2w-ep20': v27 as unknown as Scene[],
+	'w2w-qt01': v28 as unknown as Scene[],
+	'w2w-qt02': v29 as unknown as Scene[],
+	'w2w-qt03': v30 as unknown as Scene[],
+	'w2w-qt04': v31 as unknown as Scene[],
+	'w2w-qt05': v32 as unknown as Scene[],
+	'w2w-qt06': v33 as unknown as Scene[],
 };
