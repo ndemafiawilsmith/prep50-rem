@@ -1,0 +1,104 @@
+{
+ "key": [
+  "JAMB-style question. The trip to the zoo happened on a... Saturday morning, Monday morning, Sunday afternoon, or Friday evening?",
+  "b8XX4QShLFkd3yZQlz8T"
+ ],
+ "duration": 11.2,
+ "words": [
+  {
+   "word": "JAMB-style",
+   "start": 0.0,
+   "end": 1.28
+  },
+  {
+   "word": "question.",
+   "start": 1.36,
+   "end": 2.4
+  },
+  {
+   "word": "The",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "word": "trip",
+   "start": 2.68,
+   "end": 2.8
+  },
+  {
+   "word": "to",
+   "start": 2.88,
+   "end": 2.96
+  },
+  {
+   "word": "the",
+   "start": 3.0,
+   "end": 3.04
+  },
+  {
+   "word": "zoo",
+   "start": 3.12,
+   "end": 3.44
+  },
+  {
+   "word": "happened",
+   "start": 3.48,
+   "end": 3.92
+  },
+  {
+   "word": "on",
+   "start": 4.0,
+   "end": 4.16
+  },
+  {
+   "word": "a...",
+   "start": 4.24,
+   "end": 5.04
+  },
+  {
+   "word": "Saturday",
+   "start": 5.2,
+   "end": 5.36
+  },
+  {
+   "word": "morning,",
+   "start": 5.44,
+   "end": 6.32
+  },
+  {
+   "word": "Monday",
+   "start": 6.4,
+   "end": 6.72
+  },
+  {
+   "word": "morning,",
+   "start": 6.8,
+   "end": 7.68
+  },
+  {
+   "word": "Sunday",
+   "start": 7.76,
+   "end": 8.08
+  },
+  {
+   "word": "afternoon,",
+   "start": 8.16,
+   "end": 9.2
+  },
+  {
+   "word": "or",
+   "start": 9.28,
+   "end": 9.36
+  },
+  {
+   "word": "Friday",
+   "start": 9.44,
+   "end": 9.84
+  },
+  {
+   "word": "evening?",
+   "start": 9.92,
+   "end": 11.2
+  }
+ ]
+}

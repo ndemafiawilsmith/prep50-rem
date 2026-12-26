@@ -1,0 +1,1036 @@
+[
+ {
+  "id": "s1",
+  "visual": "ep-open",
+  "title": "8 A's and a Zoo Trip",
+  "image": "ill/w2w-ep02/b1.jpg",
+  "music": "story-emotional",
+  "text": "Wounds to Wings, episode two. Eight A's and a zoo trip.",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 2,
+  "audio": "audio/w2w-ep02/s1.mp3",
+  "duration": 4.8,
+  "words": [
+   {
+    "word": "Wounds",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "word": "to",
+    "start": 0.48,
+    "end": 0.56
+   },
+   {
+    "word": "Wings,",
+    "start": 0.64,
+    "end": 1.28
+   },
+   {
+    "word": "episode",
+    "start": 1.44,
+    "end": 1.84
+   },
+   {
+    "word": "two.",
+    "start": 2.0,
+    "end": 2.32
+   },
+   {
+    "word": "Eight",
+    "start": 2.88,
+    "end": 3.12
+   },
+   {
+    "word": "A's",
+    "start": 3.2,
+    "end": 3.68
+   },
+   {
+    "word": "and",
+    "start": 3.76,
+    "end": 3.84
+   },
+   {
+    "word": "a",
+    "start": 3.92,
+    "end": 4.0
+   },
+   {
+    "word": "zoo",
+    "start": 4.08,
+    "end": 4.24
+   },
+   {
+    "word": "trip.",
+    "start": 4.32,
+    "end": 4.8
+   }
+  ]
+ },
+ {
+  "id": "prev",
+  "visual": "ep-prev",
+  "image": "ill/w2w-ep01/b1.jpg",
+  "text": "Previously: the book opens at a hospital, with Uncle Deji screaming, 'He's choking, please!'",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 2,
+  "audio": "audio/w2w-ep02/prev.mp3",
+  "duration": 7.92,
+  "words": [
+   {
+    "word": "Previously:",
+    "start": 0.0,
+    "end": 1.36
+   },
+   {
+    "word": "the",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "word": "book",
+    "start": 1.64,
+    "end": 1.76
+   },
+   {
+    "word": "opens",
+    "start": 1.84,
+    "end": 2.16
+   },
+   {
+    "word": "at",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "word": "a",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "word": "hospital,",
+    "start": 2.76,
+    "end": 3.36
+   },
+   {
+    "word": "with",
+    "start": 3.44,
+    "end": 3.52
+   },
+   {
+    "word": "Uncle",
+    "start": 3.6,
+    "end": 3.84
+   },
+   {
+    "word": "Deji",
+    "start": 3.92,
+    "end": 4.32
+   },
+   {
+    "word": "screaming,",
+    "start": 4.4,
+    "end": 5.44
+   },
+   {
+    "word": "'He's",
+    "start": 5.493,
+    "end": 5.76
+   },
+   {
+    "word": "choking,",
+    "start": 5.84,
+    "end": 6.48
+   },
+   {
+    "word": "please!'",
+    "start": 6.84,
+    "end": 7.92
+   }
+  ]
+ },
+ {
+  "id": "b1",
+  "visual": "ill-beat",
+  "beat": 0,
+  "image": "ill/w2w-ep02/b1.jpg",
+  "text": "Before the hospital, there was good news. Ade passed his WAEC with eight A's out of nine subjects. The last one was a B.",
+  "card": "WAEC: 8 A's + 1 B (9 subjects)",
+  "style": "big",
+  "sfx": [
+   "reveal-shimmer"
+  ],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 2,
+  "audio": "audio/w2w-ep02/b1.mp3",
+  "duration": 9.44,
+  "words": [
+   {
+    "word": "Before",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "word": "the",
+    "start": 0.4,
+    "end": 0.48
+   },
+   {
+    "word": "hospital,",
+    "start": 0.76,
+    "end": 1.36
+   },
+   {
+    "word": "there",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "word": "was",
+    "start": 1.64,
+    "end": 1.76
+   },
+   {
+    "word": "good",
+    "start": 1.88,
+    "end": 2.0
+   },
+   {
+    "word": "news.",
+    "start": 2.24,
+    "end": 3.04
+   },
+   {
+    "word": "Ade",
+    "start": 3.16,
+    "end": 3.44
+   },
+   {
+    "word": "passed",
+    "start": 3.52,
+    "end": 3.84
+   },
+   {
+    "word": "his",
+    "start": 3.92,
+    "end": 4.0
+   },
+   {
+    "word": "WAEC",
+    "start": 4.08,
+    "end": 4.48
+   },
+   {
+    "word": "with",
+    "start": 4.56,
+    "end": 4.88
+   },
+   {
+    "word": "eight",
+    "start": 4.96,
+    "end": 5.2
+   },
+   {
+    "word": "A's",
+    "start": 5.28,
+    "end": 5.6
+   },
+   {
+    "word": "out",
+    "start": 5.68,
+    "end": 5.76
+   },
+   {
+    "word": "of",
+    "start": 5.84,
+    "end": 6.08
+   },
+   {
+    "word": "nine",
+    "start": 6.24,
+    "end": 6.4
+   },
+   {
+    "word": "subjects.",
+    "start": 6.48,
+    "end": 7.573
+   },
+   {
+    "word": "The",
+    "start": 7.627,
+    "end": 7.68
+   },
+   {
+    "word": "last",
+    "start": 7.8,
+    "end": 7.92
+   },
+   {
+    "word": "one",
+    "start": 8.0,
+    "end": 8.16
+   },
+   {
+    "word": "was",
+    "start": 8.24,
+    "end": 8.32
+   },
+   {
+    "word": "a",
+    "start": 8.36,
+    "end": 8.4
+   },
+   {
+    "word": "B.",
+    "start": 8.48,
+    "end": 9.44
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "visual": "ill-beat",
+  "beat": 1,
+  "image": "ill/w2w-ep02/b2.jpg",
+  "text": "Just as he promised his dad. So his father gave him a gift for making him proud: a trip to the zoo.",
+  "card": "Dad's gift: a trip to the zoo",
+  "style": "card",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 2,
+  "audio": "audio/w2w-ep02/b2.mp3",
+  "duration": 7.52,
+  "words": [
+   {
+    "word": "Just",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "word": "as",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "word": "he",
+    "start": 0.56,
+    "end": 0.64
+   },
+   {
+    "word": "promised",
+    "start": 0.76,
+    "end": 1.04
+   },
+   {
+    "word": "his",
+    "start": 1.16,
+    "end": 1.28
+   },
+   {
+    "word": "dad.",
+    "start": 1.48,
+    "end": 2.32
+   },
+   {
+    "word": "So",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "word": "his",
+    "start": 2.56,
+    "end": 2.64
+   },
+   {
+    "word": "father",
+    "start": 2.72,
+    "end": 3.04
+   },
+   {
+    "word": "gave",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "word": "him",
+    "start": 3.32,
+    "end": 3.36
+   },
+   {
+    "word": "a",
+    "start": 3.44,
+    "end": 3.6
+   },
+   {
+    "word": "gift",
+    "start": 3.76,
+    "end": 3.92
+   },
+   {
+    "word": "for",
+    "start": 4.0,
+    "end": 4.08
+   },
+   {
+    "word": "making",
+    "start": 4.16,
+    "end": 4.4
+   },
+   {
+    "word": "him",
+    "start": 4.48,
+    "end": 4.64
+   },
+   {
+    "word": "proud:",
+    "start": 4.72,
+    "end": 5.6
+   },
+   {
+    "word": "a",
+    "start": 5.68,
+    "end": 5.84
+   },
+   {
+    "word": "trip",
+    "start": 6.0,
+    "end": 6.16
+   },
+   {
+    "word": "to",
+    "start": 6.24,
+    "end": 6.32
+   },
+   {
+    "word": "the",
+    "start": 6.4,
+    "end": 6.56
+   },
+   {
+    "word": "zoo.",
+    "start": 6.64,
+    "end": 7.52
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "visual": "ill-beat",
+  "beat": 2,
+  "image": "ill/w2w-ep02/b3.jpg",
+  "text": "That Monday, Dad was driving, Uncle Deji sat beside him, and the road stretched before them, serenaded with the drone of the engine. JAMB loves that line. It's personification.",
+  "card": "'The road... serenaded with the drone of the engine' = Personification",
+  "style": "quote",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 2,
+  "audio": "audio/w2w-ep02/b3.mp3",
+  "duration": 12.8,
+  "words": [
+   {
+    "word": "That",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "word": "Monday,",
+    "start": 0.32,
+    "end": 1.067
+   },
+   {
+    "word": "Dad",
+    "start": 1.093,
+    "end": 1.28
+   },
+   {
+    "word": "was",
+    "start": 1.36,
+    "end": 1.52
+   },
+   {
+    "word": "driving,",
+    "start": 1.6,
+    "end": 2.44
+   },
+   {
+    "word": "Uncle",
+    "start": 2.48,
+    "end": 2.72
+   },
+   {
+    "word": "Deji",
+    "start": 2.8,
+    "end": 3.12
+   },
+   {
+    "word": "sat",
+    "start": 3.24,
+    "end": 3.36
+   },
+   {
+    "word": "beside",
+    "start": 3.48,
+    "end": 3.76
+   },
+   {
+    "word": "him,",
+    "start": 3.84,
+    "end": 4.373
+   },
+   {
+    "word": "and",
+    "start": 4.427,
+    "end": 4.48
+   },
+   {
+    "word": "the",
+    "start": 4.56,
+    "end": 4.64
+   },
+   {
+    "word": "road",
+    "start": 4.84,
+    "end": 5.04
+   },
+   {
+    "word": "stretched",
+    "start": 5.2,
+    "end": 5.6
+   },
+   {
+    "word": "before",
+    "start": 5.8,
+    "end": 6.0
+   },
+   {
+    "word": "them,",
+    "start": 6.08,
+    "end": 6.52
+   },
+   {
+    "word": "serenaded",
+    "start": 6.56,
+    "end": 7.2
+   },
+   {
+    "word": "with",
+    "start": 7.28,
+    "end": 7.36
+   },
+   {
+    "word": "the",
+    "start": 7.44,
+    "end": 7.52
+   },
+   {
+    "word": "drone",
+    "start": 7.6,
+    "end": 7.84
+   },
+   {
+    "word": "of",
+    "start": 7.92,
+    "end": 8.0
+   },
+   {
+    "word": "the",
+    "start": 8.08,
+    "end": 8.16
+   },
+   {
+    "word": "engine.",
+    "start": 8.72,
+    "end": 9.32
+   },
+   {
+    "word": "JAMB",
+    "start": 9.36,
+    "end": 9.76
+   },
+   {
+    "word": "loves",
+    "start": 9.84,
+    "end": 10.16
+   },
+   {
+    "word": "that",
+    "start": 10.24,
+    "end": 10.4
+   },
+   {
+    "word": "line.",
+    "start": 10.48,
+    "end": 11.147
+   },
+   {
+    "word": "It's",
+    "start": 11.173,
+    "end": 11.28
+   },
+   {
+    "word": "personification.",
+    "start": 11.44,
+    "end": 12.8
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "visual": "ill-beat",
+  "beat": 3,
+  "image": "ill/w2w-ep02/b4.jpg",
+  "text": "It all started as a nice trip. But soon, it went sour.",
+  "card": "A nice trip... soon went sour",
+  "style": "stamp",
+  "sfx": [
+   "riser"
+  ],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 2,
+  "audio": "audio/w2w-ep02/b4.mp3",
+  "duration": 5.12,
+  "words": [
+   {
+    "word": "It",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "word": "all",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "word": "started",
+    "start": 0.56,
+    "end": 0.96
+   },
+   {
+    "word": "as",
+    "start": 1.04,
+    "end": 1.12
+   },
+   {
+    "word": "a",
+    "start": 1.28,
+    "end": 1.32
+   },
+   {
+    "word": "nice",
+    "start": 1.36,
+    "end": 1.68
+   },
+   {
+    "word": "trip.",
+    "start": 1.76,
+    "end": 2.6
+   },
+   {
+    "word": "But",
+    "start": 2.64,
+    "end": 2.8
+   },
+   {
+    "word": "soon,",
+    "start": 2.88,
+    "end": 3.573
+   },
+   {
+    "word": "it",
+    "start": 3.627,
+    "end": 3.68
+   },
+   {
+    "word": "went",
+    "start": 3.76,
+    "end": 4.0
+   },
+   {
+    "word": "sour.",
+    "start": 4.08,
+    "end": 5.12
+   }
+  ]
+ },
+ {
+  "id": "q",
+  "visual": "ep-quiz-q",
+  "quiz": {
+   "question": "The trip to the zoo was meant to celebrate Ade's achievement in ...",
+   "options": {
+    "A": "Primary school exams",
+    "B": "JAMB exams",
+    "C": "WAEC exams",
+    "D": "University admission"
+   },
+   "answer": "C"
+  },
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 2,
+  "text": "JAMB-style question. The trip to the zoo was meant to celebrate Ade's achievement in... primary school exams, JAMB exams, WAEC exams, or university admission?",
+  "audio": "audio/w2w-ep02/q.mp3",
+  "duration": 13.12,
+  "words": [
+   {
+    "word": "JAMB-style",
+    "start": 0.0,
+    "end": 0.64
+   },
+   {
+    "word": "question.",
+    "start": 0.72,
+    "end": 2.0
+   },
+   {
+    "word": "The",
+    "start": 2.08,
+    "end": 2.16
+   },
+   {
+    "word": "trip",
+    "start": 2.28,
+    "end": 2.4
+   },
+   {
+    "word": "to",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "word": "the",
+    "start": 2.64,
+    "end": 2.72
+   },
+   {
+    "word": "zoo",
+    "start": 2.8,
+    "end": 3.04
+   },
+   {
+    "word": "was",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "word": "meant",
+    "start": 3.36,
+    "end": 3.52
+   },
+   {
+    "word": "to",
+    "start": 3.6,
+    "end": 3.68
+   },
+   {
+    "word": "celebrate",
+    "start": 3.8,
+    "end": 4.16
+   },
+   {
+    "word": "Ade's",
+    "start": 4.32,
+    "end": 4.64
+   },
+   {
+    "word": "achievement",
+    "start": 4.96,
+    "end": 5.28
+   },
+   {
+    "word": "in...",
+    "start": 5.44,
+    "end": 6.453
+   },
+   {
+    "word": "primary",
+    "start": 6.587,
+    "end": 6.72
+   },
+   {
+    "word": "school",
+    "start": 6.8,
+    "end": 6.96
+   },
+   {
+    "word": "exams,",
+    "start": 7.04,
+    "end": 8.08
+   },
+   {
+    "word": "JAMB",
+    "start": 8.16,
+    "end": 8.4
+   },
+   {
+    "word": "exams,",
+    "start": 8.52,
+    "end": 9.44
+   },
+   {
+    "word": "WAEC",
+    "start": 9.52,
+    "end": 9.92
+   },
+   {
+    "word": "exams,",
+    "start": 10.0,
+    "end": 10.88
+   },
+   {
+    "word": "or",
+    "start": 10.96,
+    "end": 11.2
+   },
+   {
+    "word": "university",
+    "start": 11.36,
+    "end": 11.92
+   },
+   {
+    "word": "admission?",
+    "start": 12.0,
+    "end": 13.12
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "visual": "ep-quiz-a",
+  "quiz": {
+   "question": "The trip to the zoo was meant to celebrate Ade's achievement in ...",
+   "options": {
+    "A": "Primary school exams",
+    "B": "JAMB exams",
+    "C": "WAEC exams",
+    "D": "University admission"
+   },
+   "answer": "C"
+  },
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 2,
+  "text": "The answer is C. WAEC exams. This exact question is on the Prep50 app.",
+  "audio": "audio/w2w-ep02/a.mp3",
+  "duration": 7.2,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.08
+   },
+   {
+    "word": "answer",
+    "start": 0.24,
+    "end": 0.64
+   },
+   {
+    "word": "is",
+    "start": 0.8,
+    "end": 0.96
+   },
+   {
+    "word": "C.",
+    "start": 1.04,
+    "end": 1.84
+   },
+   {
+    "word": "WAEC",
+    "start": 1.92,
+    "end": 2.32
+   },
+   {
+    "word": "exams.",
+    "start": 2.4,
+    "end": 3.68
+   },
+   {
+    "word": "This",
+    "start": 3.76,
+    "end": 3.92
+   },
+   {
+    "word": "exact",
+    "start": 4.0,
+    "end": 4.48
+   },
+   {
+    "word": "question",
+    "start": 4.64,
+    "end": 5.12
+   },
+   {
+    "word": "is",
+    "start": 5.2,
+    "end": 5.28
+   },
+   {
+    "word": "on",
+    "start": 5.32,
+    "end": 5.36
+   },
+   {
+    "word": "the",
+    "start": 5.44,
+    "end": 5.52
+   },
+   {
+    "word": "Prep50",
+    "start": 5.6,
+    "end": 6.16
+   },
+   {
+    "word": "app.",
+    "start": 6.32,
+    "end": 7.2
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "visual": "ep-next",
+  "title": "Seizure at the Wheel",
+  "image": "ill/w2w-ep03/b1.jpg",
+  "text": "Next episode: what happened at the wheel.",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 2,
+  "audio": "audio/w2w-ep02/next.mp3",
+  "duration": 3.6,
+  "words": [
+   {
+    "word": "Next",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "word": "episode:",
+    "start": 0.4,
+    "end": 1.44
+   },
+   {
+    "word": "what",
+    "start": 1.56,
+    "end": 1.68
+   },
+   {
+    "word": "happened",
+    "start": 1.76,
+    "end": 2.24
+   },
+   {
+    "word": "at",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "word": "the",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "word": "wheel.",
+    "start": 2.64,
+    "end": 3.6
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-ep02/cta.mp3",
+  "duration": 6.24,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "word": "for",
+    "start": 0.4,
+    "end": 0.56
+   },
+   {
+    "word": "the",
+    "start": 0.6,
+    "end": 0.64
+   },
+   {
+    "word": "next",
+    "start": 0.72,
+    "end": 0.96
+   },
+   {
+    "word": "episode.",
+    "start": 1.04,
+    "end": 2.08
+   },
+   {
+    "word": "And",
+    "start": 2.16,
+    "end": 2.24
+   },
+   {
+    "word": "practise",
+    "start": 2.32,
+    "end": 2.88
+   },
+   {
+    "word": "every",
+    "start": 2.96,
+    "end": 3.28
+   },
+   {
+    "word": "Wounds",
+    "start": 3.36,
+    "end": 3.6
+   },
+   {
+    "word": "to",
+    "start": 3.68,
+    "end": 3.76
+   },
+   {
+    "word": "Wings",
+    "start": 3.8,
+    "end": 4.0
+   },
+   {
+    "word": "question",
+    "start": 4.08,
+    "end": 4.56
+   },
+   {
+    "word": "on",
+    "start": 4.64,
+    "end": 4.72
+   },
+   {
+    "word": "the",
+    "start": 4.8,
+    "end": 4.88
+   },
+   {
+    "word": "Prep50",
+    "start": 4.96,
+    "end": 5.6
+   },
+   {
+    "word": "app.",
+    "start": 5.68,
+    "end": 6.24
+   }
+  ]
+ }
+]

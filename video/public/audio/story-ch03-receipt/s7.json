@@ -1,0 +1,104 @@
+{
+ "key": [
+  "Now, JAMB could ask you this. What amount was written on the receipt Ahdeh read in Mrs Deji's office?",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 5.944,
+ "words": [
+  {
+   "word": "Now,",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "word": "JAMB",
+   "start": 0.267,
+   "end": 0.476
+  },
+  {
+   "word": "could",
+   "start": 0.546,
+   "end": 0.72
+  },
+  {
+   "word": "ask",
+   "start": 0.766,
+   "end": 0.964
+  },
+  {
+   "word": "you",
+   "start": 0.998,
+   "end": 1.08
+  },
+  {
+   "word": "this.",
+   "start": 1.126,
+   "end": 1.498
+  },
+  {
+   "word": "What",
+   "start": 1.823,
+   "end": 2.055
+  },
+  {
+   "word": "amount",
+   "start": 2.101,
+   "end": 2.438
+  },
+  {
+   "word": "was",
+   "start": 2.485,
+   "end": 2.601
+  },
+  {
+   "word": "written",
+   "start": 2.659,
+   "end": 2.972
+  },
+  {
+   "word": "on",
+   "start": 3.03,
+   "end": 3.1
+  },
+  {
+   "word": "the",
+   "start": 3.135,
+   "end": 3.204
+  },
+  {
+   "word": "receipt",
+   "start": 3.274,
+   "end": 3.634
+  },
+  {
+   "word": "Ade",
+   "start": 3.715,
+   "end": 4.04
+  },
+  {
+   "word": "read",
+   "start": 4.087,
+   "end": 4.307
+  },
+  {
+   "word": "in",
+   "start": 4.377,
+   "end": 4.447
+  },
+  {
+   "word": "Mrs",
+   "start": 4.505,
+   "end": 4.748
+  },
+  {
+   "word": "Deji's",
+   "start": 4.807,
+   "end": 5.178
+  },
+  {
+   "word": "office?",
+   "start": 5.236,
+   "end": 5.944
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "note": "Chapter recaps: 'Chapter N in 60 Seconds'. Summary only (no quiz), built from existing episode art. One per chapter, posted after the chapter's last episode.",
+ "recaps": [
+  {
+   "id": "w2w-recap01",
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "music": "story-emotional",
+   "cover": "w2w-ep01/b1",
+   "open": "Chapter one, Reality Check, in sixty seconds.",
+   "beats": [
+    {
+     "image": "w2w-ep02/b1",
+     "card": "WAEC: 8 A's + 1 B → a zoo trip",
+     "style": "card",
+     "text": "Ade gets eight A's and a B in WAEC. Dad's reward: a Monday trip to the zoo."
+    },
+    {
+     "image": "w2w-ep03/b3",
+     "card": "Seizure at the wheel → nearest hospital",
+     "style": "stamp",
+     "sfx": [
+      "tyre-screech"
+     ],
+     "text": "On the way, Dad has a seizure at the wheel. Uncle Deji takes over and races to the hospital."
+    },
+    {
+     "image": "w2w-ep04/b2",
+     "card": "'He's choking, please!'",
+     "style": "quote",
+     "text": "He's choking, please! The nurses fight to save him. Daddy, you are not dying!"
+    },
+    {
+     "image": "w2w-ep05/b2",
+     "card": "Flashback: Jerry (money) vs Ade (impact)",
+     "style": "card",
+     "text": "Flashback: Jerry says money is the biggest achievement. Ade says wealth is a by-product of impact."
+    },
+    {
+     "image": "w2w-ep07/b3",
+     "card": "Failure is ON the road to success",
+     "style": "card",
+     "text": "Dad's lesson: failure is on the road to success. Use your full potential."
+    },
+    {
+     "image": "w2w-ep08/b3",
+     "card": "Ara (discipline) beats Agbara (power)",
+     "style": "stamp",
+     "text": "Ten blocks, ten days. Disciplined Ara beats powerful Agbara."
+    }
+   ],
+   "next": {
+    "title": "The Doctors Could Not Save Him",
+    "text": "Next: chapter two, episode nine.",
+    "image": "w2w-ep09/b2",
+    "label": "EP 9"
+   }
+  },
+  {
+   "id": "w2w-recap02",
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "music": "story-emotional",
+   "cover": "w2w-ep11/b3",
+   "open": "Chapter two, Fragility, in sixty seconds.",
+   "beats": [
+    {
+     "image": "w2w-ep09/b2",
+     "card": "'The doctors tried. They could not save him.'",
+     "style": "quote",
+     "sfx": [
+      "heartbeat"
+     ],
+     "text": "The doctors tried. They could not save him. It hit Ade like a wave: a simile."
+    },
+    {
+     "image": "w2w-ep10/b3",
+     "card": "'If you do, then everything becomes true.'",
+     "style": "quote",
+     "text": "If you do, then everything becomes true. Ade stops the phone call, as Dad's body goes to the morgue."
+    },
+    {
+     "image": "w2w-ep11/b3",
+     "card": "Three men left home. Only two returned.",
+     "style": "stamp",
+     "text": "Ade blames himself for the excursion. Three men left home, only two returned."
+    },
+    {
+     "image": "w2w-ep12/b4",
+     "card": "Dad's nickname for Ade: 'Doctor'",
+     "style": "card",
+     "text": "He remembers Dad calling him Doctor. My doctor, where is your license?"
+    },
+    {
+     "image": "w2w-ep13/b4",
+     "card": "The dream: ophthalmologist",
+     "style": "card",
+     "text": "His dream, eye doctor, began with a drummer who went blind because his illness wasn't diagnosed early."
+    },
+    {
+     "image": "w2w-ep14/b4",
+     "card": "Autopsy: asphyxia · airway obstruction",
+     "style": "stamp",
+     "text": "Ade will now live with Uncle Deji's family. The autopsy: asphyxia, from airway obstruction."
+    }
+   ],
+   "next": {
+    "title": "Welcome to Uncle Deji's House",
+    "text": "Next: chapter three, episode fifteen.",
+    "image": "w2w-ep15/b1",
+    "label": "EP 15"
+   }
+  }
+ ]
+}

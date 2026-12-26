@@ -1,0 +1,75 @@
+{
+ "key": [
+  "Question five. Amaka was learning graphic design while waiting for admission to study...?",
+  "b8XX4QShLFkd3yZQlz8T",
+  1.1
+ ],
+ "duration": 6.181818181818181,
+ "words": [
+  {
+   "word": "Question",
+   "start": 0.0,
+   "end": 0.2909090909090909
+  },
+  {
+   "word": "five.",
+   "start": 0.4363636363636363,
+   "end": 1.4545454545454546
+  },
+  {
+   "word": "Amaka",
+   "start": 1.5272727272727271,
+   "end": 1.8181818181818181
+  },
+  {
+   "word": "was",
+   "start": 1.9272727272727272,
+   "end": 2.0363636363636366
+  },
+  {
+   "word": "learning",
+   "start": 2.109090909090909,
+   "end": 2.327272727272727
+  },
+  {
+   "word": "graphic",
+   "start": 2.4,
+   "end": 2.6909090909090905
+  },
+  {
+   "word": "design",
+   "start": 2.7636363636363632,
+   "end": 3.2727272727272725
+  },
+  {
+   "word": "while",
+   "start": 3.3454545454545452,
+   "end": 3.5636363636363635
+  },
+  {
+   "word": "waiting",
+   "start": 3.6363636363636362,
+   "end": 3.9272727272727272
+  },
+  {
+   "word": "for",
+   "start": 4.0,
+   "end": 4.072727272727273
+  },
+  {
+   "word": "admission",
+   "start": 4.145454545454545,
+   "end": 4.581818181818181
+  },
+  {
+   "word": "to",
+   "start": 4.654545454545454,
+   "end": 4.727272727272727
+  },
+  {
+   "word": "study...?",
+   "start": 4.8,
+   "end": 6.181818181818181
+  }
+ ]
+}

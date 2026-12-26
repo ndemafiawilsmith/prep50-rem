@@ -1,0 +1,84 @@
+{
+ "key": [
+  "She searches the whole house, then orders Ahdeh and David to bring out their bags.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 5.433,
+ "words": [
+  {
+   "word": "She",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "word": "searches",
+   "start": 0.209,
+   "end": 0.534
+  },
+  {
+   "word": "the",
+   "start": 0.58,
+   "end": 0.65
+  },
+  {
+   "word": "whole",
+   "start": 0.697,
+   "end": 0.894
+  },
+  {
+   "word": "house,",
+   "start": 0.952,
+   "end": 1.428
+  },
+  {
+   "word": "then",
+   "start": 1.707,
+   "end": 1.892
+  },
+  {
+   "word": "orders",
+   "start": 1.974,
+   "end": 2.345
+  },
+  {
+   "word": "Ade",
+   "start": 2.461,
+   "end": 2.81
+  },
+  {
+   "word": "and",
+   "start": 2.844,
+   "end": 2.961
+  },
+  {
+   "word": "David",
+   "start": 3.019,
+   "end": 3.46
+  },
+  {
+   "word": "to",
+   "start": 3.587,
+   "end": 3.727
+  },
+  {
+   "word": "bring",
+   "start": 3.785,
+   "end": 4.017
+  },
+  {
+   "word": "out",
+   "start": 4.098,
+   "end": 4.284
+  },
+  {
+   "word": "their",
+   "start": 4.331,
+   "end": 4.516
+  },
+  {
+   "word": "bags.",
+   "start": 4.574,
+   "end": 5.433
+  }
+ ]
+}

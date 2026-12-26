@@ -1,0 +1,1247 @@
+[
+ {
+  "id": "s1",
+  "visual": "ep-open",
+  "title": "Water in a Knitted Basket",
+  "image": "ill/w2w-ep19/b1.jpg",
+  "music": "story-emotional",
+  "text": "Wounds to Wings, episode nineteen. Water in a Knitted Basket.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 19,
+  "audio": "audio/w2w-ep19/s1.mp3",
+  "duration": 4.8,
+  "words": [
+   {
+    "word": "Wounds",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "to",
+    "start": 0.4363636363636363,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "Wings,",
+    "start": 0.5818181818181818,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "episode",
+    "start": 1.3090909090909089,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "nineteen.",
+    "start": 1.8181818181818181,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "Water",
+    "start": 2.9818181818181815,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "in",
+    "start": 3.4909090909090903,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "a",
+    "start": 3.6363636363636362,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "Knitted",
+    "start": 3.745454545454545,
+    "end": 4.0
+   },
+   {
+    "word": "Basket.",
+    "start": 4.072727272727273,
+    "end": 4.8
+   }
+  ]
+ },
+ {
+  "id": "prev",
+  "visual": "ep-prev",
+  "image": "ill/w2w-ep18/b3.jpg",
+  "text": "Previously: Ade met Amaka at training, and began reading her Nursing books.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 19,
+  "audio": "audio/w2w-ep19/prev.mp3",
+  "duration": 5.672727272727273,
+  "words": [
+   {
+    "word": "Previously:",
+    "start": 0.0,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "Ade",
+    "start": 1.4545454545454546,
+    "end": 1.7090909090909088
+   },
+   {
+    "word": "met",
+    "start": 1.7454545454545451,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "Amaka",
+    "start": 1.9636363636363636,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "at",
+    "start": 2.4,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "training,",
+    "start": 2.7636363636363632,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "and",
+    "start": 3.3454545454545452,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "began",
+    "start": 3.5390909090909086,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "reading",
+    "start": 3.9272727272727272,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "her",
+    "start": 4.145454545454545,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "Nursing",
+    "start": 4.327272727272727,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "books.",
+    "start": 4.727272727272727,
+    "end": 5.672727272727273
+   }
+  ]
+ },
+ {
+  "id": "b1",
+  "visual": "ill-beat",
+  "beat": 0,
+  "image": "ill/w2w-ep19/b1.jpg",
+  "text": "Two months in, Ade still has no laptop. He jots notes in class, then practises on Amaka's laptop. Mr Gideon warns him: You are pouring water into a tightly knitted basket.",
+  "card": "'You are pouring water into a tightly knitted basket.'",
+  "style": "quote",
+  "sfx": [],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 19,
+  "audio": "audio/w2w-ep19/b1.mp3",
+  "duration": 13.018181818181818,
+  "words": [
+   {
+    "word": "Two",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "months",
+    "start": 0.21818181818181814,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "in,",
+    "start": 0.5818181818181818,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "Ade",
+    "start": 1.3090909090909089,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "still",
+    "start": 1.7818181818181817,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "has",
+    "start": 2.0363636363636366,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "no",
+    "start": 2.4,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "laptop.",
+    "start": 2.6181818181818177,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "He",
+    "start": 3.709090909090909,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "jots",
+    "start": 3.8545454545454545,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "notes",
+    "start": 4.145454545454545,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "in",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "class,",
+    "start": 4.581818181818181,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "then",
+    "start": 5.2727272727272725,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "practises",
+    "start": 5.418181818181818,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "on",
+    "start": 5.963636363636363,
+    "end": 6.036363636363635
+   },
+   {
+    "word": "Amaka's",
+    "start": 6.1090909090909085,
+    "end": 6.472727272727273
+   },
+   {
+    "word": "laptop.",
+    "start": 6.509090909090909,
+    "end": 7.5636363636363635
+   },
+   {
+    "word": "Mr",
+    "start": 7.599999999999999,
+    "end": 7.781818181818181
+   },
+   {
+    "word": "Gideon",
+    "start": 7.8545454545454545,
+    "end": 8.218181818181817
+   },
+   {
+    "word": "warns",
+    "start": 8.29090909090909,
+    "end": 8.58181818181818
+   },
+   {
+    "word": "him:",
+    "start": 8.654545454545454,
+    "end": 9.381818181818181
+   },
+   {
+    "word": "You",
+    "start": 9.454545454545453,
+    "end": 9.527272727272727
+   },
+   {
+    "word": "are",
+    "start": 9.636363636363635,
+    "end": 9.745454545454546
+   },
+   {
+    "word": "pouring",
+    "start": 9.89090909090909,
+    "end": 10.18181818181818
+   },
+   {
+    "word": "water",
+    "start": 10.254545454545454,
+    "end": 10.618181818181817
+   },
+   {
+    "word": "into",
+    "start": 10.69090909090909,
+    "end": 10.909090909090908
+   },
+   {
+    "word": "a",
+    "start": 10.98181818181818,
+    "end": 11.054545454545453
+   },
+   {
+    "word": "tightly",
+    "start": 11.127272727272727,
+    "end": 11.49090909090909
+   },
+   {
+    "word": "knitted",
+    "start": 11.563636363636363,
+    "end": 11.854545454545454
+   },
+   {
+    "word": "basket.",
+    "start": 11.927272727272726,
+    "end": 13.018181818181818
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "visual": "ill-beat",
+  "beat": 1,
+  "image": "ill/w2w-ep19/b2.jpg",
+  "text": "That's a metaphor. No like, no as. However tight the basket, the water leaks out sooner or later. Without a laptop, his learning leaks away too.",
+  "card": "No 'like', no 'as' = Metaphor",
+  "style": "stamp",
+  "sfx": [
+   "impact-hit"
+  ],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 19,
+  "audio": "audio/w2w-ep19/b2.mp3",
+  "duration": 11.345454545454546,
+  "words": [
+   {
+    "word": "That's",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "a",
+    "start": 0.3272727272727272,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "metaphor.",
+    "start": 0.4363636363636363,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "No",
+    "start": 1.5999999999999999,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "like,",
+    "start": 1.7454545454545451,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "no",
+    "start": 2.4,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "as.",
+    "start": 2.6909090909090905,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "However",
+    "start": 3.7818181818181817,
+    "end": 4.0
+   },
+   {
+    "word": "tight",
+    "start": 4.072727272727273,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "the",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "basket,",
+    "start": 4.581818181818181,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "the",
+    "start": 5.454545454545454,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "water",
+    "start": 5.6,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "leaks",
+    "start": 5.963636363636363,
+    "end": 6.254545454545454
+   },
+   {
+    "word": "out",
+    "start": 6.327272727272727,
+    "end": 6.545454545454545
+   },
+   {
+    "word": "sooner",
+    "start": 6.618181818181818,
+    "end": 6.981818181818181
+   },
+   {
+    "word": "or",
+    "start": 7.054545454545454,
+    "end": 7.127272727272727
+   },
+   {
+    "word": "later.",
+    "start": 7.309090909090908,
+    "end": 8.072727272727272
+   },
+   {
+    "word": "Without",
+    "start": 8.218181818181817,
+    "end": 8.363636363636362
+   },
+   {
+    "word": "a",
+    "start": 8.436363636363636,
+    "end": 8.472727272727273
+   },
+   {
+    "word": "laptop,",
+    "start": 8.509090909090908,
+    "end": 9.2
+   },
+   {
+    "word": "his",
+    "start": 9.236363636363636,
+    "end": 9.381818181818181
+   },
+   {
+    "word": "learning",
+    "start": 9.454545454545453,
+    "end": 9.818181818181818
+   },
+   {
+    "word": "leaks",
+    "start": 9.854545454545454,
+    "end": 10.036363636363635
+   },
+   {
+    "word": "away",
+    "start": 10.109090909090908,
+    "end": 10.399999999999999
+   },
+   {
+    "word": "too.",
+    "start": 10.47272727272727,
+    "end": 11.345454545454546
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "visual": "ill-beat",
+  "beat": 2,
+  "image": "ill/w2w-ep19/b3.jpg",
+  "text": "Mrs Deji does nothing about it. So Ade pauses training to work two months in her wholesale drinks shop, for thirty thousand naira.",
+  "card": "Plan: 2 months in the drinks shop = ₦30,000",
+  "style": "card",
+  "sfx": [],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 19,
+  "audio": "audio/w2w-ep19/b3.mp3",
+  "duration": 8.58181818181818,
+  "words": [
+   {
+    "word": "Mrs",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "Deji",
+    "start": 0.36363636363636365,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "does",
+    "start": 0.8727272727272726,
+    "end": 1.0181818181818183
+   },
+   {
+    "word": "nothing",
+    "start": 1.0909090909090908,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "about",
+    "start": 1.5272727272727271,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "it.",
+    "start": 1.8181818181818181,
+    "end": 2.509090909090909
+   },
+   {
+    "word": "So",
+    "start": 2.545454545454545,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "Ade",
+    "start": 2.7636363636363632,
+    "end": 3.0181818181818176
+   },
+   {
+    "word": "pauses",
+    "start": 3.0545454545454542,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "training",
+    "start": 3.4909090909090903,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "to",
+    "start": 4.0,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "work",
+    "start": 4.218181818181818,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "two",
+    "start": 4.436363636363636,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "months",
+    "start": 4.8,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "in",
+    "start": 5.018181818181818,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "her",
+    "start": 5.163636363636363,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "wholesale",
+    "start": 5.309090909090909,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "drinks",
+    "start": 5.818181818181818,
+    "end": 6.036363636363635
+   },
+   {
+    "word": "shop,",
+    "start": 6.1090909090909085,
+    "end": 6.581818181818181
+   },
+   {
+    "word": "for",
+    "start": 6.618181818181818,
+    "end": 6.836363636363635
+   },
+   {
+    "word": "thirty",
+    "start": 6.872727272727272,
+    "end": 7.127272727272727
+   },
+   {
+    "word": "thousand",
+    "start": 7.2727272727272725,
+    "end": 7.636363636363636
+   },
+   {
+    "word": "naira.",
+    "start": 7.709090909090909,
+    "end": 8.58181818181818
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "visual": "ill-beat",
+  "beat": 3,
+  "image": "ill/w2w-ep19/b4.jpg",
+  "text": "Used laptops cost thirty-five or fifty thousand naira. Mr Gideon says: we don't climb our ladders from the top. But raise your leg a bit, and start from the second step. Ade aims for fifty.",
+  "card": "'We don't climb our ladders from the top.'",
+  "style": "quote",
+  "sfx": [],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 19,
+  "audio": "audio/w2w-ep19/b4.mp3",
+  "duration": 12.945454545454545,
+  "words": [
+   {
+    "word": "Used",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "laptops",
+    "start": 0.36363636363636365,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "cost",
+    "start": 0.9454545454545454,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "thirty-five",
+    "start": 1.2363636363636363,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "or",
+    "start": 2.0363636363636366,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "fifty",
+    "start": 2.218181818181818,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "thousand",
+    "start": 2.545454545454545,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "naira.",
+    "start": 2.9454545454545453,
+    "end": 4.0
+   },
+   {
+    "word": "Mr",
+    "start": 4.036363636363636,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "Gideon",
+    "start": 4.327272727272727,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "says:",
+    "start": 5.127272727272727,
+    "end": 5.575454545454545
+   },
+   {
+    "word": "we",
+    "start": 5.624545454545454,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "don't",
+    "start": 5.709090909090909,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "climb",
+    "start": 5.963636363636363,
+    "end": 6.181818181818181
+   },
+   {
+    "word": "our",
+    "start": 6.254545454545454,
+    "end": 6.327272727272727
+   },
+   {
+    "word": "ladders",
+    "start": 6.363636363636363,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "from",
+    "start": 6.763636363636364,
+    "end": 6.836363636363635
+   },
+   {
+    "word": "the",
+    "start": 6.909090909090908,
+    "end": 6.981818181818181
+   },
+   {
+    "word": "top.",
+    "start": 7.054545454545454,
+    "end": 7.9027272727272715
+   },
+   {
+    "word": "But",
+    "start": 8.024545454545454,
+    "end": 8.145454545454546
+   },
+   {
+    "word": "raise",
+    "start": 8.254545454545454,
+    "end": 8.363636363636362
+   },
+   {
+    "word": "your",
+    "start": 8.436363636363636,
+    "end": 8.509090909090908
+   },
+   {
+    "word": "leg",
+    "start": 8.58181818181818,
+    "end": 8.654545454545454
+   },
+   {
+    "word": "a",
+    "start": 8.799999999999999,
+    "end": 8.92090909090909
+   },
+   {
+    "word": "bit,",
+    "start": 9.042727272727271,
+    "end": 9.211818181818181
+   },
+   {
+    "word": "and",
+    "start": 9.26090909090909,
+    "end": 9.309090909090909
+   },
+   {
+    "word": "start",
+    "start": 9.381818181818181,
+    "end": 9.527272727272727
+   },
+   {
+    "word": "from",
+    "start": 9.6,
+    "end": 9.672727272727272
+   },
+   {
+    "word": "the",
+    "start": 9.745454545454546,
+    "end": 9.818181818181818
+   },
+   {
+    "word": "second",
+    "start": 9.89090909090909,
+    "end": 10.18181818181818
+   },
+   {
+    "word": "step.",
+    "start": 10.254545454545454,
+    "end": 11.09090909090909
+   },
+   {
+    "word": "Ade",
+    "start": 11.127272727272727,
+    "end": 11.454545454545453
+   },
+   {
+    "word": "aims",
+    "start": 11.49090909090909,
+    "end": 11.709090909090909
+   },
+   {
+    "word": "for",
+    "start": 11.781818181818181,
+    "end": 11.927272727272726
+   },
+   {
+    "word": "fifty.",
+    "start": 11.999999999999998,
+    "end": 12.945454545454545
+   }
+  ]
+ },
+ {
+  "id": "q",
+  "visual": "ep-quiz-q",
+  "quiz": {
+   "question": "To save for a laptop, Ade agreed to work at Mrs Deji's shop for two months for a payment of ...",
+   "options": {
+    "A": "Forty thousand naira",
+    "B": "Twenty thousand naira",
+    "C": "Fifty thousand naira",
+    "D": "Thirty thousand naira"
+   },
+   "answer": "D"
+  },
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 19,
+  "text": "JAMB-style question. To save for a laptop, Ade agreed to work at Mrs Deji's shop for two months, for a payment of... forty thousand, twenty thousand, fifty thousand, or thirty thousand naira?",
+  "audio": "audio/w2w-ep19/q.mp3",
+  "duration": 15.127272727272727,
+  "words": [
+   {
+    "word": "JAMB-style",
+    "start": 0.0,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "question.",
+    "start": 1.3090909090909089,
+    "end": 2.4
+   },
+   {
+    "word": "To",
+    "start": 2.4727272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "save",
+    "start": 2.6181818181818177,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "for",
+    "start": 2.909090909090909,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "a",
+    "start": 3.0181818181818176,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "laptop,",
+    "start": 3.127272727272727,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "Ade",
+    "start": 4.0,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "agreed",
+    "start": 4.363636363636363,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "to",
+    "start": 4.654545454545454,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "work",
+    "start": 4.8,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "at",
+    "start": 5.018181818181818,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "Mrs",
+    "start": 5.236363636363635,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "Deji's",
+    "start": 5.454545454545454,
+    "end": 5.818181818181818
+   },
+   {
+    "word": "shop",
+    "start": 5.890909090909091,
+    "end": 6.1090909090909085
+   },
+   {
+    "word": "for",
+    "start": 6.181818181818181,
+    "end": 6.327272727272727
+   },
+   {
+    "word": "two",
+    "start": 6.3999999999999995,
+    "end": 6.545454545454545
+   },
+   {
+    "word": "months,",
+    "start": 6.618181818181818,
+    "end": 7.320909090909091
+   },
+   {
+    "word": "for",
+    "start": 7.369999999999999,
+    "end": 7.418181818181818
+   },
+   {
+    "word": "a",
+    "start": 7.454545454545453,
+    "end": 7.49090909090909
+   },
+   {
+    "word": "payment",
+    "start": 7.5636363636363635,
+    "end": 8.0
+   },
+   {
+    "word": "of...",
+    "start": 8.145454545454546,
+    "end": 9.054545454545455
+   },
+   {
+    "word": "forty",
+    "start": 9.09090909090909,
+    "end": 9.381818181818181
+   },
+   {
+    "word": "thousand,",
+    "start": 9.454545454545453,
+    "end": 10.497272727272726
+   },
+   {
+    "word": "twenty",
+    "start": 10.593636363636364,
+    "end": 10.69090909090909
+   },
+   {
+    "word": "thousand,",
+    "start": 10.763636363636362,
+    "end": 11.745454545454544
+   },
+   {
+    "word": "fifty",
+    "start": 11.781818181818181,
+    "end": 12.07272727272727
+   },
+   {
+    "word": "thousand,",
+    "start": 12.145454545454545,
+    "end": 13.018181818181818
+   },
+   {
+    "word": "or",
+    "start": 13.09090909090909,
+    "end": 13.163636363636362
+   },
+   {
+    "word": "thirty",
+    "start": 13.2,
+    "end": 13.454545454545453
+   },
+   {
+    "word": "thousand",
+    "start": 13.6,
+    "end": 13.963636363636361
+   },
+   {
+    "word": "naira?",
+    "start": 14.0,
+    "end": 15.127272727272727
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "visual": "ep-quiz-a",
+  "quiz": {
+   "question": "To save for a laptop, Ade agreed to work at Mrs Deji's shop for two months for a payment of ...",
+   "options": {
+    "A": "Forty thousand naira",
+    "B": "Twenty thousand naira",
+    "C": "Fifty thousand naira",
+    "D": "Thirty thousand naira"
+   },
+   "answer": "D"
+  },
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 19,
+  "text": "The answer is D. Thirty thousand naira. This exact question is on the Prep50 app.",
+  "audio": "audio/w2w-ep19/a.mp3",
+  "duration": 6.836363636363635,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.07272727272727272
+   },
+   {
+    "word": "answer",
+    "start": 0.21818181818181814,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "is",
+    "start": 0.7999999999999999,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "D.",
+    "start": 1.0181818181818183,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "Thirty",
+    "start": 1.8181818181818181,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "thousand",
+    "start": 2.1818181818181817,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "naira.",
+    "start": 2.545454545454545,
+    "end": 3.4909090909090903
+   },
+   {
+    "word": "This",
+    "start": 3.5636363636363635,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "exact",
+    "start": 3.7818181818181817,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "question",
+    "start": 4.218181818181818,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "is",
+    "start": 4.727272727272727,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "on",
+    "start": 4.945454545454545,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "the",
+    "start": 5.09090909090909,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "Prep50",
+    "start": 5.236363636363635,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "app.",
+    "start": 5.818181818181818,
+    "end": 6.836363636363635
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "visual": "ep-next",
+  "title": "The Night Hustle",
+  "line1": null,
+  "image": "ill/w2w-ep20/b1.jpg",
+  "text": "Next episode: Ade needs twenty thousand naira more. So he hits the street at night.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 19,
+  "audio": "audio/w2w-ep19/next.mp3",
+  "duration": 6.472727272727273,
+  "words": [
+   {
+    "word": "Next",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "episode:",
+    "start": 0.36363636363636365,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "Ade",
+    "start": 1.5272727272727271,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "needs",
+    "start": 1.8909090909090909,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "twenty",
+    "start": 2.2545454545454544,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "thousand",
+    "start": 2.6909090909090905,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "naira",
+    "start": 3.0545454545454542,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "more.",
+    "start": 3.4181818181818175,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "So",
+    "start": 4.218181818181818,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "he",
+    "start": 4.509090909090909,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "hits",
+    "start": 4.727272727272727,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "the",
+    "start": 5.018181818181818,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "street",
+    "start": 5.163636363636363,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "at",
+    "start": 5.454545454545454,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "night.",
+    "start": 5.6,
+    "end": 6.472727272727273
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-ep19/cta.mp3",
+  "duration": 5.745454545454545,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "for",
+    "start": 0.36363636363636365,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "the",
+    "start": 0.5090909090909091,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "next",
+    "start": 0.6545454545454544,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "episode.",
+    "start": 0.9454545454545454,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "And",
+    "start": 1.9636363636363636,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "practise",
+    "start": 2.109090909090909,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "every",
+    "start": 2.7636363636363632,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "Wounds",
+    "start": 3.127272727272727,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "to",
+    "start": 3.4181818181818175,
+    "end": 3.4909090909090903
+   },
+   {
+    "word": "Wings",
+    "start": 3.527272727272727,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "question",
+    "start": 3.8545454545454545,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "on",
+    "start": 4.363636363636363,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "the",
+    "start": 4.509090909090909,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "Prep50",
+    "start": 4.654545454545454,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "app.",
+    "start": 5.309090909090909,
+    "end": 5.745454545454545
+   }
+  ]
+ }
+]

@@ -1,0 +1,99 @@
+{
+ "key": [
+  "Jerry just sits there, unmoved. Then a voice says, Set him free. Let him go. And Ahdeh runs.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 6.966,
+ "words": [
+  {
+   "word": "Jerry",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "word": "just",
+   "start": 0.372,
+   "end": 0.557
+  },
+  {
+   "word": "sits",
+   "start": 0.592,
+   "end": 0.813
+  },
+  {
+   "word": "there,",
+   "start": 0.859,
+   "end": 1.289
+  },
+  {
+   "word": "unmoved.",
+   "start": 1.533,
+   "end": 2.229
+  },
+  {
+   "word": "Then",
+   "start": 2.554,
+   "end": 2.728
+  },
+  {
+   "word": "a",
+   "start": 2.786,
+   "end": 2.821
+  },
+  {
+   "word": "voice",
+   "start": 2.891,
+   "end": 3.123
+  },
+  {
+   "word": "says,",
+   "start": 3.146,
+   "end": 3.553
+  },
+  {
+   "word": "Set",
+   "start": 3.704,
+   "end": 3.936
+  },
+  {
+   "word": "him",
+   "start": 3.982,
+   "end": 4.087
+  },
+  {
+   "word": "free.",
+   "start": 4.156,
+   "end": 4.493
+  },
+  {
+   "word": "Let",
+   "start": 4.609,
+   "end": 4.772
+  },
+  {
+   "word": "him",
+   "start": 4.818,
+   "end": 4.911
+  },
+  {
+   "word": "go.",
+   "start": 4.969,
+   "end": 5.259
+  },
+  {
+   "word": "And",
+   "start": 5.584,
+   "end": 5.759
+  },
+  {
+   "word": "Ade",
+   "start": 5.875,
+   "end": 6.177
+  },
+  {
+   "word": "runs.",
+   "start": 6.235,
+   "end": 6.966
+  }
+ ]
+}

@@ -1,0 +1,1218 @@
+[
+ {
+  "id": "open",
+  "visual": "qt-open",
+  "music": "hype-afrobeats",
+  "episodes": [
+   10,
+   11,
+   12
+  ],
+  "qtotal": 5,
+  "images": [
+   "ill/w2w-ep10/b1.jpg",
+   "ill/w2w-ep11/b1.jpg",
+   "ill/w2w-ep12/b1.jpg"
+  ],
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "text": "Question time! Five questions from Wounds to Wings, episodes 10 to 12. Can you get all five?",
+  "audio": "audio/w2w-qt04/open.mp3",
+  "duration": 6.472727272727273,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "time!",
+    "start": 0.5090909090909091,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "Five",
+    "start": 1.3818181818181816,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "questions",
+    "start": 1.6727272727272726,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "from",
+    "start": 2.1818181818181817,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "Wounds",
+    "start": 2.4,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "to",
+    "start": 2.727272727272727,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "Wings,",
+    "start": 2.8363636363636364,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "episodes",
+    "start": 3.3454545454545452,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "10",
+    "start": 3.9272727272727272,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "to",
+    "start": 4.29090909090909,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "12.",
+    "start": 4.509090909090909,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "Can",
+    "start": 5.309090909090909,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "you",
+    "start": 5.49090909090909,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "get",
+    "start": 5.6,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "all",
+    "start": 5.745454545454545,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "five?",
+    "start": 6.1090909090909085,
+    "end": 6.472727272727273
+   }
+  ]
+ },
+ {
+  "id": "q1",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Ade saw his father's body being wheeled to the ...",
+   "options": {
+    "A": "Ward",
+    "B": "Morgue",
+    "C": "Operating theatre",
+    "D": "Ambulance"
+   },
+   "answer": "B"
+  },
+  "qnum": 1,
+  "qtotal": 5,
+  "fromEpisode": 10,
+  "image": "ill/w2w-ep10/b2.jpg",
+  "inApp": true,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "text": "Question one. Ade saw his father's body being wheeled to the...?",
+  "audio": "audio/w2w-qt04/q1.mp3",
+  "duration": 5.09090909090909,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "one.",
+    "start": 0.5090909090909091,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "Ade",
+    "start": 1.5272727272727271,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "saw",
+    "start": 1.8909090909090909,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "his",
+    "start": 2.109090909090909,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "father's",
+    "start": 2.327272727272727,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "body",
+    "start": 2.8727272727272726,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "being",
+    "start": 3.127272727272727,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "wheeled",
+    "start": 3.4181818181818175,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "to",
+    "start": 3.7818181818181817,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "the...?",
+    "start": 4.0,
+    "end": 5.09090909090909
+   }
+  ]
+ },
+ {
+  "id": "a1",
+  "visual": "qt-a",
+  "why": "Down the corridor, to the morgue.",
+  "quiz": {
+   "question": "Ade saw his father's body being wheeled to the ...",
+   "options": {
+    "A": "Ward",
+    "B": "Morgue",
+    "C": "Operating theatre",
+    "D": "Ambulance"
+   },
+   "answer": "B"
+  },
+  "qnum": 1,
+  "qtotal": 5,
+  "fromEpisode": 10,
+  "image": "ill/w2w-ep10/b2.jpg",
+  "inApp": true,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "text": "B! Morgue. Down the corridor, to the morgue.",
+  "audio": "audio/w2w-qt04/a1.mp3",
+  "duration": 4.509090909090909,
+  "words": [
+   {
+    "word": "B!",
+    "start": 0.0,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "Morgue.",
+    "start": 0.8727272727272726,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "Down",
+    "start": 2.0,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "the",
+    "start": 2.1818181818181817,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "corridor,",
+    "start": 2.327272727272727,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "to",
+    "start": 3.0545454545454542,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "the",
+    "start": 3.1999999999999997,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "morgue.",
+    "start": 3.309090909090909,
+    "end": 4.509090909090909
+   }
+  ]
+ },
+ {
+  "id": "q2",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "'I wanted to move but my legs refused to budge' contains an example of ...",
+   "options": {
+    "A": "Simile",
+    "B": "Hyperbole",
+    "C": "Personification",
+    "D": "Onomatopoeia"
+   },
+   "answer": "C"
+  },
+  "qnum": 2,
+  "qtotal": 5,
+  "fromEpisode": 10,
+  "image": "ill/w2w-ep10/b2.jpg",
+  "inApp": false,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "text": "Question two. I wanted to move but my legs refused to budge. What figure of speech?",
+  "audio": "audio/w2w-qt04/q2.mp3",
+  "duration": 6.6909090909090905,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "two.",
+    "start": 0.5090909090909091,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "I",
+    "start": 1.4545454545454546,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "wanted",
+    "start": 1.6727272727272726,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "to",
+    "start": 1.8909090909090909,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "move",
+    "start": 2.109090909090909,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "but",
+    "start": 2.6181818181818177,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "my",
+    "start": 2.7636363636363632,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "legs",
+    "start": 2.9818181818181815,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "refused",
+    "start": 3.3454545454545452,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "to",
+    "start": 3.9272727272727272,
+    "end": 4.0
+   },
+   {
+    "word": "budge.",
+    "start": 4.072727272727273,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "What",
+    "start": 5.054545454545454,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "figure",
+    "start": 5.309090909090909,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "of",
+    "start": 5.5272727272727264,
+    "end": 5.6
+   },
+   {
+    "word": "speech?",
+    "start": 5.672727272727273,
+    "end": 6.6909090909090905
+   }
+  ]
+ },
+ {
+  "id": "a2",
+  "visual": "qt-a",
+  "why": "Legs can't 'refuse': a human action given to a thing = personification.",
+  "quiz": {
+   "question": "'I wanted to move but my legs refused to budge' contains an example of ...",
+   "options": {
+    "A": "Simile",
+    "B": "Hyperbole",
+    "C": "Personification",
+    "D": "Onomatopoeia"
+   },
+   "answer": "C"
+  },
+  "qnum": 2,
+  "qtotal": 5,
+  "fromEpisode": 10,
+  "image": "ill/w2w-ep10/b2.jpg",
+  "inApp": false,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "text": "C! Personification. Legs can't refuse. Giving a human action to a thing is personification.",
+  "audio": "audio/w2w-qt04/a2.mp3",
+  "duration": 7.8545454545454545,
+  "words": [
+   {
+    "word": "C!",
+    "start": 0.0,
+    "end": 0.6545454545454544
+   },
+   {
+    "word": "Personification.",
+    "start": 0.8363636363636363,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "Legs",
+    "start": 2.327272727272727,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "can't",
+    "start": 2.7636363636363632,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "refuse.",
+    "start": 3.1999999999999997,
+    "end": 4.254545454545454
+   },
+   {
+    "word": "Giving",
+    "start": 4.29090909090909,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "a",
+    "start": 4.581818181818181,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "human",
+    "start": 4.836363636363636,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "action",
+    "start": 5.09090909090909,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "to",
+    "start": 5.454545454545454,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "a",
+    "start": 5.6,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "thing",
+    "start": 5.745454545454545,
+    "end": 6.1090909090909085
+   },
+   {
+    "word": "is",
+    "start": 6.181818181818181,
+    "end": 6.254545454545454
+   },
+   {
+    "word": "personification.",
+    "start": 6.327272727272727,
+    "end": 7.8545454545454545
+   }
+  ]
+ },
+ {
+  "id": "q3",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Ade blamed himself for his father's death because he had ...",
+   "options": {
+    "A": "Made him drive too fast",
+    "B": "Stressed him for an excursion",
+    "C": "Argued with him",
+    "D": "Not called for help earlier"
+   },
+   "answer": "B"
+  },
+  "qnum": 3,
+  "qtotal": 5,
+  "fromEpisode": 11,
+  "image": "ill/w2w-ep11/b2.jpg",
+  "inApp": true,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "text": "Question three. Ade blamed himself for his father's death because he had...?",
+  "audio": "audio/w2w-qt04/q3.mp3",
+  "duration": 5.454545454545454,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "three.",
+    "start": 0.5090909090909091,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "Ade",
+    "start": 1.5272727272727271,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "blamed",
+    "start": 1.8909090909090909,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "himself",
+    "start": 2.2909090909090906,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "for",
+    "start": 2.6909090909090905,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "his",
+    "start": 2.8363636363636364,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "father's",
+    "start": 2.9818181818181815,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "death",
+    "start": 3.5636363636363635,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "because",
+    "start": 3.7818181818181817,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "he",
+    "start": 4.254545454545454,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "had...?",
+    "start": 4.436363636363636,
+    "end": 5.454545454545454
+   }
+  ]
+ },
+ {
+  "id": "a3",
+  "visual": "qt-a",
+  "why": "'What if I had not... stressed him for an excursion?'",
+  "quiz": {
+   "question": "Ade blamed himself for his father's death because he had ...",
+   "options": {
+    "A": "Made him drive too fast",
+    "B": "Stressed him for an excursion",
+    "C": "Argued with him",
+    "D": "Not called for help earlier"
+   },
+   "answer": "B"
+  },
+  "qnum": 3,
+  "qtotal": 5,
+  "fromEpisode": 11,
+  "image": "ill/w2w-ep11/b2.jpg",
+  "inApp": true,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "text": "B! Stressed him for an excursion. What if I had not stressed him for an excursion?",
+  "audio": "audio/w2w-qt04/a3.mp3",
+  "duration": 6.327272727272727,
+  "words": [
+   {
+    "word": "B!",
+    "start": 0.0,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "Stressed",
+    "start": 0.7999999999999999,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "him",
+    "start": 1.2363636363636363,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "for",
+    "start": 1.4545454545454546,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "an",
+    "start": 1.5999999999999999,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "excursion.",
+    "start": 1.8181818181818181,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "What",
+    "start": 3.1999999999999997,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "if",
+    "start": 3.3454545454545452,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "I",
+    "start": 3.4909090909090903,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "had",
+    "start": 3.6727272727272724,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "not",
+    "start": 3.8545454545454545,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "stressed",
+    "start": 4.145454545454545,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "him",
+    "start": 4.509090909090909,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "for",
+    "start": 4.654545454545454,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "an",
+    "start": 4.763636363636364,
+    "end": 4.8
+   },
+   {
+    "word": "excursion?",
+    "start": 4.872727272727273,
+    "end": 6.327272727272727
+   }
+  ]
+ },
+ {
+  "id": "q4",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Ade's father was to be buried the ...",
+   "options": {
+    "A": "Following week",
+    "B": "Next month",
+    "C": "Next day",
+    "D": "Same day"
+   },
+   "answer": "C"
+  },
+  "qnum": 4,
+  "qtotal": 5,
+  "fromEpisode": 11,
+  "image": "ill/w2w-ep11/b2.jpg",
+  "inApp": true,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "text": "Question four. Ade's father was to be buried...?",
+  "audio": "audio/w2w-qt04/q4.mp3",
+  "duration": 4.072727272727273,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "four.",
+    "start": 0.5090909090909091,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "Ade's",
+    "start": 1.5999999999999999,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "father",
+    "start": 1.9636363636363636,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "was",
+    "start": 2.4363636363636365,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "to",
+    "start": 2.5818181818181816,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "be",
+    "start": 2.6909090909090905,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "buried...?",
+    "start": 2.9454545454545453,
+    "end": 4.072727272727273
+   }
+  ]
+ },
+ {
+  "id": "a4",
+  "visual": "qt-a",
+  "why": "His body was kept in the mortuary, to be buried the next day.",
+  "quiz": {
+   "question": "Ade's father was to be buried the ...",
+   "options": {
+    "A": "Following week",
+    "B": "Next month",
+    "C": "Next day",
+    "D": "Same day"
+   },
+   "answer": "C"
+  },
+  "qnum": 4,
+  "qtotal": 5,
+  "fromEpisode": 11,
+  "image": "ill/w2w-ep11/b2.jpg",
+  "inApp": true,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "text": "C! Next day. His body was kept in the mortuary, to be buried the next day.",
+  "audio": "audio/w2w-qt04/a4.mp3",
+  "duration": 6.036363636363635,
+  "words": [
+   {
+    "word": "C!",
+    "start": 0.0,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "Next",
+    "start": 0.8727272727272726,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "day.",
+    "start": 1.2363636363636363,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "His",
+    "start": 2.145454545454545,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "body",
+    "start": 2.3636363636363633,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "was",
+    "start": 2.545454545454545,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "kept",
+    "start": 2.7636363636363632,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "in",
+    "start": 2.9818181818181815,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "the",
+    "start": 3.0909090909090904,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "mortuary,",
+    "start": 3.1999999999999997,
+    "end": 3.879090909090909
+   },
+   {
+    "word": "to",
+    "start": 3.9027272727272724,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "be",
+    "start": 4.0,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "buried",
+    "start": 4.145454545454545,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "the",
+    "start": 4.581818181818181,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "next",
+    "start": 4.727272727272727,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "day.",
+    "start": 5.018181818181818,
+    "end": 6.036363636363635
+   }
+  ]
+ },
+ {
+  "id": "q5",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "In the doctor-and-patient game, what name did Ade call his father?",
+   "options": {
+    "A": "Mr Mike",
+    "B": "Mr Moses",
+    "C": "Mr Gideon",
+    "D": "Mr Fredrick"
+   },
+   "answer": "A"
+  },
+  "qnum": 5,
+  "qtotal": 5,
+  "fromEpisode": 12,
+  "image": "ill/w2w-ep12/b2.jpg",
+  "inApp": false,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "text": "Question five. In the doctor and patient game, what name did Ade call his father?",
+  "audio": "audio/w2w-qt04/q5.mp3",
+  "duration": 6.327272727272727,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "five.",
+    "start": 0.5090909090909091,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "In",
+    "start": 1.5272727272727271,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "the",
+    "start": 1.6363636363636362,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "doctor",
+    "start": 1.7454545454545451,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "and",
+    "start": 2.109090909090909,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "patient",
+    "start": 2.2545454545454544,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "game,",
+    "start": 2.6909090909090905,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "what",
+    "start": 3.4909090909090903,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "name",
+    "start": 3.7818181818181817,
+    "end": 4.0
+   },
+   {
+    "word": "did",
+    "start": 4.072727272727273,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "Ade",
+    "start": 4.363636363636363,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "call",
+    "start": 4.727272727272727,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "his",
+    "start": 4.945454545454545,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "father?",
+    "start": 5.163636363636363,
+    "end": 6.327272727272727
+   }
+  ]
+ },
+ {
+  "id": "a5",
+  "visual": "qt-a",
+  "why": "'Oh! Mr Mike, would you like to visit one of our branches?'",
+  "quiz": {
+   "question": "In the doctor-and-patient game, what name did Ade call his father?",
+   "options": {
+    "A": "Mr Mike",
+    "B": "Mr Moses",
+    "C": "Mr Gideon",
+    "D": "Mr Fredrick"
+   },
+   "answer": "A"
+  },
+  "qnum": 5,
+  "qtotal": 5,
+  "fromEpisode": 12,
+  "image": "ill/w2w-ep12/b2.jpg",
+  "inApp": false,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "text": "A! Mr Mike. Oh, Mr Mike, would you like to visit one of our branches?",
+  "audio": "audio/w2w-qt04/a5.mp3",
+  "duration": 5.6,
+  "words": [
+   {
+    "word": "A!",
+    "start": 0.0,
+    "end": 0.6545454545454544
+   },
+   {
+    "word": "Mr",
+    "start": 0.6909090909090908,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "Mike.",
+    "start": 1.0181818181818183,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "Oh,",
+    "start": 2.0727272727272723,
+    "end": 2.218181818181818
+   },
+   {
+    "word": "Mr",
+    "start": 2.2545454545454544,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "Mike,",
+    "start": 2.545454545454545,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "would",
+    "start": 3.2727272727272725,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "you",
+    "start": 3.381818181818182,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "like",
+    "start": 3.4909090909090903,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "to",
+    "start": 3.709090909090909,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "visit",
+    "start": 3.9272727272727272,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "one",
+    "start": 4.1090909090909085,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "of",
+    "start": 4.218181818181818,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "our",
+    "start": 4.363636363636363,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "branches?",
+    "start": 4.727272727272727,
+    "end": 5.6
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "visual": "qt-end",
+  "episodes": [
+   10,
+   11,
+   12
+  ],
+  "qtotal": 5,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "text": "How many did you get? Comment your score! Missed one? Rewatch the episodes on our page.",
+  "audio": "audio/w2w-qt04/end.mp3",
+  "duration": 6.181818181818181,
+  "words": [
+   {
+    "word": "How",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "many",
+    "start": 0.21818181818181814,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "did",
+    "start": 0.4363636363636363,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "you",
+    "start": 0.5818181818181818,
+    "end": 0.6545454545454544
+   },
+   {
+    "word": "get?",
+    "start": 0.7272727272727273,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "Comment",
+    "start": 1.5999999999999999,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "your",
+    "start": 1.8181818181818181,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "score!",
+    "start": 1.9636363636363636,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "Missed",
+    "start": 2.9818181818181815,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "one?",
+    "start": 3.2727272727272725,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "Rewatch",
+    "start": 4.036363636363636,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "the",
+    "start": 4.363636363636363,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "episodes",
+    "start": 4.509090909090909,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "on",
+    "start": 5.018181818181818,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "our",
+    "start": 5.163636363636363,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "page.",
+    "start": 5.309090909090909,
+    "end": 6.181818181818181
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-qt04/cta.mp3",
+  "duration": 5.5272727272727264,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "for",
+    "start": 0.36363636363636365,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "the",
+    "start": 0.5090909090909091,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "next",
+    "start": 0.6545454545454544,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "episode.",
+    "start": 0.9454545454545454,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "And",
+    "start": 1.8909090909090909,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "practise",
+    "start": 2.0363636363636366,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "every",
+    "start": 2.6181818181818177,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "Wounds",
+    "start": 2.9818181818181815,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "to",
+    "start": 3.2727272727272725,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "Wings",
+    "start": 3.381818181818182,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "question",
+    "start": 3.6363636363636362,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "on",
+    "start": 4.145454545454545,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "the",
+    "start": 4.29090909090909,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "Prep50",
+    "start": 4.436363636363636,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "app.",
+    "start": 5.09090909090909,
+    "end": 5.5272727272727264
+   }
+  ]
+ }
+]

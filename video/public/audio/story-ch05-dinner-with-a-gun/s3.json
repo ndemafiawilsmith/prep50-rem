@@ -1,0 +1,104 @@
+{
+ "key": [
+  "Jerry takes him home. A room, a shower, and a plate of spaghetti. It feels like a fresh start.",
+  "HxtSj8afoLyuiTlf3fcY"
+ ],
+ "duration": 6.78,
+ "words": [
+  {
+   "word": "Jerry",
+   "start": 0.0,
+   "end": 0.302
+  },
+  {
+   "word": "takes",
+   "start": 0.348,
+   "end": 0.569
+  },
+  {
+   "word": "him",
+   "start": 0.604,
+   "end": 0.708
+  },
+  {
+   "word": "home.",
+   "start": 0.778,
+   "end": 1.149
+  },
+  {
+   "word": "A",
+   "start": 1.428,
+   "end": 1.521
+  },
+  {
+   "word": "room,",
+   "start": 1.637,
+   "end": 2.078
+  },
+  {
+   "word": "a",
+   "start": 2.159,
+   "end": 2.252
+  },
+  {
+   "word": "shower,",
+   "start": 2.334,
+   "end": 2.949
+  },
+  {
+   "word": "and",
+   "start": 3.158,
+   "end": 3.297
+  },
+  {
+   "word": "a",
+   "start": 3.344,
+   "end": 3.367
+  },
+  {
+   "word": "plate",
+   "start": 3.413,
+   "end": 3.646
+  },
+  {
+   "word": "of",
+   "start": 3.68,
+   "end": 3.727
+  },
+  {
+   "word": "spaghetti.",
+   "start": 3.75,
+   "end": 4.447
+  },
+  {
+   "word": "It",
+   "start": 4.772,
+   "end": 4.923
+  },
+  {
+   "word": "feels",
+   "start": 4.981,
+   "end": 5.213
+  },
+  {
+   "word": "like",
+   "start": 5.248,
+   "end": 5.399
+  },
+  {
+   "word": "a",
+   "start": 5.422,
+   "end": 5.445
+  },
+  {
+   "word": "fresh",
+   "start": 5.503,
+   "end": 5.747
+  },
+  {
+   "word": "start.",
+   "start": 5.782,
+   "end": 6.78
+  }
+ ]
+}

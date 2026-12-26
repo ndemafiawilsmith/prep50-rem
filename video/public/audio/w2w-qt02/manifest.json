@@ -1,0 +1,1208 @@
+[
+ {
+  "id": "open",
+  "visual": "qt-open",
+  "music": "hype-afrobeats",
+  "episodes": [
+   4,
+   5,
+   6
+  ],
+  "qtotal": 5,
+  "images": [
+   "ill/w2w-ep04/b1.jpg",
+   "ill/w2w-ep05/b1.jpg",
+   "ill/w2w-ep06/b1.jpg"
+  ],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "text": "Question time! Five questions from Wounds to Wings, episodes four to 6. Can you get all five?",
+  "audio": "audio/w2w-qt02/open.mp3",
+  "duration": 6.254545454545454,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "time!",
+    "start": 0.5090909090909091,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "Five",
+    "start": 1.3818181818181816,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "questions",
+    "start": 1.6727272727272726,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "from",
+    "start": 2.1818181818181817,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "Wounds",
+    "start": 2.4,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "to",
+    "start": 2.6909090909090905,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "Wings,",
+    "start": 2.8363636363636364,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "episodes",
+    "start": 3.2727272727272725,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "four",
+    "start": 3.7818181818181817,
+    "end": 4.0
+   },
+   {
+    "word": "to",
+    "start": 4.145454545454545,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "6.",
+    "start": 4.363636363636363,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "Can",
+    "start": 5.163636363636363,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "you",
+    "start": 5.309090909090909,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "get",
+    "start": 5.454545454545454,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "all",
+    "start": 5.6,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "five?",
+    "start": 5.745454545454545,
+    "end": 6.254545454545454
+   }
+  ]
+ },
+ {
+  "id": "q1",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "When they arrived at the hospital, the nurses rushed out with ...",
+   "options": {
+    "A": "An oxygen tank",
+    "B": "A stretcher",
+    "C": "A wheelchair",
+    "D": "A first aid kit"
+   },
+   "answer": "B"
+  },
+  "qnum": 1,
+  "qtotal": 5,
+  "fromEpisode": 4,
+  "image": "ill/w2w-ep04/b2.jpg",
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "text": "Question one. When they arrived at the hospital, the nurses rushed out with...?",
+  "audio": "audio/w2w-qt02/q1.mp3",
+  "duration": 5.381818181818181,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "one.",
+    "start": 0.5090909090909091,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "When",
+    "start": 1.4545454545454546,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "they",
+    "start": 1.6363636363636362,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "arrived",
+    "start": 1.7454545454545451,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "at",
+    "start": 2.109090909090909,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "the",
+    "start": 2.2545454545454544,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "hospital,",
+    "start": 2.727272727272727,
+    "end": 3.1636363636363636
+   },
+   {
+    "word": "the",
+    "start": 3.1999999999999997,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "nurses",
+    "start": 3.3454545454545452,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "rushed",
+    "start": 3.8545454545454545,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "out",
+    "start": 4.145454545454545,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "with...?",
+    "start": 4.836363636363636,
+    "end": 5.381818181818181
+   }
+  ]
+ },
+ {
+  "id": "a1",
+  "visual": "qt-a",
+  "why": "One nurse was 'wheeling a stretcher to place him on'.",
+  "quiz": {
+   "question": "When they arrived at the hospital, the nurses rushed out with ...",
+   "options": {
+    "A": "An oxygen tank",
+    "B": "A stretcher",
+    "C": "A wheelchair",
+    "D": "A first aid kit"
+   },
+   "answer": "B"
+  },
+  "qnum": 1,
+  "qtotal": 5,
+  "fromEpisode": 4,
+  "image": "ill/w2w-ep04/b2.jpg",
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "text": "B! A stretcher. One nurse was 'wheeling a stretcher to place him on'.",
+  "audio": "audio/w2w-qt02/a1.mp3",
+  "duration": 5.454545454545454,
+  "words": [
+   {
+    "word": "B!",
+    "start": 0.0,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "A",
+    "start": 0.7999999999999999,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "stretcher.",
+    "start": 0.9454545454545454,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "One",
+    "start": 2.145454545454545,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "nurse",
+    "start": 2.2909090909090906,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "was",
+    "start": 2.6181818181818177,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "'wheeling",
+    "start": 2.909090909090909,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "a",
+    "start": 3.1999999999999997,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "stretcher",
+    "start": 3.3454545454545452,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "to",
+    "start": 3.7818181818181817,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "place",
+    "start": 3.9272727272727272,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "him",
+    "start": 4.218181818181818,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "on'.",
+    "start": 4.436363636363636,
+    "end": 5.454545454545454
+   }
+  ]
+ },
+ {
+  "id": "q2",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "\"Is he dying? If yes, why can't I share my breath with him and restore his life?\" The figure of speech here is ...",
+   "options": {
+    "A": "Euphemism",
+    "B": "Rhetorical question",
+    "C": "Metaphor",
+    "D": "Hyperbole"
+   },
+   "answer": "B"
+  },
+  "qnum": 2,
+  "qtotal": 5,
+  "fromEpisode": 4,
+  "image": "ill/w2w-ep04/b2.jpg",
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "text": "Question two. Is he dying? If yes, why can't I share my breath with him? What figure of speech is that?",
+  "audio": "audio/w2w-qt02/q2.mp3",
+  "duration": 7.927272727272727,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "two.",
+    "start": 0.5090909090909091,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "Is",
+    "start": 1.4545454545454546,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "he",
+    "start": 1.5999999999999999,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "dying?",
+    "start": 1.8181818181818181,
+    "end": 2.727272727272727
+   },
+   {
+    "word": "If",
+    "start": 2.7636363636363632,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "yes,",
+    "start": 2.9818181818181815,
+    "end": 3.6727272727272724
+   },
+   {
+    "word": "why",
+    "start": 3.709090909090909,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "can't",
+    "start": 3.9272727272727272,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "I",
+    "start": 4.218181818181818,
+    "end": 4.254545454545454
+   },
+   {
+    "word": "share",
+    "start": 4.29090909090909,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "my",
+    "start": 4.509090909090909,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "breath",
+    "start": 4.727272727272727,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "with",
+    "start": 4.945454545454545,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "him?",
+    "start": 5.454545454545454,
+    "end": 5.8545454545454545
+   },
+   {
+    "word": "What",
+    "start": 5.890909090909091,
+    "end": 6.036363636363635
+   },
+   {
+    "word": "figure",
+    "start": 6.1090909090909085,
+    "end": 6.327272727272727
+   },
+   {
+    "word": "of",
+    "start": 6.3999999999999995,
+    "end": 6.472727272727273
+   },
+   {
+    "word": "speech",
+    "start": 6.545454545454545,
+    "end": 6.763636363636364
+   },
+   {
+    "word": "is",
+    "start": 6.836363636363635,
+    "end": 6.909090909090908
+   },
+   {
+    "word": "that?",
+    "start": 6.981818181818181,
+    "end": 7.927272727272727
+   }
+  ]
+ },
+ {
+  "id": "a2",
+  "visual": "qt-a",
+  "why": "A question asked for effect, not for an answer = rhetorical question.",
+  "quiz": {
+   "question": "\"Is he dying? If yes, why can't I share my breath with him and restore his life?\" The figure of speech here is ...",
+   "options": {
+    "A": "Euphemism",
+    "B": "Rhetorical question",
+    "C": "Metaphor",
+    "D": "Hyperbole"
+   },
+   "answer": "B"
+  },
+  "qnum": 2,
+  "qtotal": 5,
+  "fromEpisode": 4,
+  "image": "ill/w2w-ep04/b2.jpg",
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "text": "B! Rhetorical question. It's a question asked for effect, not for an answer. That's a rhetorical question.",
+  "audio": "audio/w2w-qt02/a2.mp3",
+  "duration": 8.29090909090909,
+  "words": [
+   {
+    "word": "B!",
+    "start": 0.0,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "Rhetorical",
+    "start": 0.8363636363636363,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "question.",
+    "start": 1.4545454545454546,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "It's",
+    "start": 2.545454545454545,
+    "end": 2.6545454545454543
+   },
+   {
+    "word": "a",
+    "start": 2.6909090909090905,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "question",
+    "start": 2.9818181818181815,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "asked",
+    "start": 3.2727272727272725,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "for",
+    "start": 3.6363636363636362,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "effect,",
+    "start": 3.7818181818181817,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "not",
+    "start": 4.6909090909090905,
+    "end": 4.8
+   },
+   {
+    "word": "for",
+    "start": 4.872727272727273,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "an",
+    "start": 4.9818181818181815,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "answer.",
+    "start": 5.09090909090909,
+    "end": 6.036363636363635
+   },
+   {
+    "word": "That's",
+    "start": 6.145454545454545,
+    "end": 6.29090909090909
+   },
+   {
+    "word": "a",
+    "start": 6.327272727272727,
+    "end": 6.363636363636363
+   },
+   {
+    "word": "rhetorical",
+    "start": 6.3999999999999995,
+    "end": 6.909090909090908
+   },
+   {
+    "word": "question.",
+    "start": 6.981818181818181,
+    "end": 8.29090909090909
+   }
+  ]
+ },
+ {
+  "id": "q3",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Who said 'You have a point sha' during the conversation?",
+   "options": {
+    "A": "Jerry",
+    "B": "Uncle Deji",
+    "C": "Ade's father",
+    "D": "Ade"
+   },
+   "answer": "A"
+  },
+  "qnum": 3,
+  "qtotal": 5,
+  "fromEpisode": 5,
+  "image": "ill/w2w-ep05/b2.jpg",
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "text": "Question three. Who said, 'You have a point sha'?",
+  "audio": "audio/w2w-qt02/q3.mp3",
+  "duration": 4.218181818181818,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "three.",
+    "start": 0.5090909090909091,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "Who",
+    "start": 1.4545454545454546,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "said,",
+    "start": 1.6727272727272726,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "'You",
+    "start": 2.3636363636363633,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "have",
+    "start": 2.545454545454545,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "a",
+    "start": 2.6909090909090905,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "point",
+    "start": 2.8363636363636364,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "sha'?",
+    "start": 3.1999999999999997,
+    "end": 4.218181818181818
+   }
+  ]
+ },
+ {
+  "id": "a3",
+  "visual": "qt-a",
+  "why": "Jerry said it after Ade's argument about success and greed.",
+  "quiz": {
+   "question": "Who said 'You have a point sha' during the conversation?",
+   "options": {
+    "A": "Jerry",
+    "B": "Uncle Deji",
+    "C": "Ade's father",
+    "D": "Ade"
+   },
+   "answer": "A"
+  },
+  "qnum": 3,
+  "qtotal": 5,
+  "fromEpisode": 5,
+  "image": "ill/w2w-ep05/b2.jpg",
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "text": "A! Jerry. Jerry said it after Ade's argument about success and greed.",
+  "audio": "audio/w2w-qt02/a3.mp3",
+  "duration": 6.1090909090909085,
+  "words": [
+   {
+    "word": "A!",
+    "start": 0.0,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "Jerry.",
+    "start": 0.9454545454545454,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "Jerry",
+    "start": 1.8909090909090909,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "said",
+    "start": 2.109090909090909,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "it",
+    "start": 2.4,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "after",
+    "start": 2.545454545454545,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "Ade's",
+    "start": 2.8363636363636364,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "argument",
+    "start": 3.4909090909090903,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "about",
+    "start": 3.8545454545454545,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "success",
+    "start": 4.145454545454545,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "and",
+    "start": 4.727272727272727,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "greed.",
+    "start": 4.945454545454545,
+    "end": 6.1090909090909085
+   }
+  ]
+ },
+ {
+  "id": "q4",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Jerry visited Ade to discuss ...",
+   "options": {
+    "A": "A family problem",
+    "B": "A university admission",
+    "C": "A job opportunity",
+    "D": "A talent hunt competition"
+   },
+   "answer": "D"
+  },
+  "qnum": 4,
+  "qtotal": 5,
+  "fromEpisode": 6,
+  "image": "ill/w2w-ep06/b2.jpg",
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "text": "Question four. Jerry visited Ade to discuss...?",
+  "audio": "audio/w2w-qt02/q4.mp3",
+  "duration": 4.29090909090909,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "four.",
+    "start": 0.5090909090909091,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "Jerry",
+    "start": 1.5272727272727271,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "visited",
+    "start": 1.8181818181818181,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "Ade",
+    "start": 2.327272727272727,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "to",
+    "start": 2.7636363636363632,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "discuss...?",
+    "start": 2.909090909090909,
+    "end": 4.29090909090909
+   }
+  ]
+ },
+ {
+  "id": "a4",
+  "visual": "qt-a",
+  "why": "'It's about the competition. The talent hunt.'",
+  "quiz": {
+   "question": "Jerry visited Ade to discuss ...",
+   "options": {
+    "A": "A family problem",
+    "B": "A university admission",
+    "C": "A job opportunity",
+    "D": "A talent hunt competition"
+   },
+   "answer": "D"
+  },
+  "qnum": 4,
+  "qtotal": 5,
+  "fromEpisode": 6,
+  "image": "ill/w2w-ep06/b2.jpg",
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "text": "D! A talent hunt competition. 'It's about the competition. The talent hunt.'",
+  "audio": "audio/w2w-qt02/a4.mp3",
+  "duration": 6.181818181818181,
+  "words": [
+   {
+    "word": "D!",
+    "start": 0.0,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "A",
+    "start": 0.8727272727272726,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "talent",
+    "start": 1.0545454545454545,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "hunt",
+    "start": 1.4181818181818182,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "competition.",
+    "start": 1.5999999999999999,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "'It's",
+    "start": 2.909090909090909,
+    "end": 3.0181818181818176
+   },
+   {
+    "word": "about",
+    "start": 3.0545454545454542,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "the",
+    "start": 3.309090909090909,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "competition.",
+    "start": 3.4181818181818175,
+    "end": 4.3999999999999995
+   },
+   {
+    "word": "The",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "talent",
+    "start": 4.618181818181818,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "hunt.'",
+    "start": 5.054545454545454,
+    "end": 6.181818181818181
+   }
+  ]
+ },
+ {
+  "id": "q5",
+  "visual": "qt-q",
+  "quiz": {
+   "question": "Ade's father returned home from work and joined the conversation because ...",
+   "options": {
+    "A": "He heard them arguing",
+    "B": "They called him loudly",
+    "C": "He was looking for Jerry",
+    "D": "The door was partially closed"
+   },
+   "answer": "D"
+  },
+  "qnum": 5,
+  "qtotal": 5,
+  "fromEpisode": 6,
+  "image": "ill/w2w-ep06/b2.jpg",
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "text": "Question five. Ade's father joined the conversation because...?",
+  "audio": "audio/w2w-qt02/q5.mp3",
+  "duration": 5.018181818181818,
+  "words": [
+   {
+    "word": "Question",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "five.",
+    "start": 0.5090909090909091,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "Ade's",
+    "start": 1.5999999999999999,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "father",
+    "start": 2.0363636363636366,
+    "end": 2.4
+   },
+   {
+    "word": "joined",
+    "start": 2.545454545454545,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "the",
+    "start": 2.8,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "conversation",
+    "start": 2.909090909090909,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "because...?",
+    "start": 3.709090909090909,
+    "end": 5.018181818181818
+   }
+  ]
+ },
+ {
+  "id": "a5",
+  "visual": "qt-a",
+  "why": "'The door was just partially closed so your voices echoed through.'",
+  "quiz": {
+   "question": "Ade's father returned home from work and joined the conversation because ...",
+   "options": {
+    "A": "He heard them arguing",
+    "B": "They called him loudly",
+    "C": "He was looking for Jerry",
+    "D": "The door was partially closed"
+   },
+   "answer": "D"
+  },
+  "qnum": 5,
+  "qtotal": 5,
+  "fromEpisode": 6,
+  "image": "ill/w2w-ep06/b2.jpg",
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "text": "D! The door was partially closed. 'The door was just partially closed so your voices echoed through.'",
+  "audio": "audio/w2w-qt02/a5.mp3",
+  "duration": 7.49090909090909,
+  "words": [
+   {
+    "word": "D!",
+    "start": 0.0,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "The",
+    "start": 0.8727272727272726,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "door",
+    "start": 1.0181818181818183,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "was",
+    "start": 1.3090909090909089,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "partially",
+    "start": 1.6727272727272726,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "closed.",
+    "start": 2.109090909090909,
+    "end": 3.1636363636363636
+   },
+   {
+    "word": "'The",
+    "start": 3.1999999999999997,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "door",
+    "start": 3.381818181818182,
+    "end": 3.4909090909090903
+   },
+   {
+    "word": "was",
+    "start": 3.5999999999999996,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "just",
+    "start": 3.7818181818181817,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "partially",
+    "start": 4.181818181818181,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "closed",
+    "start": 4.581818181818181,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "so",
+    "start": 5.236363636363635,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "your",
+    "start": 5.418181818181818,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "voices",
+    "start": 5.745454545454545,
+    "end": 5.963636363636363
+   },
+   {
+    "word": "echoed",
+    "start": 6.036363636363635,
+    "end": 6.3999999999999995
+   },
+   {
+    "word": "through.'",
+    "start": 6.909090909090908,
+    "end": 7.49090909090909
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "visual": "qt-end",
+  "episodes": [
+   4,
+   5,
+   6
+  ],
+  "qtotal": 5,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "text": "How many did you get? Comment your score! Missed one? Rewatch the episodes on our page.",
+  "audio": "audio/w2w-qt02/end.mp3",
+  "duration": 5.890909090909091,
+  "words": [
+   {
+    "word": "How",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "many",
+    "start": 0.21818181818181814,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "did",
+    "start": 0.4363636363636363,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "you",
+    "start": 0.6545454545454544,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "get?",
+    "start": 0.7999999999999999,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "Comment",
+    "start": 1.5999999999999999,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "your",
+    "start": 1.8181818181818181,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "score!",
+    "start": 1.9636363636363636,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "Missed",
+    "start": 2.8363636363636364,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "one?",
+    "start": 3.127272727272727,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "Rewatch",
+    "start": 3.818181818181818,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "the",
+    "start": 4.145454545454545,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "episodes",
+    "start": 4.29090909090909,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "on",
+    "start": 4.8,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "our",
+    "start": 4.945454545454545,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "page.",
+    "start": 5.09090909090909,
+    "end": 5.890909090909091
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-qt02/cta.mp3",
+  "duration": 5.6,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "for",
+    "start": 0.36363636363636365,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "the",
+    "start": 0.5090909090909091,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "next",
+    "start": 0.6545454545454544,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "episode.",
+    "start": 0.9454545454545454,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "And",
+    "start": 1.8909090909090909,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "practise",
+    "start": 2.0363636363636366,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "every",
+    "start": 2.6909090909090905,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "Wounds",
+    "start": 3.0545454545454542,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "to",
+    "start": 3.309090909090909,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "Wings",
+    "start": 3.4181818181818175,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "question",
+    "start": 3.709090909090909,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "on",
+    "start": 4.218181818181818,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "the",
+    "start": 4.363636363636363,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "Prep50",
+    "start": 4.509090909090909,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "app.",
+    "start": 5.163636363636363,
+    "end": 5.6
+   }
+  ]
+ }
+]

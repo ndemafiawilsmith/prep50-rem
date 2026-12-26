@@ -1,0 +1,64 @@
+{
+ "key": [
+  "Next episode: why were they going to the zoo? Eight A's.",
+  "b8XX4QShLFkd3yZQlz8T"
+ ],
+ "duration": 5.04,
+ "words": [
+  {
+   "word": "Next",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "word": "episode:",
+   "start": 0.4,
+   "end": 1.44
+  },
+  {
+   "word": "why",
+   "start": 1.52,
+   "end": 1.68
+  },
+  {
+   "word": "were",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "word": "they",
+   "start": 1.92,
+   "end": 2.08
+  },
+  {
+   "word": "going",
+   "start": 2.24,
+   "end": 2.4
+  },
+  {
+   "word": "to",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "word": "the",
+   "start": 2.64,
+   "end": 2.72
+  },
+  {
+   "word": "zoo?",
+   "start": 2.8,
+   "end": 3.64
+  },
+  {
+   "word": "Eight",
+   "start": 3.68,
+   "end": 3.92
+  },
+  {
+   "word": "A's.",
+   "start": 4.08,
+   "end": 5.04
+  }
+ ]
+}

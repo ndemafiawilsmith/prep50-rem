@@ -1,0 +1,1266 @@
+[
+ {
+  "id": "s1",
+  "visual": "ep-open",
+  "title": "You Paid Only 30 Percent",
+  "image": "ill/w2w-ep16/b1.jpg",
+  "music": "story-emotional",
+  "text": "Wounds to Wings, episode sixteen. You Paid Only thirty Percent.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 16,
+  "audio": "audio/w2w-ep16/s1.mp3",
+  "duration": 4.8,
+  "words": [
+   {
+    "word": "Wounds",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "to",
+    "start": 0.4363636363636363,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "Wings,",
+    "start": 0.5818181818181818,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "episode",
+    "start": 1.3090909090909089,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "sixteen.",
+    "start": 1.7454545454545451,
+    "end": 2.5818181818181816
+   },
+   {
+    "word": "You",
+    "start": 2.8363636363636364,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "Paid",
+    "start": 2.9818181818181815,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "Only",
+    "start": 3.3454545454545452,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "thirty",
+    "start": 3.7818181818181817,
+    "end": 4.0
+   },
+   {
+    "word": "Percent.",
+    "start": 4.072727272727273,
+    "end": 4.8
+   }
+  ]
+ },
+ {
+  "id": "prev",
+  "visual": "ep-prev",
+  "image": "ill/w2w-ep15/b1.jpg",
+  "text": "Previously: Mrs Deji welcomed Ade with Ekabo, Simi took his bag, and we learned Mrs Deji earns more than her husband.",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 16,
+  "audio": "audio/w2w-ep16/prev.mp3",
+  "duration": 9.018181818181818,
+  "words": [
+   {
+    "word": "Previously:",
+    "start": 0.0,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "Mrs",
+    "start": 1.3454545454545452,
+    "end": 1.4272727272727272
+   },
+   {
+    "word": "Deji",
+    "start": 1.5999999999999999,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "welcomed",
+    "start": 2.0727272727272723,
+    "end": 2.4
+   },
+   {
+    "word": "Ade",
+    "start": 2.4727272727272727,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "with",
+    "start": 2.8727272727272726,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "Ekabo,",
+    "start": 3.0545454545454542,
+    "end": 3.818181818181818
+   },
+   {
+    "word": "Simi",
+    "start": 3.8545454545454545,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "took",
+    "start": 4.218181818181818,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "his",
+    "start": 4.363636363636363,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "bag,",
+    "start": 4.581818181818181,
+    "end": 5.211818181818181
+   },
+   {
+    "word": "and",
+    "start": 5.260909090909091,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "we",
+    "start": 5.381818181818181,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "learned",
+    "start": 5.5272727272727264,
+    "end": 5.963636363636363
+   },
+   {
+    "word": "Mrs",
+    "start": 6.036363636363635,
+    "end": 6.254545454545454
+   },
+   {
+    "word": "Deji",
+    "start": 6.327272727272727,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "earns",
+    "start": 6.763636363636364,
+    "end": 7.054545454545454
+   },
+   {
+    "word": "more",
+    "start": 7.127272727272727,
+    "end": 7.345454545454545
+   },
+   {
+    "word": "than",
+    "start": 7.418181818181818,
+    "end": 7.49090909090909
+   },
+   {
+    "word": "her",
+    "start": 7.5636363636363635,
+    "end": 7.636363636363636
+   },
+   {
+    "word": "husband.",
+    "start": 7.745454545454544,
+    "end": 9.018181818181818
+   }
+  ]
+ },
+ {
+  "id": "b1",
+  "visual": "ill-beat",
+  "beat": 0,
+  "image": "ill/w2w-ep16/b1.jpg",
+  "text": "One day, Mrs Deji explodes at her husband: I am responsible for the welfare of these children. Even in the last school fees, your contribution was just thirty percent.",
+  "card": "'Your contribution was just thirty percent.'",
+  "style": "quote",
+  "sfx": [
+   "gavel"
+  ],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 16,
+  "audio": "audio/w2w-ep16/b1.mp3",
+  "duration": 11.272727272727272,
+  "words": [
+   {
+    "word": "One",
+    "start": 0.0,
+    "end": 0.21818181818181814
+   },
+   {
+    "word": "day,",
+    "start": 0.2909090909090909,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "Mrs",
+    "start": 0.8727272727272726,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "Deji",
+    "start": 1.1636363636363636,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "explodes",
+    "start": 1.7454545454545451,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "at",
+    "start": 2.2545454545454544,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "her",
+    "start": 2.4,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "husband:",
+    "start": 2.5818181818181816,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "I",
+    "start": 3.5999999999999996,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "am",
+    "start": 3.709090909090909,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "responsible",
+    "start": 3.8545454545454545,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "for",
+    "start": 4.654545454545454,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "the",
+    "start": 4.8,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "welfare",
+    "start": 4.945454545454545,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "of",
+    "start": 5.381818181818181,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "these",
+    "start": 5.6,
+    "end": 5.818181818181818
+   },
+   {
+    "word": "children.",
+    "start": 5.890909090909091,
+    "end": 6.836363636363635
+   },
+   {
+    "word": "Even",
+    "start": 6.909090909090908,
+    "end": 7.054545454545454
+   },
+   {
+    "word": "in",
+    "start": 7.127272727272727,
+    "end": 7.199999999999999
+   },
+   {
+    "word": "the",
+    "start": 7.2727272727272725,
+    "end": 7.345454545454545
+   },
+   {
+    "word": "last",
+    "start": 7.454545454545453,
+    "end": 7.5636363636363635
+   },
+   {
+    "word": "school",
+    "start": 7.636363636363636,
+    "end": 7.8545454545454545
+   },
+   {
+    "word": "fees,",
+    "start": 7.927272727272727,
+    "end": 8.363636363636362
+   },
+   {
+    "word": "your",
+    "start": 8.436363636363636,
+    "end": 8.509090909090908
+   },
+   {
+    "word": "contribution",
+    "start": 8.58181818181818,
+    "end": 9.09090909090909
+   },
+   {
+    "word": "was",
+    "start": 9.163636363636362,
+    "end": 9.381818181818181
+   },
+   {
+    "word": "just",
+    "start": 9.454545454545453,
+    "end": 9.672727272727272
+   },
+   {
+    "word": "thirty",
+    "start": 9.709090909090907,
+    "end": 9.89090909090909
+   },
+   {
+    "word": "percent.",
+    "start": 9.963636363636363,
+    "end": 11.272727272727272
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "visual": "ill-beat",
+  "beat": 1,
+  "image": "ill/w2w-ep16/b2.jpg",
+  "text": "When Ade steps out of his room, she drops her hand and storms off. Uncle Deji glances at Ade, embarrassed. At least Simi wasn't home to see it.",
+  "card": "Ade walks in · Uncle Deji is embarrassed",
+  "style": "card",
+  "sfx": [
+   "door-slam"
+  ],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 16,
+  "audio": "audio/w2w-ep16/b2.mp3",
+  "duration": 10.399999999999999,
+  "words": [
+   {
+    "word": "When",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "Ade",
+    "start": 0.21818181818181814,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "steps",
+    "start": 0.6545454545454544,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "out",
+    "start": 0.8727272727272726,
+    "end": 1.0181818181818183
+   },
+   {
+    "word": "of",
+    "start": 1.0909090909090908,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "his",
+    "start": 1.2363636363636363,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "room,",
+    "start": 1.3818181818181816,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "she",
+    "start": 2.145454545454545,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "drops",
+    "start": 2.4,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "her",
+    "start": 2.6181818181818177,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "hand",
+    "start": 2.7636363636363632,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "and",
+    "start": 3.1636363636363636,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "storms",
+    "start": 3.3454545454545452,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "off.",
+    "start": 3.8545454545454545,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "Uncle",
+    "start": 4.727272727272727,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "Deji",
+    "start": 5.018181818181818,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "glances",
+    "start": 5.381818181818181,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "at",
+    "start": 5.818181818181818,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "Ade,",
+    "start": 5.963636363636363,
+    "end": 6.3999999999999995
+   },
+   {
+    "word": "embarrassed.",
+    "start": 6.472727272727273,
+    "end": 7.709090909090909
+   },
+   {
+    "word": "At",
+    "start": 7.781818181818181,
+    "end": 7.8545454545454545
+   },
+   {
+    "word": "least",
+    "start": 7.927272727272727,
+    "end": 8.363636363636362
+   },
+   {
+    "word": "Simi",
+    "start": 8.509090909090908,
+    "end": 8.727272727272727
+   },
+   {
+    "word": "wasn't",
+    "start": 8.799999999999999,
+    "end": 9.018181818181818
+   },
+   {
+    "word": "home",
+    "start": 9.127272727272725,
+    "end": 9.236363636363636
+   },
+   {
+    "word": "to",
+    "start": 9.309090909090909,
+    "end": 9.381818181818181
+   },
+   {
+    "word": "see",
+    "start": 9.454545454545453,
+    "end": 9.6
+   },
+   {
+    "word": "it.",
+    "start": 9.672727272727272,
+    "end": 10.399999999999999
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "visual": "ill-beat",
+  "beat": 2,
+  "image": "ill/w2w-ep16/b3.jpg",
+  "text": "Months at home turn into a whole year. Washing plates, cleaning the house. Chores that will never build his dream.",
+  "card": "Months at home become one year",
+  "style": "card",
+  "sfx": [],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 16,
+  "audio": "audio/w2w-ep16/b3.mp3",
+  "duration": 7.8545454545454545,
+  "words": [
+   {
+    "word": "Months",
+    "start": 0.0,
+    "end": 0.21818181818181814
+   },
+   {
+    "word": "at",
+    "start": 0.2909090909090909,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "home",
+    "start": 0.5090909090909091,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "turn",
+    "start": 0.8727272727272726,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "into",
+    "start": 1.2,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "a",
+    "start": 1.3818181818181816,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "whole",
+    "start": 1.6727272727272726,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "year.",
+    "start": 1.8909090909090909,
+    "end": 2.7154545454545453
+   },
+   {
+    "word": "Washing",
+    "start": 2.739090909090909,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "plates,",
+    "start": 3.127272727272727,
+    "end": 3.8909090909090907
+   },
+   {
+    "word": "cleaning",
+    "start": 3.9272727272727272,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "the",
+    "start": 4.29090909090909,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "house.",
+    "start": 4.8,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "Chores",
+    "start": 5.381818181818181,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "that",
+    "start": 5.745454545454545,
+    "end": 5.818181818181818
+   },
+   {
+    "word": "will",
+    "start": 5.963636363636363,
+    "end": 6.1090909090909085
+   },
+   {
+    "word": "never",
+    "start": 6.181818181818181,
+    "end": 6.472727272727273
+   },
+   {
+    "word": "build",
+    "start": 6.581818181818181,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "his",
+    "start": 6.8,
+    "end": 6.909090909090908
+   },
+   {
+    "word": "dream.",
+    "start": 6.981818181818181,
+    "end": 7.8545454545454545
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "visual": "ill-beat",
+  "beat": 3,
+  "image": "ill/w2w-ep16/b4.jpg",
+  "text": "So Ade writes a letter to work as an attendant at a nearby supermarket. Uncle Deji's reply: This will not happen under my roof. He squeezes the letter into his jeans pocket.",
+  "card": "'This will not happen under my roof.'",
+  "style": "quote",
+  "sfx": [
+   "paper-rustle"
+  ],
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 16,
+  "audio": "audio/w2w-ep16/b4.mp3",
+  "duration": 11.781818181818181,
+  "words": [
+   {
+    "word": "So",
+    "start": 0.0,
+    "end": 0.21818181818181814
+   },
+   {
+    "word": "Ade",
+    "start": 0.2909090909090909,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "writes",
+    "start": 0.7272727272727273,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "a",
+    "start": 0.9090909090909091,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "letter",
+    "start": 1.1272727272727272,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "to",
+    "start": 1.3818181818181816,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "work",
+    "start": 1.5272727272727271,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "as",
+    "start": 1.8181818181818181,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "an",
+    "start": 1.9272727272727272,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "attendant",
+    "start": 2.0363636363636366,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "at",
+    "start": 2.6909090909090905,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "a",
+    "start": 2.8,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "nearby",
+    "start": 2.909090909090909,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "supermarket.",
+    "start": 3.4181818181818175,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "Uncle",
+    "start": 4.654545454545454,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "Deji's",
+    "start": 4.945454545454545,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "reply:",
+    "start": 5.309090909090909,
+    "end": 6.327272727272727
+   },
+   {
+    "word": "This",
+    "start": 6.3999999999999995,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "will",
+    "start": 6.836363636363635,
+    "end": 6.981818181818181
+   },
+   {
+    "word": "not",
+    "start": 7.09090909090909,
+    "end": 7.199999999999999
+   },
+   {
+    "word": "happen",
+    "start": 7.2727272727272725,
+    "end": 7.5636363636363635
+   },
+   {
+    "word": "under",
+    "start": 7.672727272727272,
+    "end": 7.781818181818181
+   },
+   {
+    "word": "my",
+    "start": 7.8545454545454545,
+    "end": 8.0
+   },
+   {
+    "word": "roof.",
+    "start": 8.4,
+    "end": 8.836363636363636
+   },
+   {
+    "word": "He",
+    "start": 8.872727272727271,
+    "end": 9.018181818181818
+   },
+   {
+    "word": "squeezes",
+    "start": 9.09090909090909,
+    "end": 9.527272727272727
+   },
+   {
+    "word": "the",
+    "start": 9.563636363636363,
+    "end": 9.6
+   },
+   {
+    "word": "letter",
+    "start": 9.672727272727272,
+    "end": 9.963636363636363
+   },
+   {
+    "word": "into",
+    "start": 10.036363636363635,
+    "end": 10.254545454545454
+   },
+   {
+    "word": "his",
+    "start": 10.363636363636363,
+    "end": 10.47272727272727
+   },
+   {
+    "word": "jeans",
+    "start": 10.509090909090908,
+    "end": 10.763636363636362
+   },
+   {
+    "word": "pocket.",
+    "start": 10.836363636363636,
+    "end": 11.781818181818181
+   }
+  ]
+ },
+ {
+  "id": "q",
+  "visual": "ep-quiz-q",
+  "quiz": {
+   "question": "Mrs Deji made it clear in an argument that she was responsible for ...",
+   "options": {
+    "A": "The family's savings",
+    "B": "Her husband's business",
+    "C": "The welfare of the children",
+    "D": "The house rent"
+   },
+   "answer": "C"
+  },
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 16,
+  "text": "JAMB-style question. Mrs Deji made it clear in an argument that she was responsible for... the family's savings, her husband's business, the welfare of the children, or the house rent?",
+  "audio": "audio/w2w-ep16/q.mp3",
+  "duration": 13.818181818181817,
+  "words": [
+   {
+    "word": "JAMB-style",
+    "start": 0.0,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "question.",
+    "start": 1.2363636363636363,
+    "end": 2.4
+   },
+   {
+    "word": "Mrs",
+    "start": 2.4727272727272727,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "Deji",
+    "start": 2.7636363636363632,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "made",
+    "start": 3.127272727272727,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "it",
+    "start": 3.3454545454545452,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "clear",
+    "start": 3.4909090909090903,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "in",
+    "start": 3.8545454545454545,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "an",
+    "start": 4.0,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "argument",
+    "start": 4.218181818181818,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "that",
+    "start": 5.018181818181818,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "she",
+    "start": 5.236363636363635,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "was",
+    "start": 5.5272727272727264,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "responsible",
+    "start": 5.781818181818181,
+    "end": 6.3999999999999995
+   },
+   {
+    "word": "for...",
+    "start": 6.472727272727273,
+    "end": 7.454545454545453
+   },
+   {
+    "word": "the",
+    "start": 7.49090909090909,
+    "end": 7.5636363636363635
+   },
+   {
+    "word": "family's",
+    "start": 7.636363636363636,
+    "end": 8.0
+   },
+   {
+    "word": "savings,",
+    "start": 8.072727272727272,
+    "end": 8.981818181818182
+   },
+   {
+    "word": "her",
+    "start": 9.018181818181818,
+    "end": 9.09090909090909
+   },
+   {
+    "word": "husband's",
+    "start": 9.163636363636362,
+    "end": 9.6
+   },
+   {
+    "word": "business,",
+    "start": 10.036363636363635,
+    "end": 10.509090909090908
+   },
+   {
+    "word": "the",
+    "start": 10.545454545454545,
+    "end": 10.618181818181817
+   },
+   {
+    "word": "welfare",
+    "start": 10.69090909090909,
+    "end": 11.054545454545453
+   },
+   {
+    "word": "of",
+    "start": 11.127272727272727,
+    "end": 11.2
+   },
+   {
+    "word": "the",
+    "start": 11.272727272727272,
+    "end": 11.345454545454546
+   },
+   {
+    "word": "children,",
+    "start": 11.745454545454544,
+    "end": 12.181818181818182
+   },
+   {
+    "word": "or",
+    "start": 12.218181818181817,
+    "end": 12.29090909090909
+   },
+   {
+    "word": "the",
+    "start": 12.363636363636362,
+    "end": 12.436363636363636
+   },
+   {
+    "word": "house",
+    "start": 12.58181818181818,
+    "end": 12.727272727272727
+   },
+   {
+    "word": "rent?",
+    "start": 13.236363636363636,
+    "end": 13.818181818181817
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "visual": "ep-quiz-a",
+  "quiz": {
+   "question": "Mrs Deji made it clear in an argument that she was responsible for ...",
+   "options": {
+    "A": "The family's savings",
+    "B": "Her husband's business",
+    "C": "The welfare of the children",
+    "D": "The house rent"
+   },
+   "answer": "C"
+  },
+  "inApp": true,
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 16,
+  "text": "The answer is C. The welfare of the children. This exact question is on the Prep50 app.",
+  "audio": "audio/w2w-ep16/a.mp3",
+  "duration": 7.054545454545454,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "answer",
+    "start": 0.21818181818181814,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "is",
+    "start": 0.7272727272727273,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "C.",
+    "start": 0.9454545454545454,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "The",
+    "start": 1.7454545454545451,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "welfare",
+    "start": 1.8909090909090909,
+    "end": 2.4
+   },
+   {
+    "word": "of",
+    "start": 2.4727272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "the",
+    "start": 2.6181818181818177,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "children.",
+    "start": 2.7636363636363632,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "This",
+    "start": 3.8545454545454545,
+    "end": 4.0
+   },
+   {
+    "word": "exact",
+    "start": 4.072727272727273,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "question",
+    "start": 4.654545454545454,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "is",
+    "start": 5.163636363636363,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "on",
+    "start": 5.309090909090909,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "the",
+    "start": 5.418181818181818,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "Prep50",
+    "start": 5.5272727272727264,
+    "end": 6.1090909090909085
+   },
+   {
+    "word": "app.",
+    "start": 6.181818181818181,
+    "end": 7.054545454545454
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "visual": "ep-next",
+  "title": "Work or Skill?",
+  "line1": null,
+  "image": "ill/w2w-ep17/b1.jpg",
+  "text": "Next episode: Uncle Deji is travelling, and Ade must choose. Work, or learn a skill?",
+  "chapter": 3,
+  "chapterTitle": "The Tides",
+  "episode": 16,
+  "audio": "audio/w2w-ep16/next.mp3",
+  "duration": 6.836363636363635,
+  "words": [
+   {
+    "word": "Next",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "episode:",
+    "start": 0.36363636363636365,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "Uncle",
+    "start": 1.3818181818181816,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "Deji",
+    "start": 1.6727272727272726,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "is",
+    "start": 2.0363636363636366,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "travelling,",
+    "start": 2.2545454545454544,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "and",
+    "start": 3.0909090909090904,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "Ade",
+    "start": 3.309090909090909,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "must",
+    "start": 3.709090909090909,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "choose.",
+    "start": 3.9272727272727272,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "Work,",
+    "start": 5.236363636363635,
+    "end": 5.502727272727272
+   },
+   {
+    "word": "or",
+    "start": 5.551818181818182,
+    "end": 5.6
+   },
+   {
+    "word": "learn",
+    "start": 5.672727272727273,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "a",
+    "start": 5.818181818181818,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "skill?",
+    "start": 5.963636363636363,
+    "end": 6.836363636363635
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-ep16/cta.mp3",
+  "duration": 5.818181818181818,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.21818181818181814
+   },
+   {
+    "word": "for",
+    "start": 0.36363636363636365,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "the",
+    "start": 0.4727272727272727,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "next",
+    "start": 0.6545454545454544,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "episode.",
+    "start": 0.9454545454545454,
+    "end": 2.0
+   },
+   {
+    "word": "And",
+    "start": 2.0363636363636366,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "practise",
+    "start": 2.2545454545454544,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "every",
+    "start": 2.8363636363636364,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "Wounds",
+    "start": 3.1999999999999997,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "to",
+    "start": 3.4909090909090903,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "Wings",
+    "start": 3.5999999999999996,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "question",
+    "start": 4.1090909090909085,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "on",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "the",
+    "start": 4.581818181818181,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "Prep50",
+    "start": 4.727272727272727,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "app.",
+    "start": 5.381818181818181,
+    "end": 5.818181818181818
+   }
+  ]
+ }
+]

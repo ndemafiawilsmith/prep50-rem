@@ -1,0 +1,186 @@
+{
+ "whoosh-soft": {
+  "file": "sfx/whoosh-soft.mp3",
+  "prompt": "Soft clean airy whoosh transition, short, modern UI motion graphics",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "whoosh-heavy": {
+  "file": "sfx/whoosh-heavy.mp3",
+  "prompt": "Deep cinematic whoosh swipe transition with low bass body",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "swoosh-up": {
+  "file": "sfx/swoosh-up.mp3",
+  "prompt": "Quick rising swoosh, light and bright, for text sliding in",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "pop": {
+  "file": "sfx/pop.mp3",
+  "prompt": "Soft bubbly pop, satisfying UI element appearing, clean",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "click": {
+  "file": "sfx/click.mp3",
+  "prompt": "Crisp soft UI click, single",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "impact-hit": {
+  "file": "sfx/impact-hit.mp3",
+  "prompt": "Punchy cinematic impact hit with sub bass boom, single hit, short tail",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "stamp-thud": {
+  "file": "sfx/stamp-thud.mp3",
+  "prompt": "Loud heavy rubber stamp slammed hard onto paper on a wooden desk, single punchy close-up thud, very present",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "riser": {
+  "file": "sfx/riser.mp3",
+  "prompt": "Short tension riser building up, cinematic, ends abruptly",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "reveal-shimmer": {
+  "file": "sfx/reveal-shimmer.mp3",
+  "prompt": "Magical sparkling shimmer with soft chime, logo reveal, bright and premium",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "notification": {
+  "file": "sfx/notification.mp3",
+  "prompt": "Pleasant bright phone notification ding, modern app",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "tick": {
+  "file": "sfx/tick.mp3",
+  "prompt": "Single clock tick, crisp and dry",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "countdown": {
+  "file": "sfx/countdown.mp3",
+  "prompt": "Three second game show countdown, ticking clock with rising tension, ends on beat",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "correct": {
+  "file": "sfx/correct.mp3",
+  "prompt": "Bright happy correct answer chime, game show, two rising notes",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "wrong-buzz": {
+  "file": "sfx/wrong-buzz.mp3",
+  "prompt": "Short soft wrong answer buzzer, friendly not harsh",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "crowd-ooh": {
+  "file": "sfx/crowd-ooh.mp3",
+  "prompt": "Small audience going ooooh in surprise, short",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "gavel": {
+  "file": "sfx/gavel.mp3",
+  "prompt": "Loud close-up wooden judge gavel strike on sound block, single sharp knock, courtroom echo, very present",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "heartbeat": {
+  "file": "sfx/heartbeat.mp3",
+  "prompt": "Slow tense heartbeat, two beats, deep and cinematic",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "tyre-screech": {
+  "file": "sfx/tyre-screech.mp3",
+  "prompt": "Car tyres screeching on asphalt, short sudden braking",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "heart-monitor": {
+  "file": "sfx/heart-monitor.mp3",
+  "prompt": "Hospital heart monitor beeping steadily, three beeps",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "paper-rustle": {
+  "file": "sfx/paper-rustle.mp3",
+  "prompt": "Paper receipt being unfolded, rustle, close up",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "phone-vibrate": {
+  "file": "sfx/phone-vibrate.mp3",
+  "prompt": "Mobile phone vibrating on a table, two buzzes",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "door-slam": {
+  "file": "sfx/door-slam.mp3",
+  "prompt": "Wooden door slamming shut, indoor",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "gasp": {
+  "file": "sfx/gasp.mp3",
+  "prompt": "Single young woman gasping in shock",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "courtroom-murmur": {
+  "file": "sfx/courtroom-murmur.mp3",
+  "prompt": "Courtroom crowd murmuring in surprise then settling",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "drum-roll": {
+  "file": "sfx/drum-roll.mp3",
+  "prompt": "Short talking drum flourish, West African, energetic",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "cash": {
+  "file": "sfx/cash.mp3",
+  "prompt": "Coins and cash register cha-ching, short",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "sad-piano": {
+  "file": "sfx/sad-piano.mp3",
+  "prompt": "Short sad emotional piano sting, three soft notes, reverb",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "camera-flash": {
+  "file": "sfx/camera-flash.mp3",
+  "prompt": "Camera flash shutter click with flash pop",
+  "source": "ElevenLabs Sound Effects"
+ },
+ "rm-ding": {
+  "file": "sfx/rm-ding.wav",
+  "source": "@remotion/sfx (MIT)"
+ },
+ "rm-dramatic-boomer": {
+  "file": "sfx/rm-dramatic-boomer.wav",
+  "source": "@remotion/sfx (MIT)"
+ },
+ "rm-mouse-click": {
+  "file": "sfx/rm-mouse-click.wav",
+  "source": "@remotion/sfx (MIT)"
+ },
+ "rm-page-turn": {
+  "file": "sfx/rm-page-turn.wav",
+  "source": "@remotion/sfx (MIT)"
+ },
+ "rm-record-scratch": {
+  "file": "sfx/rm-record-scratch.wav",
+  "source": "@remotion/sfx (MIT)"
+ },
+ "rm-shutter-modern": {
+  "file": "sfx/rm-shutter-modern.wav",
+  "source": "@remotion/sfx (MIT)"
+ },
+ "rm-switch": {
+  "file": "sfx/rm-switch.wav",
+  "source": "@remotion/sfx (MIT)"
+ },
+ "rm-vine-boom": {
+  "file": "sfx/rm-vine-boom.wav",
+  "source": "@remotion/sfx (MIT)"
+ },
+ "rm-whip": {
+  "file": "sfx/rm-whip.wav",
+  "source": "@remotion/sfx (MIT)"
+ },
+ "rm-whoosh": {
+  "file": "sfx/rm-whoosh.wav",
+  "source": "@remotion/sfx (MIT)"
+ },
+ "rm-yippee": {
+  "file": "sfx/rm-yippee.wav",
+  "source": "@remotion/sfx (MIT)"
+ }
+}

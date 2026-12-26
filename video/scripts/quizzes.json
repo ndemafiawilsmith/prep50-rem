@@ -1,0 +1,277 @@
+{
+ "note": "Question Time videos: one after every 3 episodes, 5 questions drawn from those episodes. Ids starting W2W- come from Prep50's own set (content/prep50_w2w_questions.csv, shown with the 'on the Prep50 app' badge); ids starting WTW- come from content/question_bank.json. 'why' is the one-line reason shown and spoken on the answer.",
+ "quizzes": [
+  {
+   "id": "w2w-qt01",
+   "number": 1,
+   "episodes": [
+    1,
+    2,
+    3
+   ],
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "music": "hype-afrobeats",
+   "questions": [
+    {
+     "id": "WTW-CH01-Q03",
+     "from": 1,
+     "spoken": "Who said: He's choking, please?",
+     "why": "He shouted it at the hospital's Accident and Emergency Unit.",
+     "question": "Who said: 'He's choking, please!'?"
+    },
+    {
+     "id": "WTW-CH01-Q01",
+     "from": 2,
+     "spoken": "How many A's did Ade get in his WAEC?",
+     "why": "Eight A's out of nine subjects. The last one was a B."
+    },
+    {
+     "id": "W2W-01-FS01",
+     "from": 2,
+     "spoken": "The road stretched before us, serenaded with the drone of the engine. What figure of speech is that?",
+     "why": "A road can't be 'serenaded': a human action given to a thing = personification.",
+     "whySpoken": "A road can't be serenaded. Giving a human action to a thing is personification."
+    },
+    {
+     "id": "W2W-01-FS02",
+     "from": 3,
+     "spoken": "His face stretched taut, as if he was trying to scream but unable to. What figure of speech?",
+     "why": "It compares using 'as if', so it's a simile."
+    },
+    {
+     "id": "W2W-01-05",
+     "from": 3,
+     "spoken": "After parking the car, Uncle Deji drove to the...?",
+     "why": "He drove 'at an insane speed to the nearest hospital'."
+    }
+   ]
+  },
+  {
+   "id": "w2w-qt02",
+   "number": 2,
+   "episodes": [
+    4,
+    5,
+    6
+   ],
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "music": "hype-afrobeats",
+   "questions": [
+    {
+     "id": "W2W-01-06",
+     "from": 4,
+     "spoken": "When they arrived at the hospital, the nurses rushed out with...?",
+     "why": "One nurse was 'wheeling a stretcher to place him on'."
+    },
+    {
+     "id": "W2W-01-FS03",
+     "from": 4,
+     "question": "\"Is he dying? If yes, why can't I share my breath with him and restore his life?\" The figure of speech here is ...",
+     "spoken": "Is he dying? If yes, why can't I share my breath with him? What figure of speech is that?",
+     "why": "A question asked for effect, not for an answer = rhetorical question.",
+     "whySpoken": "It's a question asked for effect, not for an answer. That's a rhetorical question."
+    },
+    {
+     "id": "W2W-01-08",
+     "from": 5,
+     "spoken": "Who said, 'You have a point sha'?",
+     "why": "Jerry said it after Ade's argument about success and greed."
+    },
+    {
+     "id": "W2W-01-11",
+     "from": 6,
+     "spoken": "Jerry visited Ade to discuss...?",
+     "why": "'It's about the competition. The talent hunt.'"
+    },
+    {
+     "id": "W2W-01-13",
+     "from": 6,
+     "spoken": "Ade's father joined the conversation because...?",
+     "why": "'The door was just partially closed so your voices echoed through.'"
+    }
+   ]
+  },
+  {
+   "id": "w2w-qt03",
+   "number": 3,
+   "episodes": [
+    7,
+    8,
+    9
+   ],
+   "chapter": 2,
+   "chapterTitle": "Reality Check · Fragility",
+   "music": "hype-afrobeats",
+   "questions": [
+    {
+     "id": "WTW-CH01-Q20",
+     "from": 7,
+     "spoken": "Why did Ade's father promise never to remarry?",
+     "why": "He was committed to spending time with Ade, every single day."
+    },
+    {
+     "id": "W2W-01-17",
+     "from": 8,
+     "spoken": "Who said: Hard work does not mean self-sabotage, Jerry?",
+     "why": "Dad said it, at the end of the Agbara and Ara story."
+    },
+    {
+     "id": "W2W-01-18",
+     "from": 8,
+     "spoken": "The story of Ara and Agbara shows the importance of...?",
+     "why": "Ara moved one block a day and won: discipline and consistency."
+    },
+    {
+     "id": "W2W-02-02",
+     "from": 9,
+     "spoken": "Uncle Deji told Ade that the doctors...?",
+     "why": "'The doctors tried. They could not save him.'"
+    },
+    {
+     "id": "W2W-02-FS02",
+     "from": 9,
+     "spoken": "The statement hit me like a wave. What figure of speech is that?",
+     "why": "It compares using 'like', so it's a simile."
+    }
+   ]
+  },
+  {
+   "id": "w2w-qt04",
+   "number": 4,
+   "episodes": [
+    10,
+    11,
+    12
+   ],
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "music": "hype-afrobeats",
+   "questions": [
+    {
+     "id": "W2W-02-04",
+     "from": 10,
+     "spoken": "Ade saw his father's body being wheeled to the...?",
+     "why": "Down the corridor, to the morgue."
+    },
+    {
+     "id": "WTW-CH02-Q22",
+     "from": 10,
+     "spoken": "I wanted to move but my legs refused to budge. What figure of speech?",
+     "why": "Legs can't 'refuse': a human action given to a thing = personification.",
+     "whySpoken": "Legs can't refuse. Giving a human action to a thing is personification."
+    },
+    {
+     "id": "W2W-02-05",
+     "from": 11,
+     "spoken": "Ade blamed himself for his father's death because he had...?",
+     "why": "'What if I had not... stressed him for an excursion?'",
+     "whySpoken": "What if I had not stressed him for an excursion?"
+    },
+    {
+     "id": "W2W-02-08",
+     "from": 11,
+     "spoken": "Ade's father was to be buried...?",
+     "why": "His body was kept in the mortuary, to be buried the next day."
+    },
+    {
+     "id": "WTW-CH02-Q26",
+     "from": 12,
+     "spoken": "In the doctor and patient game, what name did Ade call his father?",
+     "why": "'Oh! Mr Mike, would you like to visit one of our branches?'",
+     "whySpoken": "Oh, Mr Mike, would you like to visit one of our branches?"
+    }
+   ]
+  },
+  {
+   "id": "w2w-qt05",
+   "number": 5,
+   "episodes": [
+    13,
+    14,
+    15
+   ],
+   "chapter": 3,
+   "chapterTitle": "Fragility · The Tides",
+   "music": "hype-afrobeats",
+   "questions": [
+    {
+     "id": "WTW-CH02-Q08",
+     "from": 13,
+     "spoken": "At the company that hosted the talent hunt, Ade's father worked as a...?",
+     "why": "He worked there as a secretary."
+    },
+    {
+     "id": "WTW-CH02-Q04",
+     "from": 13,
+     "spoken": "Who said: Best dancers know when to leave the stage?",
+     "why": "Ade said it, applauding the blind drummer."
+    },
+    {
+     "id": "W2W-02-11",
+     "from": 14,
+     "spoken": "Ade's father said he would make Ade's dream happen, even if it meant he would...?",
+     "why": "'I will sell my car and trek for you.'"
+    },
+    {
+     "id": "W2W-02-13",
+     "from": 14,
+     "spoken": "Ade's mother was...?",
+     "why": "An orphan, so Uncle Deji was all the family Ade had."
+    },
+    {
+     "id": "W2W-03-03",
+     "from": 15,
+     "spoken": "Simi was Ade's...?",
+     "why": "'That's Simi, your cousin sister.'"
+    }
+   ]
+  },
+  {
+   "id": "w2w-qt06",
+   "number": 6,
+   "episodes": [
+    16,
+    17,
+    18
+   ],
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "music": "hype-afrobeats",
+   "questions": [
+    {
+     "id": "WTW-CH03-Q02",
+     "from": 16,
+     "spoken": "Your contribution was just thirty percent. Who said this?",
+     "why": "Mrs Deji, in an argument with her husband about school fees."
+    },
+    {
+     "id": "W2W-03-06",
+     "from": 16,
+     "spoken": "Ade showed Uncle Deji a letter he wanted to submit, to work as an attendant at a...?",
+     "why": "A nearby supermarket. Uncle Deji: 'This will not happen under my roof.'",
+     "whySpoken": "A nearby supermarket. And Uncle Deji said: this will not happen under my roof."
+    },
+    {
+     "id": "W2W-03-08",
+     "from": 17,
+     "spoken": "Uncle Deji told Ade he would be travelling for about...?",
+     "why": "'Just for about nine months though.'"
+    },
+    {
+     "id": "W2W-03-12",
+     "from": 17,
+     "spoken": "Ade's boss during the graphics training was...?",
+     "why": "Mr Gideon, who never ignored a question, however small."
+    },
+    {
+     "id": "WTW-CH03-Q08",
+     "from": 18,
+     "spoken": "Amaka was learning graphic design while waiting for admission to study...?",
+     "why": "Nursing: 'A profession I chose to serve humanity.'"
+    }
+   ]
+  }
+ ]
+}

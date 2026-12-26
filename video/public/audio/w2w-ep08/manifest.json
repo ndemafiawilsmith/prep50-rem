@@ -1,0 +1,1209 @@
+[
+ {
+  "id": "s1",
+  "visual": "ep-open",
+  "title": "Ten Blocks, Ten Days",
+  "image": "ill/w2w-ep08/b1.jpg",
+  "music": "story-emotional",
+  "text": "Wounds to Wings, episode eight. Ten blocks, ten days.",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 8,
+  "audio": "audio/w2w-ep08/s1.mp3",
+  "duration": 4.509090909090909,
+  "words": [
+   {
+    "word": "Wounds",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "to",
+    "start": 0.4363636363636363,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "Wings,",
+    "start": 0.5818181818181818,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "episode",
+    "start": 1.3090909090909089,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "eight.",
+    "start": 1.8181818181818181,
+    "end": 2.4363636363636365
+   },
+   {
+    "word": "Ten",
+    "start": 2.6909090909090905,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "blocks,",
+    "start": 2.909090909090909,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "ten",
+    "start": 3.709090909090909,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "days.",
+    "start": 3.9272727272727272,
+    "end": 4.509090909090909
+   }
+  ]
+ },
+ {
+  "id": "prev",
+  "visual": "ep-prev",
+  "image": "ill/w2w-ep07/b3.jpg",
+  "text": "Previously: Dad taught that failure happens on the road to success, and that true success means using your full potential.",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 8,
+  "audio": "audio/w2w-ep08/prev.mp3",
+  "duration": 8.29090909090909,
+  "words": [
+   {
+    "word": "Previously:",
+    "start": 0.0,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "Dad",
+    "start": 1.4181818181818182,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "taught",
+    "start": 1.7454545454545451,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "that",
+    "start": 2.0727272727272723,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "failure",
+    "start": 2.2545454545454544,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "happens",
+    "start": 2.6909090909090905,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "on",
+    "start": 3.127272727272727,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "the",
+    "start": 3.2727272727272725,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "road",
+    "start": 3.454545454545454,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "to",
+    "start": 3.5999999999999996,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "success,",
+    "start": 3.709090909090909,
+    "end": 4.618181818181818
+   },
+   {
+    "word": "and",
+    "start": 4.654545454545454,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "that",
+    "start": 4.8,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "true",
+    "start": 5.127272727272727,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "success",
+    "start": 5.309090909090909,
+    "end": 5.818181818181818
+   },
+   {
+    "word": "means",
+    "start": 5.890909090909091,
+    "end": 6.1090909090909085
+   },
+   {
+    "word": "using",
+    "start": 6.254545454545454,
+    "end": 6.472727272727273
+   },
+   {
+    "word": "your",
+    "start": 6.545454545454545,
+    "end": 6.763636363636364
+   },
+   {
+    "word": "full",
+    "start": 6.836363636363635,
+    "end": 7.054545454545454
+   },
+   {
+    "word": "potential.",
+    "start": 7.636363636363636,
+    "end": 8.29090909090909
+   }
+  ]
+ },
+ {
+  "id": "b1",
+  "visual": "ill-beat",
+  "beat": 0,
+  "image": "ill/w2w-ep08/b1.jpg",
+  "text": "Dad tells a story. Two men must move ten blocks in ten days. Agbara says he's powerful enough to do it in two. Ara says he's disciplined enough to move one block a day.",
+  "card": "Agbara: power · Ara: discipline",
+  "style": "card",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 8,
+  "audio": "audio/w2w-ep08/b1.mp3",
+  "duration": 12.436363636363636,
+  "words": [
+   {
+    "word": "Dad",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "tells",
+    "start": 0.36363636363636365,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "a",
+    "start": 0.6545454545454544,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "story.",
+    "start": 0.7999999999999999,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "Two",
+    "start": 2.0363636363636366,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "men",
+    "start": 2.2545454545454544,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "must",
+    "start": 2.5818181818181816,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "move",
+    "start": 2.7636363636363632,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "ten",
+    "start": 3.0545454545454542,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "blocks",
+    "start": 3.4909090909090903,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "in",
+    "start": 3.7818181818181817,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "ten",
+    "start": 3.9272727272727272,
+    "end": 4.145454545454545
+   },
+   {
+    "word": "days.",
+    "start": 4.618181818181818,
+    "end": 5.127272727272727
+   },
+   {
+    "word": "Agbara",
+    "start": 5.163636363636363,
+    "end": 5.6
+   },
+   {
+    "word": "says",
+    "start": 5.745454545454545,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "he's",
+    "start": 5.927272727272727,
+    "end": 6.181818181818181
+   },
+   {
+    "word": "powerful",
+    "start": 6.254545454545454,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "enough",
+    "start": 6.763636363636364,
+    "end": 6.981818181818181
+   },
+   {
+    "word": "to",
+    "start": 7.054545454545454,
+    "end": 7.127272727272727
+   },
+   {
+    "word": "do",
+    "start": 7.163636363636363,
+    "end": 7.199999999999999
+   },
+   {
+    "word": "it",
+    "start": 7.2727272727272725,
+    "end": 7.345454545454545
+   },
+   {
+    "word": "in",
+    "start": 7.418181818181818,
+    "end": 7.5636363636363635
+   },
+   {
+    "word": "two.",
+    "start": 7.636363636363636,
+    "end": 8.545454545454545
+   },
+   {
+    "word": "Ara",
+    "start": 8.58181818181818,
+    "end": 8.872727272727271
+   },
+   {
+    "word": "says",
+    "start": 9.018181818181818,
+    "end": 9.163636363636362
+   },
+   {
+    "word": "he's",
+    "start": 9.2,
+    "end": 9.454545454545453
+   },
+   {
+    "word": "disciplined",
+    "start": 9.527272727272727,
+    "end": 9.963636363636363
+   },
+   {
+    "word": "enough",
+    "start": 10.036363636363635,
+    "end": 10.327272727272726
+   },
+   {
+    "word": "to",
+    "start": 10.399999999999999,
+    "end": 10.47272727272727
+   },
+   {
+    "word": "move",
+    "start": 10.618181818181817,
+    "end": 10.763636363636362
+   },
+   {
+    "word": "one",
+    "start": 10.836363636363636,
+    "end": 10.98181818181818
+   },
+   {
+    "word": "block",
+    "start": 11.054545454545453,
+    "end": 11.272727272727272
+   },
+   {
+    "word": "a",
+    "start": 11.345454545454546,
+    "end": 11.418181818181818
+   },
+   {
+    "word": "day.",
+    "start": 11.89090909090909,
+    "end": 12.436363636363636
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "visual": "ill-beat",
+  "beat": 1,
+  "image": "ill/w2w-ep08/b2.jpg",
+  "text": "Every day, Ara carries one block. Agbara goes to the gym instead. On the ninth day, he finally starts, carrying five blocks at once.",
+  "card": "Day 9: Agbara lifts five blocks at once",
+  "style": "card",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 8,
+  "audio": "audio/w2w-ep08/b2.mp3",
+  "duration": 10.18181818181818,
+  "words": [
+   {
+    "word": "Every",
+    "start": 0.0,
+    "end": 0.21818181818181814
+   },
+   {
+    "word": "day,",
+    "start": 0.36363636363636365,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "Ara",
+    "start": 0.9454545454545454,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "carries",
+    "start": 1.3454545454545452,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "one",
+    "start": 1.7454545454545451,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "block.",
+    "start": 1.9636363636363636,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "Agbara",
+    "start": 2.909090909090909,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "goes",
+    "start": 3.3454545454545452,
+    "end": 3.4909090909090903
+   },
+   {
+    "word": "to",
+    "start": 3.5636363636363635,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "the",
+    "start": 3.709090909090909,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "gym",
+    "start": 3.818181818181818,
+    "end": 4.0
+   },
+   {
+    "word": "instead.",
+    "start": 4.072727272727273,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "On",
+    "start": 5.236363636363635,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "the",
+    "start": 5.381818181818181,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "ninth",
+    "start": 5.49090909090909,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "day,",
+    "start": 5.890909090909091,
+    "end": 6.363636363636363
+   },
+   {
+    "word": "he",
+    "start": 6.3999999999999995,
+    "end": 6.618181818181818
+   },
+   {
+    "word": "finally",
+    "start": 6.6909090909090905,
+    "end": 7.054545454545454
+   },
+   {
+    "word": "starts,",
+    "start": 7.199999999999999,
+    "end": 7.89090909090909
+   },
+   {
+    "word": "carrying",
+    "start": 7.927272727272727,
+    "end": 8.363636363636362
+   },
+   {
+    "word": "five",
+    "start": 8.436363636363636,
+    "end": 8.727272727272727
+   },
+   {
+    "word": "blocks",
+    "start": 8.872727272727271,
+    "end": 9.018181818181818
+   },
+   {
+    "word": "at",
+    "start": 9.09090909090909,
+    "end": 9.163636363636362
+   },
+   {
+    "word": "once.",
+    "start": 9.236363636363636,
+    "end": 10.18181818181818
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "visual": "ill-beat",
+  "beat": 2,
+  "image": "ill/w2w-ep08/b3.jpg",
+  "text": "On day ten, Ara delivers his tenth block. Agbara, panting and sweating, grabs his last five. Halfway there, his strength fails him.",
+  "card": "Halfway... his strength fails",
+  "style": "stamp",
+  "sfx": [
+   "impact-hit"
+  ],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 8,
+  "audio": "audio/w2w-ep08/b3.mp3",
+  "duration": 10.399999999999999,
+  "words": [
+   {
+    "word": "On",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "day",
+    "start": 0.2545454545454546,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "ten,",
+    "start": 0.4363636363636363,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "Ara",
+    "start": 1.2363636363636363,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "delivers",
+    "start": 1.5636363636363635,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "his",
+    "start": 2.0363636363636366,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "tenth",
+    "start": 2.218181818181818,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "block.",
+    "start": 2.545454545454545,
+    "end": 3.527272727272727
+   },
+   {
+    "word": "Agbara,",
+    "start": 3.5636363636363635,
+    "end": 4.193636363636363
+   },
+   {
+    "word": "panting",
+    "start": 4.242727272727272,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "and",
+    "start": 4.763636363636364,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "sweating,",
+    "start": 4.945454545454545,
+    "end": 5.720909090909091
+   },
+   {
+    "word": "grabs",
+    "start": 5.77,
+    "end": 6.036363636363635
+   },
+   {
+    "word": "his",
+    "start": 6.145454545454545,
+    "end": 6.254545454545454
+   },
+   {
+    "word": "last",
+    "start": 6.3999999999999995,
+    "end": 6.545454545454545
+   },
+   {
+    "word": "five.",
+    "start": 6.618181818181818,
+    "end": 7.636363636363636
+   },
+   {
+    "word": "Halfway",
+    "start": 7.709090909090909,
+    "end": 8.0
+   },
+   {
+    "word": "there,",
+    "start": 8.29090909090909,
+    "end": 8.654545454545454
+   },
+   {
+    "word": "his",
+    "start": 8.727272727272727,
+    "end": 8.799999999999999
+   },
+   {
+    "word": "strength",
+    "start": 8.872727272727271,
+    "end": 9.236363636363636
+   },
+   {
+    "word": "fails",
+    "start": 9.309090909090909,
+    "end": 9.6
+   },
+   {
+    "word": "him.",
+    "start": 9.963636363636363,
+    "end": 10.399999999999999
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "visual": "ill-beat",
+  "beat": 3,
+  "image": "ill/w2w-ep08/b4.jpg",
+  "text": "The consultant pays Ara and leaves. Then a contractor offers double pay to move two blocks. Agbara is too tired, so Ara gets that job too. Hard work, Dad says, does not mean self-sabotage.",
+  "card": "'Hard work does not mean self-sabotage.'",
+  "style": "quote",
+  "sfx": [
+   "cash"
+  ],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 8,
+  "audio": "audio/w2w-ep08/b4.mp3",
+  "duration": 14.545454545454545,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "consultant",
+    "start": 0.36363636363636365,
+    "end": 0.7272727272727273
+   },
+   {
+    "word": "pays",
+    "start": 0.7999999999999999,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "Ara",
+    "start": 1.1636363636363636,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "and",
+    "start": 1.5272727272727271,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "leaves.",
+    "start": 1.7454545454545451,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "Then",
+    "start": 2.7636363636363632,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "a",
+    "start": 3.1999999999999997,
+    "end": 3.2363636363636363
+   },
+   {
+    "word": "contractor",
+    "start": 3.2727272727272725,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "offers",
+    "start": 3.8545454545454545,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "double",
+    "start": 4.363636363636363,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "pay",
+    "start": 4.581818181818181,
+    "end": 4.8
+   },
+   {
+    "word": "to",
+    "start": 4.872727272727273,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "move",
+    "start": 5.018181818181818,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "two",
+    "start": 5.309090909090909,
+    "end": 5.454545454545454
+   },
+   {
+    "word": "blocks.",
+    "start": 5.5272727272727264,
+    "end": 6.436363636363636
+   },
+   {
+    "word": "Agbara",
+    "start": 6.472727272727273,
+    "end": 6.836363636363635
+   },
+   {
+    "word": "is",
+    "start": 6.981818181818181,
+    "end": 7.127272727272727
+   },
+   {
+    "word": "too",
+    "start": 7.199999999999999,
+    "end": 7.418181818181818
+   },
+   {
+    "word": "tired,",
+    "start": 7.49090909090909,
+    "end": 8.181818181818182
+   },
+   {
+    "word": "so",
+    "start": 8.218181818181817,
+    "end": 8.363636363636362
+   },
+   {
+    "word": "Ara",
+    "start": 8.436363636363636,
+    "end": 8.654545454545454
+   },
+   {
+    "word": "gets",
+    "start": 8.763636363636364,
+    "end": 8.872727272727271
+   },
+   {
+    "word": "that",
+    "start": 8.945454545454545,
+    "end": 9.09090909090909
+   },
+   {
+    "word": "job",
+    "start": 9.236363636363636,
+    "end": 9.381818181818181
+   },
+   {
+    "word": "too.",
+    "start": 9.454545454545453,
+    "end": 10.363636363636363
+   },
+   {
+    "word": "Hard",
+    "start": 10.399999999999999,
+    "end": 10.618181818181817
+   },
+   {
+    "word": "work,",
+    "start": 10.69090909090909,
+    "end": 11.163636363636362
+   },
+   {
+    "word": "Dad",
+    "start": 11.2,
+    "end": 11.418181818181818
+   },
+   {
+    "word": "says,",
+    "start": 11.49090909090909,
+    "end": 11.999999999999998
+   },
+   {
+    "word": "does",
+    "start": 12.07272727272727,
+    "end": 12.29090909090909
+   },
+   {
+    "word": "not",
+    "start": 12.363636363636362,
+    "end": 12.58181818181818
+   },
+   {
+    "word": "mean",
+    "start": 12.690909090909091,
+    "end": 12.799999999999999
+   },
+   {
+    "word": "self-sabotage.",
+    "start": 12.872727272727271,
+    "end": 14.545454545454545
+   }
+  ]
+ },
+ {
+  "id": "q",
+  "visual": "ep-quiz-q",
+  "quiz": {
+   "question": "In the story told by Ade's father, the person who completed the task of moving blocks was ...",
+   "options": {
+    "A": "Agbara",
+    "B": "Ara",
+    "C": "The contractor",
+    "D": "The consultant"
+   },
+   "answer": "B"
+  },
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 8,
+  "text": "JAMB-style question. In the story told by Ade's father, the person who completed the task of moving the blocks was... Agbara, Ara, the contractor, or the consultant?",
+  "audio": "audio/w2w-ep08/q.mp3",
+  "duration": 13.381818181818181,
+  "words": [
+   {
+    "word": "JAMB-style",
+    "start": 0.0,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "question.",
+    "start": 1.3090909090909089,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "In",
+    "start": 2.5818181818181816,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "the",
+    "start": 2.6909090909090905,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "story",
+    "start": 2.8363636363636364,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "told",
+    "start": 3.1999999999999997,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "by",
+    "start": 3.527272727272727,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "Ade's",
+    "start": 3.709090909090909,
+    "end": 4.0
+   },
+   {
+    "word": "father,",
+    "start": 4.072727272727273,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "the",
+    "start": 4.945454545454545,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "person",
+    "start": 5.199999999999999,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "who",
+    "start": 5.454545454545454,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "completed",
+    "start": 5.781818181818181,
+    "end": 6.036363636363635
+   },
+   {
+    "word": "the",
+    "start": 6.1090909090909085,
+    "end": 6.181818181818181
+   },
+   {
+    "word": "task",
+    "start": 6.363636363636363,
+    "end": 6.545454545454545
+   },
+   {
+    "word": "of",
+    "start": 6.618181818181818,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "moving",
+    "start": 6.763636363636364,
+    "end": 7.054545454545454
+   },
+   {
+    "word": "the",
+    "start": 7.09090909090909,
+    "end": 7.127272727272727
+   },
+   {
+    "word": "blocks",
+    "start": 7.199999999999999,
+    "end": 7.636363636363636
+   },
+   {
+    "word": "was...",
+    "start": 7.709090909090909,
+    "end": 8.763636363636364
+   },
+   {
+    "word": "Agbara,",
+    "start": 8.799999999999999,
+    "end": 9.745454545454546
+   },
+   {
+    "word": "Ara,",
+    "start": 9.818181818181818,
+    "end": 10.581818181818182
+   },
+   {
+    "word": "the",
+    "start": 10.618181818181817,
+    "end": 10.69090909090909
+   },
+   {
+    "word": "contractor,",
+    "start": 10.945454545454544,
+    "end": 11.672727272727272
+   },
+   {
+    "word": "or",
+    "start": 11.709090909090909,
+    "end": 11.781818181818181
+   },
+   {
+    "word": "the",
+    "start": 11.818181818181817,
+    "end": 11.854545454545454
+   },
+   {
+    "word": "consultant?",
+    "start": 11.927272727272726,
+    "end": 13.381818181818181
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "visual": "ep-quiz-a",
+  "quiz": {
+   "question": "In the story told by Ade's father, the person who completed the task of moving blocks was ...",
+   "options": {
+    "A": "Agbara",
+    "B": "Ara",
+    "C": "The contractor",
+    "D": "The consultant"
+   },
+   "answer": "B"
+  },
+  "inApp": true,
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 8,
+  "text": "The answer is B. Ara. This exact question is on the Prep50 app.",
+  "audio": "audio/w2w-ep08/a.mp3",
+  "duration": 5.236363636363635,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "answer",
+    "start": 0.21818181818181814,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "is",
+    "start": 0.6545454545454544,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "B.",
+    "start": 1.1636363636363636,
+    "end": 1.4909090909090907
+   },
+   {
+    "word": "Ara.",
+    "start": 1.5272727272727271,
+    "end": 2.3636363636363633
+   },
+   {
+    "word": "This",
+    "start": 2.4,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "exact",
+    "start": 2.6181818181818177,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "question",
+    "start": 3.0545454545454542,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "is",
+    "start": 3.4909090909090903,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "on",
+    "start": 3.6363636363636362,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "the",
+    "start": 3.7818181818181817,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "Prep50",
+    "start": 3.8909090909090907,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "app.",
+    "start": 4.509090909090909,
+    "end": 5.236363636363635
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "visual": "ep-next",
+  "title": "Chapter 1 in 60 Seconds",
+  "line1": "RECAP",
+  "image": "ill/w2w-ep08/b4.jpg",
+  "text": "Next: all of chapter one, in sixty seconds.",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "episode": 8,
+  "audio": "audio/w2w-ep08/next.mp3",
+  "duration": 3.709090909090909,
+  "words": [
+   {
+    "word": "Next:",
+    "start": 0.0,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "all",
+    "start": 0.9454545454545454,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "of",
+    "start": 1.1636363636363636,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "chapter",
+    "start": 1.3818181818181816,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "one,",
+    "start": 1.6727272727272726,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "in",
+    "start": 2.218181818181818,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "sixty",
+    "start": 2.4363636363636365,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "seconds.",
+    "start": 2.7636363636363632,
+    "end": 3.709090909090909
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-ep08/cta.mp3",
+  "duration": 5.818181818181818,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "for",
+    "start": 0.36363636363636365,
+    "end": 0.4363636363636363
+   },
+   {
+    "word": "the",
+    "start": 0.5090909090909091,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "next",
+    "start": 0.6545454545454544,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "episode.",
+    "start": 0.9454545454545454,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "And",
+    "start": 1.9636363636363636,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "practise",
+    "start": 2.109090909090909,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "every",
+    "start": 2.7636363636363632,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "Wounds",
+    "start": 3.127272727272727,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "to",
+    "start": 3.4181818181818175,
+    "end": 3.4909090909090903
+   },
+   {
+    "word": "Wings",
+    "start": 3.5636363636363635,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "question",
+    "start": 3.7818181818181817,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "on",
+    "start": 4.29090909090909,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "the",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "Prep50",
+    "start": 4.581818181818181,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "app.",
+    "start": 5.236363636363635,
+    "end": 5.818181818181818
+   }
+  ]
+ }
+]

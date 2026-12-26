@@ -1,0 +1,84 @@
+{
+ "key": [
+  "At the hospital, the nurses rushed out to help, one of them wheeling a stretcher.",
+  "b8XX4QShLFkd3yZQlz8T"
+ ],
+ "duration": 5.68,
+ "words": [
+  {
+   "word": "At",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": "the",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "word": "hospital,",
+   "start": 0.32,
+   "end": 1.24
+  },
+  {
+   "word": "the",
+   "start": 1.28,
+   "end": 1.36
+  },
+  {
+   "word": "nurses",
+   "start": 1.44,
+   "end": 1.92
+  },
+  {
+   "word": "rushed",
+   "start": 2.0,
+   "end": 2.32
+  },
+  {
+   "word": "out",
+   "start": 2.4,
+   "end": 2.48
+  },
+  {
+   "word": "to",
+   "start": 2.56,
+   "end": 2.64
+  },
+  {
+   "word": "help,",
+   "start": 2.72,
+   "end": 3.4
+  },
+  {
+   "word": "one",
+   "start": 3.44,
+   "end": 3.6
+  },
+  {
+   "word": "of",
+   "start": 3.68,
+   "end": 3.76
+  },
+  {
+   "word": "them",
+   "start": 3.88,
+   "end": 4.0
+  },
+  {
+   "word": "wheeling",
+   "start": 4.12,
+   "end": 4.32
+  },
+  {
+   "word": "a",
+   "start": 4.4,
+   "end": 4.48
+  },
+  {
+   "word": "stretcher.",
+   "start": 4.56,
+   "end": 5.68
+  }
+ ]
+}

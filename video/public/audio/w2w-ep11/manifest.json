@@ -1,0 +1,1129 @@
+[
+ {
+  "id": "s1",
+  "visual": "ep-open",
+  "title": "Three Left, Only Two Returned",
+  "image": "ill/w2w-ep11/b1.jpg",
+  "music": "story-emotional",
+  "text": "Wounds to Wings, episode eleven. Three Left, Only Two Returned.",
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 11,
+  "audio": "audio/w2w-ep11/s1.mp3",
+  "duration": 5.163636363636363,
+  "words": [
+   {
+    "word": "Wounds",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "to",
+    "start": 0.4363636363636363,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "Wings,",
+    "start": 0.5818181818181818,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "episode",
+    "start": 1.3090909090909089,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "eleven.",
+    "start": 1.8909090909090909,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "Three",
+    "start": 2.9454545454545453,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "Left,",
+    "start": 3.127272727272727,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "Only",
+    "start": 3.9272727272727272,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "Two",
+    "start": 4.145454545454545,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "Returned.",
+    "start": 4.436363636363636,
+    "end": 5.163636363636363
+   }
+  ]
+ },
+ {
+  "id": "prev",
+  "visual": "ep-prev",
+  "image": "ill/w2w-ep10/b4.jpg",
+  "text": "Previously: Ade stopped Uncle Deji calling his wife, then watched his father's body wheeled to the morgue.",
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 11,
+  "audio": "audio/w2w-ep11/prev.mp3",
+  "duration": 7.199999999999999,
+  "words": [
+   {
+    "word": "Previously:",
+    "start": 0.0,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "Ade",
+    "start": 1.4545454545454546,
+    "end": 1.8663636363636362
+   },
+   {
+    "word": "stopped",
+    "start": 1.9881818181818178,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "Uncle",
+    "start": 2.1818181818181817,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "Deji",
+    "start": 2.4,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "calling",
+    "start": 2.7636363636363632,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "his",
+    "start": 3.1636363636363636,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "wife,",
+    "start": 3.6363636363636362,
+    "end": 4.036363636363636
+   },
+   {
+    "word": "then",
+    "start": 4.072727272727273,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "watched",
+    "start": 4.29090909090909,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "his",
+    "start": 4.581818181818181,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "father's",
+    "start": 4.8,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "body",
+    "start": 5.345454545454545,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "wheeled",
+    "start": 5.551818181818182,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "to",
+    "start": 5.963636363636363,
+    "end": 6.036363636363635
+   },
+   {
+    "word": "the",
+    "start": 6.1090909090909085,
+    "end": 6.181818181818181
+   },
+   {
+    "word": "morgue.",
+    "start": 6.218181818181818,
+    "end": 7.199999999999999
+   }
+  ]
+ },
+ {
+  "id": "b1",
+  "visual": "ill-beat",
+  "beat": 0,
+  "image": "ill/w2w-ep11/b1.jpg",
+  "text": "A thousand what-ifs fill Ade's head. The loudest: what if I had not stressed him for an excursion? He blames himself for the zoo trip.",
+  "card": "'What if I had not... stressed him for an excursion?'",
+  "style": "quote",
+  "sfx": [
+   "heartbeat"
+  ],
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 11,
+  "audio": "audio/w2w-ep11/b1.mp3",
+  "duration": 9.381818181818181,
+  "words": [
+   {
+    "word": "A",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "thousand",
+    "start": 0.21818181818181814,
+    "end": 0.6545454545454544
+   },
+   {
+    "word": "what-ifs",
+    "start": 0.7272727272727273,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "fill",
+    "start": 1.3090909090909089,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "Ade's",
+    "start": 1.5999999999999999,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "head.",
+    "start": 1.9636363636363636,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "The",
+    "start": 2.8363636363636364,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "loudest:",
+    "start": 2.9454545454545453,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "what",
+    "start": 4.145454545454545,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "if",
+    "start": 4.29090909090909,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "I",
+    "start": 4.509090909090909,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "had",
+    "start": 4.654545454545454,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "not",
+    "start": 4.8,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "stressed",
+    "start": 5.09090909090909,
+    "end": 5.381818181818181
+   },
+   {
+    "word": "him",
+    "start": 5.454545454545454,
+    "end": 5.5272727272727264
+   },
+   {
+    "word": "for",
+    "start": 5.5636363636363635,
+    "end": 5.6
+   },
+   {
+    "word": "an",
+    "start": 5.672727272727273,
+    "end": 5.745454545454545
+   },
+   {
+    "word": "excursion?",
+    "start": 5.890909090909091,
+    "end": 7.09090909090909
+   },
+   {
+    "word": "He",
+    "start": 7.127272727272727,
+    "end": 7.2727272727272725
+   },
+   {
+    "word": "blames",
+    "start": 7.345454545454545,
+    "end": 7.5636363636363635
+   },
+   {
+    "word": "himself",
+    "start": 7.636363636363636,
+    "end": 8.072727272727272
+   },
+   {
+    "word": "for",
+    "start": 8.145454545454546,
+    "end": 8.218181818181817
+   },
+   {
+    "word": "the",
+    "start": 8.29090909090909,
+    "end": 8.363636363636362
+   },
+   {
+    "word": "zoo",
+    "start": 8.4,
+    "end": 8.58181818181818
+   },
+   {
+    "word": "trip.",
+    "start": 8.945454545454545,
+    "end": 9.381818181818181
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "visual": "ill-beat",
+  "beat": 1,
+  "image": "ill/w2w-ep11/b2.jpg",
+  "text": "He hates the grief. He hates that he couldn't save him. In the end he accepts the inevitability of death. Inevitable means it cannot be avoided.",
+  "card": "Inevitability = it cannot be avoided",
+  "style": "card",
+  "sfx": [],
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 11,
+  "audio": "audio/w2w-ep11/b2.mp3",
+  "duration": 10.69090909090909,
+  "words": [
+   {
+    "word": "He",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "hates",
+    "start": 0.2909090909090909,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "the",
+    "start": 0.6545454545454544,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "grief.",
+    "start": 0.8363636363636363,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "He",
+    "start": 1.7818181818181817,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "hates",
+    "start": 1.9636363636363636,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "that",
+    "start": 2.2545454545454544,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "he",
+    "start": 2.4,
+    "end": 2.4727272727272727
+   },
+   {
+    "word": "couldn't",
+    "start": 2.545454545454545,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "save",
+    "start": 2.909090909090909,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "him.",
+    "start": 3.1999999999999997,
+    "end": 3.9636363636363634
+   },
+   {
+    "word": "In",
+    "start": 4.0,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "the",
+    "start": 4.145454545454545,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "end",
+    "start": 4.29090909090909,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "he",
+    "start": 4.945454545454545,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "accepts",
+    "start": 5.09090909090909,
+    "end": 5.49090909090909
+   },
+   {
+    "word": "the",
+    "start": 5.5272727272727264,
+    "end": 5.672727272727273
+   },
+   {
+    "word": "inevitability",
+    "start": 5.745454545454545,
+    "end": 6.545454545454545
+   },
+   {
+    "word": "of",
+    "start": 6.618181818181818,
+    "end": 6.763636363636364
+   },
+   {
+    "word": "death.",
+    "start": 7.236363636363635,
+    "end": 7.745454545454544
+   },
+   {
+    "word": "Inevitable",
+    "start": 7.781818181818181,
+    "end": 8.363636363636362
+   },
+   {
+    "word": "means",
+    "start": 8.545454545454545,
+    "end": 8.727272727272727
+   },
+   {
+    "word": "it",
+    "start": 8.799999999999999,
+    "end": 8.945454545454545
+   },
+   {
+    "word": "cannot",
+    "start": 9.018181818181818,
+    "end": 9.381818181818181
+   },
+   {
+    "word": "be",
+    "start": 9.418181818181816,
+    "end": 9.454545454545453
+   },
+   {
+    "word": "avoided.",
+    "start": 9.527272727272727,
+    "end": 10.69090909090909
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "visual": "ill-beat",
+  "beat": 2,
+  "image": "ill/w2w-ep11/b3.jpg",
+  "text": "Hours later, Ade and his uncle drive home. Three men left home, Ade notes. Only two returned.",
+  "card": "Three men left home. Only two returned.",
+  "style": "stamp",
+  "sfx": [
+   "whoosh-soft"
+  ],
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 11,
+  "audio": "audio/w2w-ep11/b3.mp3",
+  "duration": 8.218181818181817,
+  "words": [
+   {
+    "word": "Hours",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "later,",
+    "start": 0.36363636363636365,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "Ade",
+    "start": 1.2,
+    "end": 1.4909090909090907
+   },
+   {
+    "word": "and",
+    "start": 1.5272727272727271,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "his",
+    "start": 1.6727272727272726,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "uncle",
+    "start": 1.8909090909090909,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "drive",
+    "start": 2.2545454545454544,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "home.",
+    "start": 2.6181818181818177,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "Three",
+    "start": 3.8545454545454545,
+    "end": 4.072727272727273
+   },
+   {
+    "word": "men",
+    "start": 4.145454545454545,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "left",
+    "start": 4.472727272727273,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "home,",
+    "start": 4.654545454545454,
+    "end": 5.236363636363635
+   },
+   {
+    "word": "Ade",
+    "start": 5.345454545454545,
+    "end": 5.5636363636363635
+   },
+   {
+    "word": "notes.",
+    "start": 5.6,
+    "end": 6.472727272727273
+   },
+   {
+    "word": "Only",
+    "start": 6.545454545454545,
+    "end": 6.836363636363635
+   },
+   {
+    "word": "two",
+    "start": 6.909090909090908,
+    "end": 7.127272727272727
+   },
+   {
+    "word": "returned.",
+    "start": 7.199999999999999,
+    "end": 8.218181818181817
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "visual": "ill-beat",
+  "beat": 3,
+  "image": "ill/w2w-ep11/b4.jpg",
+  "text": "His father's body stays in the mortuary, to be buried the next day. By evening, the house is full of visitors, most of them strangers to Ade.",
+  "card": "Burial: the next day",
+  "style": "card",
+  "sfx": [],
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 11,
+  "audio": "audio/w2w-ep11/b4.mp3",
+  "duration": 9.309090909090909,
+  "words": [
+   {
+    "word": "His",
+    "start": 0.0,
+    "end": 0.21818181818181814
+   },
+   {
+    "word": "father's",
+    "start": 0.36363636363636365,
+    "end": 0.6545454545454544
+   },
+   {
+    "word": "body",
+    "start": 0.8363636363636363,
+    "end": 1.0181818181818183
+   },
+   {
+    "word": "stays",
+    "start": 1.0909090909090908,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "in",
+    "start": 1.4545454545454546,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "the",
+    "start": 1.5636363636363635,
+    "end": 1.5999999999999999
+   },
+   {
+    "word": "mortuary,",
+    "start": 1.6727272727272726,
+    "end": 2.4363636363636365
+   },
+   {
+    "word": "to",
+    "start": 2.4727272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "be",
+    "start": 2.6181818181818177,
+    "end": 2.6909090909090905
+   },
+   {
+    "word": "buried",
+    "start": 2.8,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "the",
+    "start": 3.0909090909090904,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "next",
+    "start": 3.1999999999999997,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "day.",
+    "start": 3.4909090909090903,
+    "end": 4.254545454545454
+   },
+   {
+    "word": "By",
+    "start": 4.29090909090909,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "evening,",
+    "start": 4.509090909090909,
+    "end": 5.199999999999999
+   },
+   {
+    "word": "the",
+    "start": 5.236363636363635,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "house",
+    "start": 5.454545454545454,
+    "end": 5.6
+   },
+   {
+    "word": "is",
+    "start": 5.672727272727273,
+    "end": 5.890909090909091
+   },
+   {
+    "word": "full",
+    "start": 5.963636363636363,
+    "end": 6.1090909090909085
+   },
+   {
+    "word": "of",
+    "start": 6.181818181818181,
+    "end": 6.254545454545454
+   },
+   {
+    "word": "visitors,",
+    "start": 6.327272727272727,
+    "end": 7.163636363636363
+   },
+   {
+    "word": "most",
+    "start": 7.199999999999999,
+    "end": 7.418181818181818
+   },
+   {
+    "word": "of",
+    "start": 7.49090909090909,
+    "end": 7.5636363636363635
+   },
+   {
+    "word": "them",
+    "start": 7.672727272727272,
+    "end": 7.781818181818181
+   },
+   {
+    "word": "strangers",
+    "start": 7.8545454545454545,
+    "end": 8.363636363636362
+   },
+   {
+    "word": "to",
+    "start": 8.4,
+    "end": 8.436363636363636
+   },
+   {
+    "word": "Ade.",
+    "start": 8.509090909090908,
+    "end": 9.309090909090909
+   }
+  ]
+ },
+ {
+  "id": "q",
+  "visual": "ep-quiz-q",
+  "quiz": {
+   "question": "After leaving the hospital, Ade noted that three men left home but only ...",
+   "options": {
+    "A": "A woman returned",
+    "B": "Two returned",
+    "C": "None returned",
+    "D": "One returned"
+   },
+   "answer": "B"
+  },
+  "inApp": true,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 11,
+  "text": "JAMB-style question. After leaving the hospital, Ade noted that three men left home, but only... a woman returned, two returned, none returned, or one returned?",
+  "audio": "audio/w2w-ep11/q.mp3",
+  "duration": 13.163636363636362,
+  "words": [
+   {
+    "word": "JAMB-style",
+    "start": 0.0,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "question.",
+    "start": 1.4181818181818182,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "After",
+    "start": 2.4727272727272727,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "leaving",
+    "start": 2.6909090909090905,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "the",
+    "start": 2.9818181818181815,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "hospital,",
+    "start": 3.309090909090909,
+    "end": 4.0
+   },
+   {
+    "word": "Ade",
+    "start": 4.072727272727273,
+    "end": 4.3999999999999995
+   },
+   {
+    "word": "noted",
+    "start": 4.436363636363636,
+    "end": 4.8
+   },
+   {
+    "word": "that",
+    "start": 4.909090909090909,
+    "end": 5.018181818181818
+   },
+   {
+    "word": "three",
+    "start": 5.09090909090909,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "men",
+    "start": 5.381818181818181,
+    "end": 5.6
+   },
+   {
+    "word": "left",
+    "start": 5.709090909090909,
+    "end": 5.818181818181818
+   },
+   {
+    "word": "home,",
+    "start": 5.890909090909091,
+    "end": 6.545454545454545
+   },
+   {
+    "word": "but",
+    "start": 6.618181818181818,
+    "end": 6.6909090909090905
+   },
+   {
+    "word": "only...",
+    "start": 6.763636363636364,
+    "end": 7.66090909090909
+   },
+   {
+    "word": "a",
+    "start": 7.684545454545454,
+    "end": 7.709090909090909
+   },
+   {
+    "word": "woman",
+    "start": 7.781818181818181,
+    "end": 8.0
+   },
+   {
+    "word": "returned,",
+    "start": 8.072727272727272,
+    "end": 9.018181818181818
+   },
+   {
+    "word": "two",
+    "start": 9.09090909090909,
+    "end": 9.163636363636362
+   },
+   {
+    "word": "returned,",
+    "start": 9.6,
+    "end": 10.109090909090908
+   },
+   {
+    "word": "none",
+    "start": 10.18181818181818,
+    "end": 10.327272727272726
+   },
+   {
+    "word": "returned,",
+    "start": 10.399999999999999,
+    "end": 11.236363636363635
+   },
+   {
+    "word": "or",
+    "start": 11.272727272727272,
+    "end": 11.636363636363637
+   },
+   {
+    "word": "one",
+    "start": 11.709090909090909,
+    "end": 11.854545454545454
+   },
+   {
+    "word": "returned?",
+    "start": 12.109090909090908,
+    "end": 13.163636363636362
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "visual": "ep-quiz-a",
+  "quiz": {
+   "question": "After leaving the hospital, Ade noted that three men left home but only ...",
+   "options": {
+    "A": "A woman returned",
+    "B": "Two returned",
+    "C": "None returned",
+    "D": "One returned"
+   },
+   "answer": "B"
+  },
+  "inApp": true,
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 11,
+  "text": "The answer is B. Two returned. This exact question is on the Prep50 app.",
+  "audio": "audio/w2w-ep11/a.mp3",
+  "duration": 6.545454545454545,
+  "words": [
+   {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "answer",
+    "start": 0.21818181818181814,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "is",
+    "start": 0.7272727272727273,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "B.",
+    "start": 0.9454545454545454,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "Two",
+    "start": 1.7454545454545451,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "returned.",
+    "start": 2.0363636363636366,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "This",
+    "start": 3.2363636363636363,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "exact",
+    "start": 3.5636363636363635,
+    "end": 3.7818181818181817
+   },
+   {
+    "word": "question",
+    "start": 3.8545454545454545,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "is",
+    "start": 4.363636363636363,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "on",
+    "start": 4.509090909090909,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "the",
+    "start": 4.654545454545454,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "Prep50",
+    "start": 4.8,
+    "end": 5.309090909090909
+   },
+   {
+    "word": "app.",
+    "start": 5.454545454545454,
+    "end": 6.545454545454545
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "visual": "ep-next",
+  "title": "The Doctor and Patient Game",
+  "line1": null,
+  "image": "ill/w2w-ep12/b1.jpg",
+  "text": "Next episode: a happy memory. The game Ade and his dad used to play.",
+  "chapter": 2,
+  "chapterTitle": "Fragility",
+  "episode": 11,
+  "audio": "audio/w2w-ep11/next.mp3",
+  "duration": 5.672727272727273,
+  "words": [
+   {
+    "word": "Next",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "episode:",
+    "start": 0.36363636363636365,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "a",
+    "start": 1.3090909090909089,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "happy",
+    "start": 1.4545454545454546,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "memory.",
+    "start": 1.8181818181818181,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "The",
+    "start": 2.9454545454545453,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "game",
+    "start": 3.0545454545454542,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "Ade",
+    "start": 3.4181818181818175,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "and",
+    "start": 3.8909090909090907,
+    "end": 3.9272727272727272
+   },
+   {
+    "word": "his",
+    "start": 4.0,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "dad",
+    "start": 4.327272727272727,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "used",
+    "start": 4.509090909090909,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "to",
+    "start": 4.727272727272727,
+    "end": 4.8
+   },
+   {
+    "word": "play.",
+    "start": 4.945454545454545,
+    "end": 5.672727272727273
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Follow for the next episode. And practise every Wounds to Wings question on the Prep50 app.",
+  "audio": "audio/w2w-ep11/cta.mp3",
+  "duration": 5.745454545454545,
+  "words": [
+   {
+    "word": "Follow",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "for",
+    "start": 0.36363636363636365,
+    "end": 0.5090909090909091
+   },
+   {
+    "word": "the",
+    "start": 0.5454545454545454,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "next",
+    "start": 0.6545454545454544,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "episode.",
+    "start": 0.9454545454545454,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "And",
+    "start": 1.9636363636363636,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "practise",
+    "start": 2.109090909090909,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "every",
+    "start": 2.6909090909090905,
+    "end": 2.9818181818181815
+   },
+   {
+    "word": "Wounds",
+    "start": 3.0545454545454542,
+    "end": 3.3454545454545452
+   },
+   {
+    "word": "to",
+    "start": 3.381818181818182,
+    "end": 3.4181818181818175
+   },
+   {
+    "word": "Wings",
+    "start": 3.4909090909090903,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "question",
+    "start": 3.7818181818181817,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "on",
+    "start": 4.29090909090909,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "the",
+    "start": 4.436363636363636,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "Prep50",
+    "start": 4.581818181818181,
+    "end": 5.163636363636363
+   },
+   {
+    "word": "app.",
+    "start": 5.236363636363635,
+    "end": 5.745454545454545
+   }
+  ]
+ }
+]

@@ -1,0 +1,69 @@
+{
+ "key": [
+  "It all started as a nice trip. But soon, it went sour.",
+  "b8XX4QShLFkd3yZQlz8T"
+ ],
+ "duration": 5.12,
+ "words": [
+  {
+   "word": "It",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": "all",
+   "start": 0.24,
+   "end": 0.48
+  },
+  {
+   "word": "started",
+   "start": 0.56,
+   "end": 0.96
+  },
+  {
+   "word": "as",
+   "start": 1.04,
+   "end": 1.12
+  },
+  {
+   "word": "a",
+   "start": 1.28,
+   "end": 1.32
+  },
+  {
+   "word": "nice",
+   "start": 1.36,
+   "end": 1.68
+  },
+  {
+   "word": "trip.",
+   "start": 1.76,
+   "end": 2.6
+  },
+  {
+   "word": "But",
+   "start": 2.64,
+   "end": 2.8
+  },
+  {
+   "word": "soon,",
+   "start": 2.88,
+   "end": 3.573
+  },
+  {
+   "word": "it",
+   "start": 3.627,
+   "end": 3.68
+  },
+  {
+   "word": "went",
+   "start": 3.76,
+   "end": 4.0
+  },
+  {
+   "word": "sour.",
+   "start": 4.08,
+   "end": 5.12
+  }
+ ]
+}

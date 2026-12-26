@@ -1,0 +1,1533 @@
+{
+ "note": "Series episodes in book order. Quiz questions come from content/prep50_w2w_questions.csv (questionId). Images: scripts/illustrate.py episodes.",
+ "episodes": [
+  {
+   "id": "w2w-ep01",
+   "episode": 1,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "He's Choking, Please!",
+   "music": "drama-tension",
+   "open": "Wounds to Wings, episode one. JAMB's new novel, scene by scene. He's choking, please!",
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Opening line: 'He's choking, please!'",
+     "style": "quote",
+     "text": "The novel opens with a scream. 'He's choking, please!' Uncle Deji shouts it at the Accident and Emergency Unit of a hospital.",
+     "sfx": [
+      "heartbeat"
+     ],
+     "image": {
+      "cast": [
+       "uncle-deji"
+      ],
+      "prompt": "Night-lit entrance of a Nigerian hospital's Accident and Emergency Unit. Uncle Deji bursts through the doors shouting for help, arm outstretched, desperate. Nurses in white turn toward him. Motion, urgency, red emergency sign glow (no readable text)."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Narrator: Ade (first person)",
+     "style": "card",
+     "text": "Our narrator is Ade. He says each time he remembers those words, he feels the same terror and pain. It reminds him how fragile life is.",
+     "image": {
+      "cast": [
+       "ade"
+      ],
+      "prompt": "Close-up of Ade sitting alone on a hospital corridor bench, eyes glassy, hands clasped tightly, haunted expression, cool hospital light with warm rim light."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Monday morning · trip to the zoo",
+     "style": "card",
+     "text": "So how did they get there? It was a Monday morning. Ade, his dad and Uncle Deji were on a trip to the zoo.",
+     "image": {
+      "cast": [
+       "dad",
+       "uncle-deji",
+       "ade"
+      ],
+      "prompt": "Bright sunny Monday morning on a Lagos road. Through the windscreen view of a family car: Ade's father smiling and driving, Uncle Deji relaxed in the front passenger seat, Ade excited in the back seat. Palm trees, yellow buses in the distance, cheerful mood. Left-hand-drive car as in Nigeria: the steering wheel and the driver are on the LEFT side of the car."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'...it turned out making me fatherless.'",
+     "style": "stamp",
+     "text": "The trip was supposed to celebrate Ade. Instead, in his own words, it turned out making him fatherless.",
+     "image": {
+      "cast": [
+       "ade"
+      ],
+      "prompt": "Ade standing alone in a hospital corridor at the end of a long hallway, small figure, a single light above him, the double doors of the emergency ward closed ahead. Melancholy, cinematic, quiet."
+     }
+    }
+   ],
+   "questionId": "W2W-01-01",
+   "spokenQuestion": "The trip to the zoo happened on a... Saturday morning, Monday morning, Sunday afternoon, or Friday evening?",
+   "next": {
+    "title": "8 A's and a Zoo Trip",
+    "text": "Next episode: why were they going to the zoo? Eight A's."
+   }
+  },
+  {
+   "id": "w2w-ep02",
+   "episode": 2,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "8 A's and a Zoo Trip",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode two. Eight A's and a zoo trip.",
+   "previously": {
+    "text": "Previously: the book opens at a hospital, with Uncle Deji screaming, 'He's choking, please!'",
+    "image": "w2w-ep01/b1"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "WAEC: 8 A's + 1 B (9 subjects)",
+     "style": "big",
+     "text": "Before the hospital, there was good news. Ade passed his WAEC with eight A's out of nine subjects. The last one was a B.",
+     "sfx": [
+      "reveal-shimmer"
+     ],
+     "image": {
+      "cast": [
+       "ade"
+      ],
+      "prompt": "Ade at home in a modest Nigerian living room, joyfully holding up a printed exam result sheet (no readable text), huge proud smile, warm afternoon light through louvre windows."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Dad's gift: a trip to the zoo",
+     "style": "card",
+     "text": "Just as he promised his dad. So his father gave him a gift for making him proud: a trip to the zoo.",
+     "image": {
+      "cast": [
+       "dad",
+       "ade"
+      ],
+      "prompt": "Ade's father hugging Ade proudly in the living room, hand on his shoulder, both beaming. Tender father and son moment, warm golden light."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'The road... serenaded with the drone of the engine' = Personification",
+     "style": "quote",
+     "text": "That Monday, Dad was driving, Uncle Deji sat beside him, and the road stretched before them, serenaded with the drone of the engine. JAMB loves that line. It's personification.",
+     "image": {
+      "prompt": "Wide cinematic view from behind of a dark green family saloon car driving along an open Nigerian highway in the morning, long road stretching to the horizon, golden sunlight, green bush on both sides, peaceful and hopeful. Inside the car only three men are visible from behind: Ade's father driving on the left, Uncle Deji in the front passenger seat, Ade in the back seat. No women in the car.",
+      "cast": [
+       "dad",
+       "uncle-deji",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "A nice trip... soon went sour",
+     "style": "stamp",
+     "text": "It all started as a nice trip. But soon, it went sour.",
+     "sfx": [
+      "riser"
+     ],
+     "image": {
+      "cast": [
+       "dad"
+      ],
+      "prompt": "Inside the car from the passenger side: Ade's father at the wheel, his smile freezing, eyes beginning to widen as something feels wrong. Light turning harsher, ominous mood. Left-hand-drive car as in Nigeria: the steering wheel and the driver are on the LEFT side of the car."
+     }
+    }
+   ],
+   "questionId": "W2W-01-02",
+   "spokenQuestion": "The trip to the zoo was meant to celebrate Ade's achievement in... primary school exams, JAMB exams, WAEC exams, or university admission?",
+   "next": {
+    "title": "Seizure at the Wheel",
+    "text": "Next episode: what happened at the wheel."
+   }
+  },
+  {
+   "id": "w2w-ep03",
+   "episode": 3,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "Seizure at the Wheel",
+   "music": "drama-tension",
+   "open": "Wounds to Wings, episode three. Seizure at the wheel.",
+   "previously": {
+    "text": "Previously: Ade got eight A's in WAEC, and Dad was driving them to the zoo to celebrate.",
+    "image": "w2w-ep02/b3"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'...as if he was trying to scream' = Simile",
+     "style": "quote",
+     "text": "Then, without warning, Dad had a seizure. His eyes widened, his face stretched taut, as if he was trying to scream but unable to.",
+     "sfx": [
+      "heartbeat"
+     ],
+     "image": {
+      "cast": [
+       "dad"
+      ],
+      "prompt": "Close-up of Ade's father gripping the steering wheel, having a sudden seizure: eyes wide, lips parted in a gasp, face tense. Dramatic but not graphic. Harsh midday light through the windscreen. Left-hand-drive car as in Nigeria: the steering wheel and the driver are on the LEFT side of the car."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Hands fumble · tyres screech",
+     "style": "card",
+     "text": "His hands began to fumble at the steering, and the tyres screeched in protest.",
+     "sfx": [
+      "tyre-screech"
+     ],
+     "image": {
+      "prompt": "Low dramatic angle of a family saloon car swerving on a Lagos road, tyres screeching, dust and motion blur, other cars braking around it. No people visible clearly."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Uncle Deji: grabbed the wheel, parked, switched seats",
+     "style": "card",
+     "text": "Uncle Deji, sitting beside him, noticed early. He grabbed the steering wheel, parked the car, and switched seats with Ade's father.",
+     "image": {
+      "cast": [
+       "uncle-deji",
+       "dad",
+       "ade"
+      ],
+      "prompt": "Inside the car: Uncle Deji in the passenger seat urgently grabbing the steering wheel with both hands while Ade's father slumps in the driver's seat mid-seizure. Ade in the back seat leans forward in shock. Tense, not graphic. Left-hand-drive car as in Nigeria: the steering wheel and the driver are on the LEFT side of the car."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "Destination: the nearest hospital",
+     "style": "big",
+     "text": "Then he drove with forced focus, at an insane speed, to the nearest hospital, as the seizure gradually stopped.",
+     "image": {
+      "cast": [
+       "uncle-deji"
+      ],
+      "prompt": "Uncle Deji now in the driver's seat, jaw clenched, driving fast through Lagos traffic, hands tight on the wheel, motion blur of the city outside, a hospital building visible ahead. Left-hand-drive car as in Nigeria: the steering wheel and the driver are on the LEFT side of the car."
+     }
+    }
+   ],
+   "questionId": "W2W-01-04",
+   "spokenQuestion": "The person who grabbed the steering wheel and parked the car was... a doctor, Uncle Deji, Ade, or a nurse?",
+   "next": {
+    "title": "Daddy, You Are Not Dying!",
+    "text": "Next episode: Daddy, you are not dying!"
+   }
+  },
+  {
+   "id": "w2w-ep04",
+   "episode": 4,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "Daddy, You Are Not Dying!",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode four. Daddy, you are not dying!",
+   "previously": {
+    "text": "Previously: Dad had a seizure at the wheel, and Uncle Deji raced him to the nearest hospital.",
+    "image": "w2w-ep03/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Nurses rush out with a stretcher",
+     "style": "card",
+     "text": "At the hospital, the nurses rushed out to help, one of them wheeling a stretcher.",
+     "sfx": [
+      "whoosh-soft"
+     ],
+     "image": {
+      "cast": [
+       "dad",
+       "uncle-deji"
+      ],
+      "prompt": "Outside a Nigerian hospital emergency entrance: nurses in white uniforms rushing a stretcher toward a parked car, Uncle Deji helping lift Ade's father onto it. Urgent, daytime."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "'Daddy, you are not dying!'",
+     "style": "quote",
+     "text": "Ade shouted, 'Daddy, you are not dying!' His father stared at him. He wanted to say something, but he could not utter a word. Tears rolled down his eyes.",
+     "image": {
+      "cast": [
+       "ade",
+       "dad"
+      ],
+      "prompt": "Ade leaning over his father on a hospital stretcher in a corridor, shouting with tears held back. His father looks up at him, unable to speak, a tear on his cheek. Emotional, cinematic."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'Why can't I share my breath with him?' = Rhetorical question",
+     "style": "quote",
+     "text": "Waiting outside, Ade thought: Is he dying? If yes, why can't I share my breath with him? That's a rhetorical question, and JAMB has asked it.",
+     "image": {
+      "cast": [
+       "ade"
+      ],
+      "prompt": "Ade standing outside closed ward doors, forehead pressed against the small window, hand flat on the door, desperate and helpless."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "Upthrust + CPR, by nurses",
+     "style": "card",
+     "text": "One nurse gave him a quick upthrust, her palm above his navel. Another nurse performed CPR. But her face said it was as good as helpless.",
+     "sfx": [
+      "heart-monitor"
+     ],
+     "image": {
+      "prompt": "Seen through a ward door window from the corridor: blurred figures of two nurses working over a patient on a hospital bed, one doing chest compressions, a heart monitor glowing. Soft focus, emotional, not graphic."
+     }
+    }
+   ],
+   "questionId": "W2W-01-07",
+   "spokenQuestion": "At the hospital, the person who performed cardiopulmonary resuscitation was... Uncle Deji, a doctor, a nurse, or Ade?",
+   "next": {
+    "title": "Success Without Greed",
+    "text": "Next episode: before all this, Ade and Jerry argue about money and success."
+   }
+  },
+  {
+   "id": "w2w-ep05",
+   "episode": 5,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "Success Without Greed",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode five. Success without greed.",
+   "previously": {
+    "text": "Previously: Ade's father was rushed into the hospital, and the nurses fought to save him.",
+    "image": "w2w-ep04/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Flashback · Jerry: money is the biggest achievement",
+     "style": "card",
+     "text": "Now the story goes back in time. At home, Ade's friend Jerry says money is the biggest achievement. Imagine your name written on 'the surface on which eraser does not work'.",
+     "sfx": [
+      "rm-whoosh"
+     ],
+     "image": {
+      "cast": [
+       "jerry",
+       "ade"
+      ],
+      "prompt": "Flashback, warm nostalgic tone. A modest Nigerian living room in the evening: Jerry sprawled confidently in an armchair, gesturing grandly as he talks about fame and money, while Ade sits opposite, listening with a sceptical half-smile."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Ade: wealth is a by-product of impact",
+     "style": "card",
+     "text": "Ade disagrees. The history makers, he says, saw wealth as a by-product. They were driven by the zeal to make an impact, and the joy of using their skills.",
+     "image": {
+      "cast": [
+       "ade"
+      ],
+      "prompt": "Ade leaning forward in the living room, speaking with passion and conviction, one hand raised as he makes his point, warm lamp light on his face."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "The athlete who chased the food lost the medal",
+     "style": "card",
+     "text": "His example: two athletes. One eats to gain the strength to run. The other focuses on the food itself, eats too much, and misses the greater food ahead: the medal.",
+     "image": {
+      "prompt": "Storybook illustration of an imagined scene on a sunny stadium track: one lean Nigerian athlete crossing the finish line and receiving a gold medal, while in the foreground another athlete sits at a table piled high with food, too full to run. Playful, symbolic."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'Avariciously' = greedily",
+     "style": "big",
+     "text": "Jerry gives in: 'You have a point sha.' But Ade goes further. History won't forgive the one who avariciously, that means greedily, neglected his potential.",
+     "image": {
+      "cast": [
+       "jerry"
+      ],
+      "prompt": "Jerry shifting uneasily in his armchair, brows furrowed, jaw tense, averting his gaze, as if the conversation has touched a nerve. Moody living room light."
+     }
+    }
+   ],
+   "questionId": "W2W-01-09",
+   "spokenQuestion": "In the context of the novel, 'avariciously' means... carelessly, happily, kindly, or greedily?",
+   "next": {
+    "title": "Jerry's Stage Fright",
+    "text": "Next episode: why Jerry is scared."
+   }
+  },
+  {
+   "id": "w2w-ep06",
+   "episode": 6,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "Jerry's Stage Fright",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode six. Jerry's stage fright.",
+   "previously": {
+    "text": "Previously: Ade told Jerry that true success comes from passion and impact, not greed.",
+    "image": "w2w-ep05/b2"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Why Jerry came: the talent hunt",
+     "style": "card",
+     "text": "Then Jerry changes the topic. He actually came about the competition: the talent hunt. He smiles, but Ade can tell it's forced.",
+     "image": {
+      "cast": [
+       "jerry"
+      ],
+      "prompt": "Jerry in the living room giving a forced, nervous smile, fidgeting with his hands, worry in his eyes."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Someone paid for his form · someone bought his outfit",
+     "style": "card",
+     "text": "'I feel scared,' he says. People already believe he'll emerge the best. Someone paid for his form, and another person got him an outfit.",
+     "sfx": [
+      "heartbeat"
+     ],
+     "image": {
+      "cast": [
+       "jerry"
+      ],
+      "prompt": "Jerry sitting on the edge of a sofa, running his fingers through his hair, overwhelmed, a stage outfit on a hanger and a printed competition entry form beside him (no readable text)."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'Use the pressure... it's a privilege.'",
+     "style": "quote",
+     "text": "Ade's reply? 'Use the pressure, Jerry. Put it to work, because it's a privilege.' Focus on what you control: giving your very best.",
+     "image": {
+      "cast": [
+       "ade",
+       "jerry"
+      ],
+      "prompt": "Ade with a reassuring hand on Jerry's shoulder, smiling and encouraging him; Jerry looking up, starting to believe. Warm, uplifting light."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "Dad heard them: the door was partially closed",
+     "style": "card",
+     "text": "Just then, Dad walks in from work. The door was only partially closed, so their voices echoed through. He heard everything.",
+     "sfx": [
+      "door-slam"
+     ],
+     "image": {
+      "cast": [
+       "dad",
+       "ade"
+      ],
+      "outfits": {
+       "dad": "a crisp white long-sleeve work shirt, slightly rumpled, and dark trousers"
+      },
+      "prompt": "Ade's father, tired after work, stepping through a partially open living room door holding a briefcase; Ade getting up to receive the briefcase from him. Evening light, warm family moment."
+     }
+    }
+   ],
+   "questionId": "W2W-01-12",
+   "spokenQuestion": "Jerry felt scared about the competition because... people believed he would win, he lacked talent, he had no costume, or his parents disapproved?",
+   "next": {
+    "title": "Question Time: Episodes 4–6",
+    "label": "QUIZ",
+    "text": "Next: question time! Five questions from episodes four to six. Get ready.",
+    "image": "w2w-ep06/b3"
+   }
+  },
+  {
+   "id": "w2w-ep07",
+   "episode": 7,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "Failure Is Part of the Road",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode seven. Failure is part of the road.",
+   "previously": {
+    "text": "Previously: Jerry was scared of the talent hunt, and Dad walked in, having heard everything.",
+    "image": "w2w-ep06/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Dad's promise: time with Ade every day, and never to remarry",
+     "style": "card",
+     "text": "Dad is tired, but he never misses a chance to talk with Ade. He regrets being too busy for Ade's late mother, so he promised to spend time with Ade every day, and never to remarry.",
+     "image": {
+      "cast": [
+       "dad",
+       "ade"
+      ],
+      "outfits": {
+       "dad": "a crisp white long-sleeve work shirt, slightly rumpled, and dark trousers"
+      },
+      "prompt": "Ade's father sitting down tiredly, loosening the top two buttons of his shirt, smiling gently at Ade beside him. A framed photo of a smiling woman (Ade's late mother) on the wall behind. Tender, bittersweet."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "'Yesterday is gone forever...' — Napoleon Hill",
+     "style": "quote",
+     "text": "Jerry admits the others seem more experienced. Dad quotes Napoleon Hill: 'Yesterday is gone forever. Make the most of today and tomorrow, if you want to make up for lost time.'",
+     "image": {
+      "cast": [
+       "dad",
+       "jerry"
+      ],
+      "outfits": {
+       "dad": "a crisp white long-sleeve work shirt, slightly rumpled, and dark trousers"
+      },
+      "prompt": "Ade's father speaking calmly and wisely to Jerry in the living room, one hand open as he explains; Jerry listening closely."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Failure is ON the road to success · 60/60 beats 65/70",
+     "style": "card",
+     "text": "His big lesson: failure is not the opposite of success. It happens along the road to success. And true success is how much of your potential you use.",
+     "sfx": [
+      "swoosh-up"
+     ],
+     "image": {
+      "prompt": "Symbolic storybook painting: a long road winding up a hill toward a bright sunrise; along the road, a young Nigerian student who has stumbled is getting back up, while ahead the same student walks on with confidence. Hopeful, inspiring."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'...I was a painter and I became Picasso.'",
+     "style": "quote",
+     "text": "How do you use your full potential? Dad quotes Pablo Picasso: 'If you are a soldier, you will become a general... I was a painter, and I became Picasso.'",
+     "image": {
+      "cast": [
+       "jerry",
+       "ade"
+      ],
+      "prompt": "Jerry and Ade on the sofa, inspired and wide-eyed; behind them, like a dream bubble in the warm light, faint painterly images of a soldier, a general and an artist at an easel."
+     }
+    }
+   ],
+   "questionId": "W2W-01-15",
+   "spokenQuestion": "The person who said, 'My mother said to me, if you are a soldier, you will become a general,' was... Pablo Picasso, Napoleon Hill, Warren Buffett, or Norman Cousins?",
+   "next": {
+    "title": "Ten Blocks, Ten Days",
+    "text": "Next episode: Dad's story of the ten blocks."
+   }
+  },
+  {
+   "id": "w2w-ep08",
+   "episode": 8,
+   "chapter": 1,
+   "chapterTitle": "Reality Check",
+   "title": "Ten Blocks, Ten Days",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode eight. Ten blocks, ten days.",
+   "previously": {
+    "text": "Previously: Dad taught that failure happens on the road to success, and that true success means using your full potential.",
+    "image": "w2w-ep07/b3"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Agbara: power · Ara: discipline",
+     "style": "card",
+     "text": "Dad tells a story. Two men must move ten blocks in ten days. Agbara says he's powerful enough to do it in two. Ara says he's disciplined enough to move one block a day.",
+     "image": {
+      "prompt": "Storybook scene in a sunny Nigerian building site: a neat stack of ten cement blocks. Agbara, a very muscular broad-shouldered young Nigerian man in a sleeveless red vest flexes his arms proudly; beside him Ara, a slim calm young Nigerian man in a plain grey T-shirt stands calmly with arms folded. A dirt path leads far into the distance."
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Day 9: Agbara lifts five blocks at once",
+     "style": "card",
+     "text": "Every day, Ara carries one block. Agbara goes to the gym instead. On the ninth day, he finally starts, carrying five blocks at once.",
+     "image": {
+      "prompt": "Split storybook scene: on the left Ara, a slim calm young Nigerian man in a plain grey T-shirt calmly carrying a single cement block along a dirt path at sunrise; on the right Agbara, a very muscular broad-shouldered young Nigerian man in a sleeveless red vest straining as he lifts a tall stack of five cement blocks, sweat on his brow."
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Halfway... his strength fails",
+     "style": "stamp",
+     "text": "On day ten, Ara delivers his tenth block. Agbara, panting and sweating, grabs his last five. Halfway there, his strength fails him.",
+     "sfx": [
+      "impact-hit"
+     ],
+     "image": {
+      "prompt": "Agbara, a very muscular broad-shouldered young Nigerian man in a sleeveless red vest collapsed and exhausted halfway along a dusty path, five cement blocks dropped around him, panting under a hot sun. In the distance, Ara, a slim calm young Nigerian man in a plain grey T-shirt has finished and stands by a complete stack of blocks."
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'Hard work does not mean self-sabotage.'",
+     "style": "quote",
+     "text": "The consultant pays Ara and leaves. Then a contractor offers double pay to move two blocks. Agbara is too tired, so Ara gets that job too. Hard work, Dad says, does not mean self-sabotage.",
+     "sfx": [
+      "cash"
+     ],
+     "image": {
+      "prompt": "A smiling contractor in a hard hat handing a stack of naira notes to Ara, a slim calm young Nigerian man in a plain grey T-shirt, while Agbara, a very muscular broad-shouldered young Nigerian man in a sleeveless red vest sits slumped and exhausted on the ground nearby. Warm late-afternoon light, a clear moral."
+     }
+    }
+   ],
+   "questionId": "W2W-01-16",
+   "spokenQuestion": "In the story told by Ade's father, the person who completed the task of moving the blocks was... Agbara, Ara, the contractor, or the consultant?",
+   "next": {
+    "title": "Chapter 1 in 60 Seconds",
+    "label": "RECAP",
+    "text": "Next: all of chapter one, in sixty seconds."
+   }
+  },
+  {
+   "id": "w2w-ep09",
+   "episode": 9,
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "title": "The Doctors Could Not Save Him",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode nine. The Doctors Could Not Save Him.",
+   "previously": {
+    "text": "Previously: at the hospital, the nurses fought to save Ade's father, while Ade begged him not to die.",
+    "image": "w2w-ep04/b2"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Chapter 2: Fragility",
+     "style": "card",
+     "text": "Chapter two. Ade waits in the hospital reception. Then Uncle Deji walks in, slowly, trying hard to hold himself together.",
+     "image": {
+      "prompt": "A Nigerian hospital reception waiting room with plastic chairs and other worried relatives. Uncle Deji walks in slowly with a heavy, grieving face towards Ade, who sits on a bench and looks up anxiously.",
+      "cast": [
+       "uncle-deji",
+       "ade"
+      ]
+     },
+     "sfx": [
+      "heartbeat"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "'The doctors tried. They could not save him.'",
+     "style": "quote",
+     "text": "He puts a hand on Ade's shoulder. Eyes clouded, voice trembling, he whispers: The doctors tried. They could not save him.",
+     "image": {
+      "prompt": "Close emotional moment in a hospital reception: Uncle Deji, eyes wet, rests one hand on Ade's shoulder and whispers to him. Ade, seated, looks up in shock. Soft, sombre light.",
+      "cast": [
+       "uncle-deji",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'Hit me like a wave' = Simile",
+     "style": "stamp",
+     "text": "Ade freezes. The statement hit me like a wave, he says. A comparison using like. That's a simile, and exam setters love it.",
+     "image": {
+      "prompt": "Ade sits frozen and wide-eyed on a hospital bench while a huge symbolic wave of deep blue water rises and crashes behind him, filling the background. Dramatic but tasteful storybook art.",
+      "cast": [
+       "ade"
+      ]
+     },
+     "sfx": [
+      "impact-hit"
+     ]
+    },
+    {
+     "id": "b4",
+     "card": "Strangers in the reception console them",
+     "style": "card",
+     "text": "Uncle Deji hugs him tight, and his tears fall on Ade's shoulder. Other relatives in the reception come to console them. People care, Ade learns, even with problems of their own.",
+     "image": {
+      "prompt": "In a hospital reception, Uncle Deji and Ade hug tightly in tears while two or three kind Nigerian strangers, other patients' relatives, gather around to comfort them, one with a hand on Uncle Deji's back.",
+      "cast": [
+       "uncle-deji",
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "W2W-02-01",
+   "spokenQuestion": "Who walked into the reception and told Ade his father had died? A doctor, Uncle Deji, a visitor, or a nurse?",
+   "next": {
+    "title": "Question Time: Episodes 7–9",
+    "label": "QUIZ",
+    "text": "Next: question time! Five questions from episodes 7 to 9. Get ready.",
+    "image": "w2w-ep09/b2"
+   }
+  },
+  {
+   "id": "w2w-ep10",
+   "episode": 10,
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "title": "Don't Call Her Yet",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode ten. Don't Call Her Yet.",
+   "previously": {
+    "text": "Previously: Uncle Deji whispered the news in the reception. The doctors could not save Ade's father.",
+    "image": "w2w-ep09/b2"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Uncle Deji just lost his only brother",
+     "style": "card",
+     "text": "Ade hugs his uncle back. Uncle Deji needs comfort too. He has just lost his only brother.",
+     "image": {
+      "prompt": "Ade and Uncle Deji in a long, tearful embrace in a hospital reception, Ade's arms holding his uncle up. Quiet, emotional.",
+      "cast": [
+       "ade",
+       "uncle-deji"
+      ]
+     },
+     "sfx": [
+      "sad-piano"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "'Let me call my wife.'",
+     "style": "quote",
+     "text": "With shaking hands, Uncle Deji reaches for his phone. Let me call my wife, he says.",
+     "image": {
+      "prompt": "Close-up of Uncle Deji's trembling hands holding a mobile phone, his thumb near the dial button; his tearful face slightly blurred behind it.",
+      "cast": [
+       "uncle-deji"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'If you do, then everything becomes true.'",
+     "style": "quote",
+     "text": "Ade rushes to stop him before he can dial. No, sir. If you do, then everything becomes true. And he weeps.",
+     "image": {
+      "prompt": "Ade, crying, grabs Uncle Deji's wrist to stop him dialling a phone. Uncle Deji looks at him, startled and heartbroken. Hospital reception background.",
+      "cast": [
+       "ade",
+       "uncle-deji"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'My legs refused to budge' = Personification",
+     "style": "stamp",
+     "text": "Then a covered body is wheeled down the corridor to the morgue. Ade knows that shape. He can't scream. His legs refused to budge. Legs can't refuse. That's personification.",
+     "image": {
+      "prompt": "A long hospital corridor: two orderlies wheel a trolley with a body fully covered by a white sheet away towards a door marked MORTUARY. In the foreground, Ade stands frozen, seen from behind. Cold, quiet light.",
+      "cast": [
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "WTW-CH02-Q02",
+   "spokenQuestion": "If you do, then everything becomes true. Who said this? Uncle Deji, Uncle Deji's wife, Ade, or a visitor in the reception?",
+   "next": {
+    "title": "Three Left, Only Two Returned",
+    "text": "Next episode: the guilt Ade carried home."
+   }
+  },
+  {
+   "id": "w2w-ep11",
+   "episode": 11,
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "title": "Three Left, Only Two Returned",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode eleven. Three Left, Only Two Returned.",
+   "previously": {
+    "text": "Previously: Ade stopped Uncle Deji calling his wife, then watched his father's body wheeled to the morgue.",
+    "image": "w2w-ep10/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'What if I had not... stressed him for an excursion?'",
+     "style": "quote",
+     "text": "A thousand what-ifs fill Ade's head. The loudest: what if I had not stressed him for an excursion? He blames himself for the zoo trip.",
+     "image": {
+      "prompt": "Ade sits alone on a hospital corridor bench, head in his hands. Faded ghostly memory images float around him: the family car on a road and a zoo signboard with animals.",
+      "cast": [
+       "ade"
+      ]
+     },
+     "sfx": [
+      "heartbeat"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "Inevitability = it cannot be avoided",
+     "style": "card",
+     "text": "He hates the grief. He hates that he couldn't save him. In the end he accepts the inevitability of death. Inevitable means it cannot be avoided.",
+     "image": {
+      "prompt": "Ade stands at a hospital window at dusk, tears on his cheeks, looking out at an orange sunset over a Nigerian city. Quiet acceptance.",
+      "cast": [
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Three men left home. Only two returned.",
+     "style": "stamp",
+     "text": "Hours later, Ade and his uncle drive home. Three men left home, Ade notes. Only two returned.",
+     "image": {
+      "prompt": "Inside a car at dusk: Uncle Deji driving, Ade in the front passenger seat staring blankly ahead, the back seat empty. Streetlights glow outside. (Nigeria is left-hand drive: steering wheel on the LEFT side of the car.)",
+      "cast": [
+       "ade",
+       "uncle-deji"
+      ]
+     },
+     "sfx": [
+      "whoosh-soft"
+     ]
+    },
+    {
+     "id": "b4",
+     "card": "Burial: the next day",
+     "style": "card",
+     "text": "His father's body stays in the mortuary, to be buried the next day. By evening, the house is full of visitors, most of them strangers to Ade.",
+     "image": {
+      "prompt": "Evening in a modest Nigerian living and dining room crowded with mourning visitors in dark clothes, some seated round the dining table talking quietly. Ade sits among them, looking lost.",
+      "cast": [
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "W2W-02-07",
+   "spokenQuestion": "After leaving the hospital, Ade noted that three men left home, but only... a woman returned, two returned, none returned, or one returned?",
+   "next": {
+    "title": "The Doctor and Patient Game",
+    "text": "Next episode: a happy memory. The game Ade and his dad used to play."
+   }
+  },
+  {
+   "id": "w2w-ep12",
+   "episode": 12,
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "title": "The Doctor and Patient Game",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode twelve. The Doctor and Patient Game.",
+   "previously": {
+    "text": "Previously: three men left home, but only two returned. Now the house is full of visitors.",
+    "image": "w2w-ep11/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'Doctor, please come.'",
+     "style": "quote",
+     "text": "Looking at the visitors round the dining table, Ade remembers a Saturday morning. After breakfast, Dad calls him back: Doctor, please come.",
+     "image": {
+      "prompt": "Warm golden flashback: a bright Saturday morning in a Nigerian dining room. Dad sits at the breakfast table wiping his mouth with a serviette, smiling and beckoning to Ade, who is walking away.",
+      "cast": [
+       "dad",
+       "ade"
+      ]
+     },
+     "sfx": [
+      "reveal-shimmer"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "Dad's nickname for Ade: 'Doctor'",
+     "style": "card",
+     "text": "Dad called him Doctor most of the time, especially when he wanted his attention. Ade plays along: My patient, here I am.",
+     "image": {
+      "prompt": "Warm flashback: Ade turns back with a playful grin and stands up straight like a doctor on duty; Dad laughs at the dining table.",
+      "cast": [
+       "ade",
+       "dad"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'Mr Mike' gets a pretend prescription",
+     "style": "card",
+     "text": "Dad says his eyes are itchy. Ade calls him Mr Mike and scribbles a made-up address for one of our branches. They both laugh.",
+     "image": {
+      "prompt": "Warm flashback at a dining table: Dad touches one eye and lifts his eyelid; Ade, pretending to be a doctor, scribbles on a small piece of paper. Both are laughing.",
+      "cast": [
+       "dad",
+       "ade"
+      ]
+     },
+     "sfx": [
+      "paper-rustle"
+     ]
+    },
+    {
+     "id": "b4",
+     "card": "'My doctor, please, where is your license?'",
+     "style": "quote",
+     "text": "Then Dad says it: doctors don't get the title first. They earn it after years of learning. And, smiling: My doctor, please, where is your license?",
+     "image": {
+      "prompt": "Warm flashback: Dad points playfully at Ade with a big smile, as if asking a question; Ade laughs out loud. Breakfast plates on the table, morning sunlight.",
+      "cast": [
+       "dad",
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "WTW-CH02-Q06",
+   "spokenQuestion": "What did Ade's father often call him, especially when he wanted his attention? Professor, Champion, Doctor, or Engineer?",
+   "next": {
+    "title": "Question Time: Episodes 10–12",
+    "label": "QUIZ",
+    "text": "Next: question time! Five questions from episodes 10 to 12. Get ready.",
+    "image": "w2w-ep12/b4"
+   }
+  },
+  {
+   "id": "w2w-ep13",
+   "episode": 13,
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "title": "The Drummer Who Couldn't See",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode thirteen. The Drummer Who Couldn't See.",
+   "previously": {
+    "text": "Previously: the doctor and patient game. Dad always called Ade, Doctor.",
+    "image": "w2w-ep12/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "The dream: ophthalmologist (eye doctor)",
+     "style": "card",
+     "text": "Ade's dream is to become an ophthalmologist, an eye doctor. He loves optics and light, and he spots tiny missing details, even in a masterpiece.",
+     "image": {
+      "prompt": "Ade at a study desk, fascinated, holding a glass prism that splits sunlight into a rainbow across an open textbook showing a diagram of the human eye.",
+      "cast": [
+       "ade"
+      ]
+     },
+     "sfx": [
+      "reveal-shimmer"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "Talent hunt at Dad's company · Dad = secretary",
+     "style": "card",
+     "text": "It began at a talent hunt hosted by the company where Dad worked as a secretary. One drummer captivated Ade: unique style, perfect composure.",
+     "image": {
+      "prompt": "A lively Nigerian company talent-hunt event on a stage: a smartly dressed drummer in dark goggles plays talking drums with flair. In the audience, Ade and Dad watch, amazed and clapping.",
+      "cast": [
+       "ade",
+       "dad"
+      ]
+     },
+     "sfx": [
+      "drum-roll"
+     ]
+    },
+    {
+     "id": "b3",
+     "card": "'Best dancers know when to leave the stage.'",
+     "style": "quote",
+     "text": "His assistant says: He knows not just how to beat the drum, but when exactly to stop. Ade answers: Best dancers know when to leave the stage.",
+     "image": {
+      "prompt": "After the show, backstage: Ade warmly hugs the drummer, a smartly dressed man in dark goggles, while the drummer's assistant smiles beside them. Dad watches, pleased.",
+      "cast": [
+       "ade",
+       "dad"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'He can't see that.' · 'He is blind.'",
+     "style": "stamp",
+     "text": "Ade stretches out his hand. The assistant shakes his head: He can't see that. Dad whispers: He is blind. An eye illness, not diagnosed early. That's how the dream began.",
+     "image": {
+      "prompt": "Ade holds out his hand for a handshake, looking confused. The drummer, in dark goggles, faces slightly away; his assistant gently lifts the drummer's hand towards Ade's. Dad leans to whisper in Ade's ear.",
+      "cast": [
+       "ade",
+       "dad"
+      ]
+     },
+     "sfx": [
+      "impact-hit"
+     ]
+    }
+   ],
+   "questionId": "W2W-02-09",
+   "spokenQuestion": "Ade's passion for becoming an ophthalmologist was stirred up by an event featuring a... school competition, blind drummer, dancing group, or famous doctor?",
+   "next": {
+    "title": "Dad's Promise and the Autopsy",
+    "text": "Next episode: Dad's biggest promise, and what really killed him."
+   }
+  },
+  {
+   "id": "w2w-ep14",
+   "episode": 14,
+   "chapter": 2,
+   "chapterTitle": "Fragility",
+   "title": "Dad's Promise and the Autopsy",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode fourteen. Dad's Promise and the Autopsy.",
+   "previously": {
+    "text": "Previously: a blind drummer at Dad's company talent hunt sparked Ade's dream of becoming an eye doctor.",
+    "image": "w2w-ep13/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'I will sell my car and trek for you.'",
+     "style": "quote",
+     "text": "Dad was not poor, but not rich. They rented a house and owned a car. He'd say: I will sell my car and trek for you, so you can drive safely to your dreams.",
+     "image": {
+      "prompt": "Dad rests a hand on Ade's shoulder as they stand beside their modest family car outside a simple rented Nigerian house, Dad speaking earnestly, Ade listening.",
+      "cast": [
+       "dad",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Decision: Ade will live with Uncle Deji's family",
+     "style": "card",
+     "text": "That night, Dad's friends meet with Uncle Deji. Ade will live with his uncle's family. Uncle Deji was Dad's only sibling, and Ade's mother was an orphan.",
+     "image": {
+      "prompt": "Evening in a Nigerian living room: Uncle Deji and three older Nigerian men in traditional attire sit in a serious, quiet discussion. Ade listens from the doorway.",
+      "cast": [
+       "uncle-deji",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "David ≈ 15 · Simi: 11, just finished JSS2",
+     "style": "card",
+     "text": "Uncle Deji has two children. David, about fifteen, two years younger than Ade. And Simi, eleven, very nice, who just finished JSS2.",
+     "image": {
+      "prompt": "Two framed photographs on a living-room wall: one of a lanky, unsmiling 15-year-old Nigerian boy in a T-shirt (David), and one of Simi smiling warmly in a school uniform.",
+      "cast": [
+       "simi"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "Autopsy: asphyxia · airway obstruction",
+     "style": "stamp",
+     "text": "Then the autopsy: asphyxia, due to laryngospasm-induced airway obstruction. His airway closed, and no medical help came within thirty minutes.",
+     "image": {
+      "prompt": "A sombre still life: a medical autopsy report on a clipboard on a desk beside a simple anatomical diagram of the throat and airway, under a desk lamp. No people."
+     },
+     "sfx": [
+      "paper-rustle"
+     ]
+    }
+   ],
+   "questionId": "W2W-02-14",
+   "spokenQuestion": "The autopsy revealed that Ade's father died from... brain haemorrhage, a heart attack, airway obstruction, or car accident injuries?",
+   "next": {
+    "title": "Chapter 2 in 60 Seconds",
+    "label": "RECAP",
+    "text": "Next: all of chapter two, in sixty seconds."
+   }
+  },
+  {
+   "id": "w2w-ep15",
+   "episode": 15,
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "title": "Welcome to Uncle Deji's House",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode fifteen. Welcome to Uncle Deji's House.",
+   "previously": {
+    "text": "Previously: the autopsy showed airway obstruction, and Ade was to live with Uncle Deji's family.",
+    "image": "w2w-ep14/b2"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'Ekabo, baba okomi.'",
+     "style": "quote",
+     "text": "Chapter three. Ade arrives at his uncle's house. Mrs Deji embraces him in fluent Yoruba: Ekabo, baba okomi. Welcome.",
+     "image": {
+      "prompt": "The front of a comfortable Nigerian family house in the morning. Mrs Deji warmly embraces Ade at the door with a bright smile while Uncle Deji stands behind carrying a bag.",
+      "cast": [
+       "mrs-deji",
+       "ade",
+       "uncle-deji"
+      ]
+     },
+     "sfx": [
+      "reveal-shimmer"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "Simi = Ade's cousin sister",
+     "style": "card",
+     "text": "A fair, chubby girl takes his bag with a warm smile. Welcome, bro Ade. That's Simi, his cousin sister.",
+     "image": {
+      "prompt": "Inside a Nigerian home, Simi smiles warmly as she takes Ade's travel bag from him; Ade smiles and waves back.",
+      "cast": [
+       "simi",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "David: just got into university",
+     "style": "card",
+     "text": "And David? Uncle Deji says he has just gotten admission. He's in university now, and might come home anytime soon.",
+     "image": {
+      "prompt": "Uncle Deji walks Ade down a hallway of the house, talking proudly and gesturing; on the wall, a framed photo of a lanky teenage boy (David).",
+      "cast": [
+       "uncle-deji",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "Mrs Deji: lawyer + drinks business = bigger earner",
+     "style": "card",
+     "text": "Uncle Deji runs a small business and travels a lot. Mrs Deji is a lawyer with a drinks business. She earns more, and that makes her boss everyone around.",
+     "image": {
+      "prompt": "Mrs Deji stands confidently in her busy drinks shop stacked with crates of soft drinks, phone in hand, pointing and giving orders to a shop worker.",
+      "cast": [
+       "mrs-deji"
+      ]
+     },
+     "sfx": [
+      "cash"
+     ]
+    }
+   ],
+   "questionId": "W2W-03-01",
+   "spokenQuestion": "Mrs Deji embraced Ade and greeted him in Yoruba. What did she say? Pick from the four options on screen.",
+   "next": {
+    "title": "Question Time: Episodes 13–15",
+    "label": "QUIZ",
+    "text": "Next: question time! Five questions from episodes 13 to 15. Get ready.",
+    "image": "w2w-ep15/b1"
+   }
+  },
+  {
+   "id": "w2w-ep16",
+   "episode": 16,
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "title": "You Paid Only 30 Percent",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode sixteen. You Paid Only thirty Percent.",
+   "previously": {
+    "text": "Previously: Mrs Deji welcomed Ade with Ekabo, Simi took his bag, and we learned Mrs Deji earns more than her husband.",
+    "image": "w2w-ep15/b1"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'Your contribution was just thirty percent.'",
+     "style": "quote",
+     "text": "One day, Mrs Deji explodes at her husband: I am responsible for the welfare of these children. Even in the last school fees, your contribution was just thirty percent.",
+     "image": {
+      "prompt": "A tense argument in a Nigerian living room: Mrs Deji, angry and sweating, points a finger at Uncle Deji, who stands with an embarrassed, defeated face.",
+      "cast": [
+       "mrs-deji",
+       "uncle-deji"
+      ]
+     },
+     "sfx": [
+      "gavel"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "Ade walks in · Uncle Deji is embarrassed",
+     "style": "card",
+     "text": "When Ade steps out of his room, she drops her hand and storms off. Uncle Deji glances at Ade, embarrassed. At least Simi wasn't home to see it.",
+     "image": {
+      "prompt": "In a living room, Mrs Deji walks away fast towards a bedroom door, angry. Uncle Deji casts an embarrassed glance at Ade, who has just stepped out of his room in the hallway.",
+      "cast": [
+       "mrs-deji",
+       "uncle-deji",
+       "ade"
+      ]
+     },
+     "sfx": [
+      "door-slam"
+     ]
+    },
+    {
+     "id": "b3",
+     "card": "Months at home become one year",
+     "style": "card",
+     "text": "Months at home turn into a whole year. Washing plates, cleaning the house. Chores that will never build his dream.",
+     "image": {
+      "prompt": "Ade, looking weary, washes a tall pile of plates at a kitchen sink in a Nigerian home. On the wall, a calendar with pages flying off to show time passing.",
+      "cast": [
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'This will not happen under my roof.'",
+     "style": "quote",
+     "text": "So Ade writes a letter to work as an attendant at a nearby supermarket. Uncle Deji's reply: This will not happen under my roof. He squeezes the letter into his jeans pocket.",
+     "image": {
+      "prompt": "Uncle Deji, firm, squeezes a folded letter into the pocket of his tight blue jeans while Ade watches, disappointed. Living-room setting.",
+      "cast": [
+       "uncle-deji",
+       "ade"
+      ],
+      "outfits": {
+       "uncle-deji": "a cream long-sleeve shirt with sleeves rolled up and tight-fitting blue jeans"
+      }
+     },
+     "sfx": [
+      "paper-rustle"
+     ]
+    }
+   ],
+   "questionId": "W2W-03-05",
+   "spokenQuestion": "Mrs Deji made it clear in an argument that she was responsible for... the family's savings, her husband's business, the welfare of the children, or the house rent?",
+   "next": {
+    "title": "Work or Skill?",
+    "text": "Next episode: Uncle Deji is travelling, and Ade must choose. Work, or learn a skill?"
+   }
+  },
+  {
+   "id": "w2w-ep17",
+   "episode": 17,
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "title": "Work or Skill?",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode seventeen. Work or Skill?.",
+   "previously": {
+    "text": "Previously: Mrs Deji said her husband paid only thirty percent, and Uncle Deji blocked Ade's supermarket job.",
+    "image": "w2w-ep16/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Uncle Deji travels: about nine months",
+     "style": "card",
+     "text": "One Saturday after breakfast, they call Ade to the dining room. Uncle Deji is travelling for a business deal, this time for about nine months.",
+     "image": {
+      "prompt": "A Nigerian dining room on a Saturday morning: Uncle Deji and Mrs Deji sit side by side at the table, Mrs Deji's eyes fixed on Ade, who sits across from them listening.",
+      "cast": [
+       "uncle-deji",
+       "mrs-deji",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "card": "Work and save, or learn a skill?",
+     "style": "card",
+     "text": "They give him a choice: work and save for school, or learn a skill. You can work in my shop, Mrs Deji offers.",
+     "image": {
+      "prompt": "Mrs Deji leans forward at a dining table, offering something with an open hand; Ade, thoughtful, considers the choice. Two paths are suggested in the background: a drinks shop and a computer studio.",
+      "cast": [
+       "mrs-deji",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "'With my skill, I can be independent.'",
+     "style": "quote",
+     "text": "Ade chooses the skill. With my skill, I can be independent. If I just work for money now, I can easily be replaced. Uncle Deji is impressed: That's very smart of you.",
+     "image": {
+      "prompt": "Ade speaks confidently to Uncle Deji in a living room; Uncle Deji, seated, looks up impressed and smiling.",
+      "cast": [
+       "ade",
+       "uncle-deji"
+      ]
+     },
+     "sfx": [
+      "reveal-shimmer"
+     ]
+    },
+    {
+     "id": "b4",
+     "card": "Graphic design · boss: Mr Gideon",
+     "style": "card",
+     "text": "The next week, Uncle Deji travels abroad, and Ade starts graphic design training. His boss, Mr Gideon, never ignores a question, however small.",
+     "image": {
+      "prompt": "A small, busy Nigerian graphic design training studio with desktop computers and colourful posters on the wall. Mr Gideon teaches a group of seven young trainees; Ade raises his hand to ask a question.",
+      "cast": [
+       "mr-gideon",
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "W2W-03-10",
+   "spokenQuestion": "Ade chose to learn a skill because with it he could be... highly paid, independent, famous, or respected?",
+   "next": {
+    "title": "Amaka's Nursing Books",
+    "text": "Next episode: a new friend, and the books that keep Ade's dream alive."
+   }
+  },
+  {
+   "id": "w2w-ep18",
+   "episode": 18,
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "title": "Amaka's Nursing Books",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode eighteen. Amaka's Nursing Books.",
+   "previously": {
+    "text": "Previously: Ade chose to learn a skill, graphic design, under Mr Gideon.",
+    "image": "w2w-ep17/b4"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "Why graphic design? Colours + light",
+     "style": "card",
+     "text": "Ade picked graphic design for his love of colours and the light spectrum, and because everyone around him needs it for their business. But the eye-doctor dream still burns.",
+     "image": {
+      "prompt": "Ade at a desktop computer in a design studio, creating a bright colourful poster with a colour wheel on screen; a faint glowing illustration of a human eye floats above him like a dream.",
+      "cast": [
+       "ade"
+      ]
+     },
+     "sfx": [
+      "reveal-shimmer"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "'My real passion lies in Nursing.'",
+     "style": "quote",
+     "text": "At training he meets Amaka. She loves design, but she's waiting for admission to study Nursing. My real passion lies in Nursing, she says. A profession to serve humanity.",
+     "image": {
+      "prompt": "In a graphic design studio, Amaka chats warmly with Ade beside a computer, holding a thick Nursing textbook to her chest.",
+      "cast": [
+       "amaka",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Free time = reading Nursing books together",
+     "style": "card",
+     "text": "Amaka brings her Nursing textbooks to work. In their free time, Ade reads with her. Anatomy, medical-surgical, all of it.",
+     "image": {
+      "prompt": "Amaka and Ade sit side by side at a studio desk during a break, reading a large open anatomy textbook with diagrams of the human body, both absorbed.",
+      "cast": [
+       "amaka",
+       "ade"
+      ]
+     },
+     "sfx": [
+      "rm-page-turn"
+     ]
+    },
+    {
+     "id": "b4",
+     "card": "A hope that does not waver",
+     "style": "card",
+     "text": "Reading with Amaka brings back the feeling of fulfilment. It reminds him of his dream, and lights a hope that does not waver.",
+     "image": {
+      "prompt": "Ade at a window at golden hour, holding a borrowed medical textbook to his chest, smiling with quiet hope as warm light falls on his face.",
+      "cast": [
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "W2W-03-13",
+   "spokenQuestion": "The acquaintance Ade met at training, who loved graphic design but whose real passion was Nursing, was... Zani, Margret, Amaka, or Simi?",
+   "next": {
+    "title": "Question Time: Episodes 16–18",
+    "label": "QUIZ",
+    "text": "Next: question time! Five questions from episodes sixteen to eighteen. Get ready.",
+    "image": "w2w-ep18/b2"
+   }
+  },
+  {
+   "id": "w2w-ep19",
+   "episode": 19,
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "title": "Water in a Knitted Basket",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode nineteen. Water in a Knitted Basket.",
+   "previously": {
+    "text": "Previously: Ade met Amaka at training, and began reading her Nursing books.",
+    "image": "w2w-ep18/b3"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'You are pouring water into a tightly knitted basket.'",
+     "style": "quote",
+     "text": "Two months in, Ade still has no laptop. He jots notes in class, then practises on Amaka's laptop. Mr Gideon warns him: You are pouring water into a tightly knitted basket.",
+     "image": {
+      "prompt": "In a graphic design studio, Mr Gideon stands beside Ade, who is writing notes in a jotter while the other trainees work on laptops. Mr Gideon gestures, giving a serious warning.",
+      "cast": [
+       "mr-gideon",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b2",
+     "card": "No 'like', no 'as' = Metaphor",
+     "style": "stamp",
+     "text": "That's a metaphor. No like, no as. However tight the basket, the water leaks out sooner or later. Without a laptop, his learning leaks away too.",
+     "image": {
+      "prompt": "Symbolic storybook image: a tightly woven traditional Nigerian basket with water being poured into it and slowly leaking out through the weave onto the floor. Ade watches it, worried.",
+      "cast": [
+       "ade"
+      ]
+     },
+     "sfx": [
+      "impact-hit"
+     ]
+    },
+    {
+     "id": "b3",
+     "card": "Plan: 2 months in the drinks shop = ₦30,000",
+     "style": "card",
+     "text": "Mrs Deji does nothing about it. So Ade pauses training to work two months in her wholesale drinks shop, for thirty thousand naira.",
+     "image": {
+      "prompt": "Ade carries a heavy crate of soft drinks in a busy wholesale drinks warehouse shop stacked with crates; Mrs Deji watches sternly from the counter.",
+      "cast": [
+       "ade",
+       "mrs-deji"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'We don't climb our ladders from the top.'",
+     "style": "quote",
+     "text": "Used laptops cost thirty-five or fifty thousand naira. Mr Gideon says: we don't climb our ladders from the top. But raise your leg a bit, and start from the second step. Ade aims for fifty.",
+     "image": {
+      "prompt": "In a small office, Mr Gideon shows Ade pictures of used laptops on his phone, explaining patiently; Ade leans in, thinking hard.",
+      "cast": [
+       "mr-gideon",
+       "ade"
+      ]
+     }
+    }
+   ],
+   "questionId": "W2W-03-15",
+   "spokenQuestion": "To save for a laptop, Ade agreed to work at Mrs Deji's shop for two months, for a payment of... forty thousand, twenty thousand, fifty thousand, or thirty thousand naira?",
+   "next": {
+    "title": "The Night Hustle",
+    "text": "Next episode: Ade needs twenty thousand naira more. So he hits the street at night."
+   }
+  },
+  {
+   "id": "w2w-ep20",
+   "episode": 20,
+   "chapter": 3,
+   "chapterTitle": "The Tides",
+   "title": "The Night Hustle",
+   "music": "story-emotional",
+   "open": "Wounds to Wings, episode twenty. The Night Hustle.",
+   "previously": {
+    "text": "Previously: no laptop, so Ade left training to work two months in Mrs Deji's drinks shop, for thirty thousand naira.",
+    "image": "w2w-ep19/b3"
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "card": "'If you will not disappoint, then that's fine by me.'",
+     "style": "quote",
+     "text": "The shop closes at seven p.m. Ade asks the manager, Mr Moses, to let him sell a pack of drinks on the street and pay back after. Mr Moses agrees: If you will not disappoint, then that's fine by me.",
+     "image": {
+      "prompt": "Evening at a wholesale drinks shop: the manager, a plump middle-aged Nigerian man in a striped shirt, hands Ade a pack of soft drinks across the counter, nodding.",
+      "cast": [
+       "ade"
+      ]
+     },
+     "sfx": [
+      "cash"
+     ]
+    },
+    {
+     "id": "b2",
+     "card": "Night sales: ₦9,000 so far",
+     "style": "card",
+     "text": "Night after night, he sells drinks in pieces under the streetlights. By the last week of the two months, he has made nine thousand naira.",
+     "image": {
+      "prompt": "Ade at night on a busy Nigerian street under orange streetlights, holding a tray of cold drinks, selling a bottle to a driver through a car window. Headlights and traffic around.",
+      "cast": [
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b3",
+     "card": "Mr Fredrick: ₦5,000",
+     "style": "card",
+     "text": "One night, a kind man asks why he's selling at such an hour. Ade explains his plan. The man, Mr Fredrick, promises him five thousand naira.",
+     "image": {
+      "prompt": "Night street scene: Mr Fredrick, kind and curious, stops to talk with Ade, who holds a tray of drinks and explains earnestly under a streetlight.",
+      "cast": [
+       "mr-fredrick",
+       "ade"
+      ]
+     }
+    },
+    {
+     "id": "b4",
+     "card": "'The child who spreads his arms is the one we carry.'",
+     "style": "quote",
+     "text": "Mr Gideon is impressed, and quotes a Yoruba proverb: The child who spreads his arms is the one we carry. Then he adds the last six thousand naira himself.",
+     "image": {
+      "prompt": "In Mr Gideon's small office, Mr Gideon smiles and opens his arms in a proverb gesture; Ade, overjoyed and surprised, covers his mouth with both hands.",
+      "cast": [
+       "mr-gideon",
+       "ade"
+      ]
+     },
+     "sfx": [
+      "rm-yippee"
+     ]
+    }
+   ],
+   "questionId": "W2W-03-16",
+   "spokenQuestion": "The manager who let Ade sell drinks on the street and pay back after sales was... Mr Nagoma, Mr Gideon, Mr Moses, or Mr Fredrick?",
+   "next": {
+    "title": "The Receipt",
+    "text": "Next episode: payday. And a receipt that breaks Ade's heart."
+   }
+  }
+ ]
+}
