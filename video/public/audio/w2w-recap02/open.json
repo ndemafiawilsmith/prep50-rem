@@ -1,0 +1,40 @@
+{
+ "key": [
+  "Chapter two, Fragility, in sixty seconds.",
+  "b8XX4QShLFkd3yZQlz8T",
+  1.1
+ ],
+ "duration": 3.6363636363636362,
+ "words": [
+  {
+   "word": "Chapter",
+   "start": 0.0,
+   "end": 0.36363636363636365
+  },
+  {
+   "word": "two,",
+   "start": 0.5090909090909091,
+   "end": 1.1636363636363636
+  },
+  {
+   "word": "Fragility,",
+   "start": 1.2363636363636363,
+   "end": 2.327272727272727
+  },
+  {
+   "word": "in",
+   "start": 2.4,
+   "end": 2.4727272727272727
+  },
+  {
+   "word": "sixty",
+   "start": 2.545454545454545,
+   "end": 2.8363636363636364
+  },
+  {
+   "word": "seconds.",
+   "start": 2.909090909090909,
+   "end": 3.6363636363636362
+  }
+ ]
+}

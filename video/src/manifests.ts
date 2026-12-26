@@ -34,6 +34,8 @@ import v30 from '../public/audio/w2w-qt03/manifest.json';
 import v31 from '../public/audio/w2w-qt04/manifest.json';
 import v32 from '../public/audio/w2w-qt05/manifest.json';
 import v33 from '../public/audio/w2w-qt06/manifest.json';
+import v34 from '../public/audio/w2w-recap01/manifest.json';
+import v35 from '../public/audio/w2w-recap02/manifest.json';
 
 export const VIDEOS: Record<string, Scene[]> = {
 	'novel-switch': v0 as unknown as Scene[],
@@ -70,4 +72,6 @@ export const VIDEOS: Record<string, Scene[]> = {
 	'w2w-qt04': v31 as unknown as Scene[],
 	'w2w-qt05': v32 as unknown as Scene[],
 	'w2w-qt06': v33 as unknown as Scene[],
+	'w2w-recap01': v34 as unknown as Scene[],
+	'w2w-recap02': v35 as unknown as Scene[],
 };

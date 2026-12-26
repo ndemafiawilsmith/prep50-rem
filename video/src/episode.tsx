@@ -135,7 +135,7 @@ export const EpOpen: React.FC<{scene: Scene; durationInFrames: number}> = ({scen
 							transform: `scale(${1 + f / 1200})`,
 						}}
 					>
-						EP {scene.episode}
+						{scene.line1 ?? `EP ${scene.episode}`}
 					</div>
 				</Pop>
 				<Pop delay={10}>

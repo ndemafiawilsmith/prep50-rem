@@ -1,0 +1,35 @@
+{
+ "key": [
+  "Next: chapter three, episode fifteen.",
+  "b8XX4QShLFkd3yZQlz8T",
+  1.1
+ ],
+ "duration": 3.2727272727272725,
+ "words": [
+  {
+   "word": "Next:",
+   "start": 0.0,
+   "end": 0.7999999999999999
+  },
+  {
+   "word": "chapter",
+   "start": 0.9818181818181818,
+   "end": 1.1636363636363636
+  },
+  {
+   "word": "three,",
+   "start": 1.2363636363636363,
+   "end": 1.7454545454545451
+  },
+  {
+   "word": "episode",
+   "start": 1.9636363636363636,
+   "end": 2.1818181818181817
+  },
+  {
+   "word": "fifteen.",
+   "start": 2.2545454545454544,
+   "end": 3.2727272727272725
+  }
+ ]
+}

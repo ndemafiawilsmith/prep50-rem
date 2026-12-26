@@ -1,0 +1,690 @@
+[
+ {
+  "id": "open",
+  "visual": "ep-open",
+  "line1": "RECAP",
+  "title": "Chapter 1 in 60 Seconds",
+  "image": "ill/w2w-ep01/b1.jpg",
+  "music": "story-emotional",
+  "text": "Chapter one, Reality Check, in sixty seconds.",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "audio": "audio/w2w-recap01/open.mp3",
+  "duration": 3.5636363636363635,
+  "words": [
+   {
+    "word": "Chapter",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "one,",
+    "start": 0.4363636363636363,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "Reality",
+    "start": 1.1636363636363636,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "Check,",
+    "start": 1.6727272727272726,
+    "end": 2.145454545454545
+   },
+   {
+    "word": "in",
+    "start": 2.327272727272727,
+    "end": 2.4
+   },
+   {
+    "word": "sixty",
+    "start": 2.545454545454545,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "seconds.",
+    "start": 2.909090909090909,
+    "end": 3.5636363636363635
+   }
+  ]
+ },
+ {
+  "id": "b1",
+  "visual": "ill-beat",
+  "beat": 0,
+  "image": "ill/w2w-ep02/b1.jpg",
+  "text": "Ade gets eight A's and a B in WAEC. Dad's reward: a Monday trip to the zoo.",
+  "card": "WAEC: 8 A's + 1 B → a zoo trip",
+  "style": "card",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "audio": "audio/w2w-recap01/b1.mp3",
+  "duration": 5.745454545454545,
+  "words": [
+   {
+    "word": "Ade",
+    "start": 0.0,
+    "end": 0.2909090909090909
+   },
+   {
+    "word": "gets",
+    "start": 0.4363636363636363,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "eight",
+    "start": 0.6545454545454544,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "A's",
+    "start": 0.9454545454545454,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "and",
+    "start": 1.2727272727272725,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "a",
+    "start": 1.3818181818181816,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "B",
+    "start": 1.6727272727272726,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "in",
+    "start": 1.8909090909090909,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "WAEC.",
+    "start": 2.0363636363636366,
+    "end": 2.8727272727272726
+   },
+   {
+    "word": "Dad's",
+    "start": 2.909090909090909,
+    "end": 3.127272727272727
+   },
+   {
+    "word": "reward:",
+    "start": 3.4909090909090903,
+    "end": 3.8909090909090907
+   },
+   {
+    "word": "a",
+    "start": 3.9272727272727272,
+    "end": 4.0
+   },
+   {
+    "word": "Monday",
+    "start": 4.072727272727273,
+    "end": 4.363636363636363
+   },
+   {
+    "word": "trip",
+    "start": 4.436363636363636,
+    "end": 4.654545454545454
+   },
+   {
+    "word": "to",
+    "start": 4.6909090909090905,
+    "end": 4.727272727272727
+   },
+   {
+    "word": "the",
+    "start": 4.8,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "zoo.",
+    "start": 4.9818181818181815,
+    "end": 5.745454545454545
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "visual": "ill-beat",
+  "beat": 1,
+  "image": "ill/w2w-ep03/b3.jpg",
+  "text": "On the way, Dad has a seizure at the wheel. Uncle Deji takes over and races to the hospital.",
+  "card": "Seizure at the wheel → nearest hospital",
+  "style": "stamp",
+  "sfx": [
+   "tyre-screech"
+  ],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "audio": "audio/w2w-recap01/b2.mp3",
+  "duration": 6.036363636363635,
+  "words": [
+   {
+    "word": "On",
+    "start": 0.0,
+    "end": 0.14545454545454545
+   },
+   {
+    "word": "the",
+    "start": 0.18181818181818182,
+    "end": 0.21818181818181814
+   },
+   {
+    "word": "way,",
+    "start": 0.2909090909090909,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "Dad",
+    "start": 0.9454545454545454,
+    "end": 1.0909090909090908
+   },
+   {
+    "word": "has",
+    "start": 1.1636363636363636,
+    "end": 1.3090909090909089
+   },
+   {
+    "word": "a",
+    "start": 1.4545454545454546,
+    "end": 1.4909090909090907
+   },
+   {
+    "word": "seizure",
+    "start": 1.5272727272727271,
+    "end": 1.8181818181818181
+   },
+   {
+    "word": "at",
+    "start": 1.8909090909090909,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "the",
+    "start": 2.0363636363636366,
+    "end": 2.109090909090909
+   },
+   {
+    "word": "wheel.",
+    "start": 2.545454545454545,
+    "end": 3.0181818181818176
+   },
+   {
+    "word": "Uncle",
+    "start": 3.0545454545454542,
+    "end": 3.2727272727272725
+   },
+   {
+    "word": "Deji",
+    "start": 3.3454545454545452,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "takes",
+    "start": 3.6363636363636362,
+    "end": 3.8545454545454545
+   },
+   {
+    "word": "over",
+    "start": 3.9272727272727272,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "and",
+    "start": 4.327272727272727,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "races",
+    "start": 4.509090909090909,
+    "end": 4.872727272727273
+   },
+   {
+    "word": "to",
+    "start": 4.909090909090909,
+    "end": 4.945454545454545
+   },
+   {
+    "word": "the",
+    "start": 5.018181818181818,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "hospital.",
+    "start": 5.5272727272727264,
+    "end": 6.036363636363635
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "visual": "ill-beat",
+  "beat": 2,
+  "image": "ill/w2w-ep04/b2.jpg",
+  "text": "He's choking, please! The nurses fight to save him. Daddy, you are not dying!",
+  "card": "'He's choking, please!'",
+  "style": "quote",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "audio": "audio/w2w-recap01/b3.mp3",
+  "duration": 5.818181818181818,
+  "words": [
+   {
+    "word": "He's",
+    "start": 0.0,
+    "end": 0.21818181818181814
+   },
+   {
+    "word": "choking,",
+    "start": 0.2909090909090909,
+    "end": 0.8727272727272726
+   },
+   {
+    "word": "please!",
+    "start": 0.9454545454545454,
+    "end": 1.7818181818181817
+   },
+   {
+    "word": "The",
+    "start": 1.8181818181818181,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "nurses",
+    "start": 1.9636363636363636,
+    "end": 2.327272727272727
+   },
+   {
+    "word": "fight",
+    "start": 2.545454545454545,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "to",
+    "start": 2.8363636363636364,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "save",
+    "start": 2.9818181818181815,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "him.",
+    "start": 3.4909090909090903,
+    "end": 3.806363636363636
+   },
+   {
+    "word": "Daddy,",
+    "start": 3.8299999999999996,
+    "end": 4.181818181818181
+   },
+   {
+    "word": "you",
+    "start": 4.218181818181818,
+    "end": 4.29090909090909
+   },
+   {
+    "word": "are",
+    "start": 4.3999999999999995,
+    "end": 4.509090909090909
+   },
+   {
+    "word": "not",
+    "start": 4.654545454545454,
+    "end": 4.8
+   },
+   {
+    "word": "dying!",
+    "start": 4.872727272727273,
+    "end": 5.818181818181818
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "visual": "ill-beat",
+  "beat": 3,
+  "image": "ill/w2w-ep05/b2.jpg",
+  "text": "Flashback: Jerry says money is the biggest achievement. Ade says wealth is a by-product of impact.",
+  "card": "Flashback: Jerry (money) vs Ade (impact)",
+  "style": "card",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "audio": "audio/w2w-recap01/b4.mp3",
+  "duration": 8.145454545454546,
+  "words": [
+   {
+    "word": "Flashback:",
+    "start": 0.0,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "Jerry",
+    "start": 1.3818181818181816,
+    "end": 1.5272727272727271
+   },
+   {
+    "word": "says",
+    "start": 1.5999999999999999,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "money",
+    "start": 2.109090909090909,
+    "end": 2.4
+   },
+   {
+    "word": "is",
+    "start": 2.4727272727272727,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "the",
+    "start": 2.727272727272727,
+    "end": 2.8363636363636364
+   },
+   {
+    "word": "biggest",
+    "start": 2.909090909090909,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "achievement.",
+    "start": 3.2727272727272725,
+    "end": 4.436363636363636
+   },
+   {
+    "word": "Ade",
+    "start": 4.509090909090909,
+    "end": 4.8
+   },
+   {
+    "word": "says",
+    "start": 4.945454545454545,
+    "end": 5.09090909090909
+   },
+   {
+    "word": "wealth",
+    "start": 5.454545454545454,
+    "end": 5.818181818181818
+   },
+   {
+    "word": "is",
+    "start": 5.963636363636363,
+    "end": 6.036363636363635
+   },
+   {
+    "word": "a",
+    "start": 6.1090909090909085,
+    "end": 6.181818181818181
+   },
+   {
+    "word": "by-product",
+    "start": 6.254545454545454,
+    "end": 6.763636363636364
+   },
+   {
+    "word": "of",
+    "start": 6.836363636363635,
+    "end": 6.909090909090908
+   },
+   {
+    "word": "impact.",
+    "start": 6.981818181818181,
+    "end": 8.145454545454546
+   }
+  ]
+ },
+ {
+  "id": "b5",
+  "visual": "ill-beat",
+  "beat": 4,
+  "image": "ill/w2w-ep07/b3.jpg",
+  "text": "Dad's lesson: failure is on the road to success. Use your full potential.",
+  "card": "Failure is ON the road to success",
+  "style": "card",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "audio": "audio/w2w-recap01/b5.mp3",
+  "duration": 5.672727272727273,
+  "words": [
+   {
+    "word": "Dad's",
+    "start": 0.0,
+    "end": 0.36363636363636365
+   },
+   {
+    "word": "lesson:",
+    "start": 0.5818181818181818,
+    "end": 1.3818181818181816
+   },
+   {
+    "word": "failure",
+    "start": 1.4545454545454546,
+    "end": 1.8909090909090909
+   },
+   {
+    "word": "is",
+    "start": 1.9636363636363636,
+    "end": 2.0363636363636366
+   },
+   {
+    "word": "on",
+    "start": 2.109090909090909,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "the",
+    "start": 2.218181818181818,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "road",
+    "start": 2.327272727272727,
+    "end": 2.545454545454545
+   },
+   {
+    "word": "to",
+    "start": 2.5818181818181816,
+    "end": 2.6181818181818177
+   },
+   {
+    "word": "success.",
+    "start": 2.6909090909090905,
+    "end": 3.709090909090909
+   },
+   {
+    "word": "Use",
+    "start": 3.7818181818181817,
+    "end": 4.0
+   },
+   {
+    "word": "your",
+    "start": 4.072727272727273,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "full",
+    "start": 4.363636363636363,
+    "end": 4.581818181818181
+   },
+   {
+    "word": "potential.",
+    "start": 4.872727272727273,
+    "end": 5.672727272727273
+   }
+  ]
+ },
+ {
+  "id": "b6",
+  "visual": "ill-beat",
+  "beat": 5,
+  "image": "ill/w2w-ep08/b3.jpg",
+  "text": "Ten blocks, ten days. Disciplined Ara beats powerful Agbara.",
+  "card": "Ara (discipline) beats Agbara (power)",
+  "style": "stamp",
+  "sfx": [],
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "audio": "audio/w2w-recap01/b6.mp3",
+  "duration": 5.381818181818181,
+  "words": [
+   {
+    "word": "Ten",
+    "start": 0.0,
+    "end": 0.21818181818181814
+   },
+   {
+    "word": "blocks,",
+    "start": 0.2909090909090909,
+    "end": 0.9454545454545454
+   },
+   {
+    "word": "ten",
+    "start": 1.0181818181818183,
+    "end": 1.2363636363636363
+   },
+   {
+    "word": "days.",
+    "start": 1.3090909090909089,
+    "end": 2.2545454545454544
+   },
+   {
+    "word": "Disciplined",
+    "start": 2.3636363636363633,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "Ara",
+    "start": 2.909090909090909,
+    "end": 3.1999999999999997
+   },
+   {
+    "word": "beats",
+    "start": 3.3454545454545452,
+    "end": 3.5636363636363635
+   },
+   {
+    "word": "powerful",
+    "start": 3.709090909090909,
+    "end": 4.218181818181818
+   },
+   {
+    "word": "Agbara.",
+    "start": 4.29090909090909,
+    "end": 5.381818181818181
+   }
+  ]
+ },
+ {
+  "id": "next",
+  "visual": "ep-next",
+  "title": "The Doctors Could Not Save Him",
+  "line1": "EP 9",
+  "image": "ill/w2w-ep09/b2.jpg",
+  "text": "Next: chapter two, episode nine.",
+  "chapter": 1,
+  "chapterTitle": "Reality Check",
+  "audio": "audio/w2w-recap01/next.mp3",
+  "duration": 3.1999999999999997,
+  "words": [
+   {
+    "word": "Next:",
+    "start": 0.0,
+    "end": 0.7999999999999999
+   },
+   {
+    "word": "chapter",
+    "start": 0.9818181818181818,
+    "end": 1.1636363636363636
+   },
+   {
+    "word": "two,",
+    "start": 1.2363636363636363,
+    "end": 1.7454545454545451
+   },
+   {
+    "word": "episode",
+    "start": 1.8181818181818181,
+    "end": 2.1818181818181817
+   },
+   {
+    "word": "nine.",
+    "start": 2.327272727272727,
+    "end": 3.1999999999999997
+   }
+  ]
+ },
+ {
+  "id": "cta",
+  "visual": "cta",
+  "line1": "Every W2W question",
+  "line2": "Download Prep50",
+  "text": "Now test yourself, with every question, on the Prep50 app.",
+  "audio": "audio/w2w-recap01/cta.mp3",
+  "duration": 4.218181818181818,
+  "words": [
+   {
+    "word": "Now",
+    "start": 0.0,
+    "end": 0.21818181818181814
+   },
+   {
+    "word": "test",
+    "start": 0.2909090909090909,
+    "end": 0.5818181818181818
+   },
+   {
+    "word": "yourself,",
+    "start": 0.6545454545454544,
+    "end": 1.4545454545454546
+   },
+   {
+    "word": "with",
+    "start": 1.5636363636363635,
+    "end": 1.6727272727272726
+   },
+   {
+    "word": "every",
+    "start": 1.7454545454545451,
+    "end": 1.9636363636363636
+   },
+   {
+    "word": "question,",
+    "start": 2.0363636363636366,
+    "end": 2.7636363636363632
+   },
+   {
+    "word": "on",
+    "start": 2.8363636363636364,
+    "end": 2.909090909090909
+   },
+   {
+    "word": "the",
+    "start": 2.9818181818181815,
+    "end": 3.0545454545454542
+   },
+   {
+    "word": "Prep50",
+    "start": 3.127272727272727,
+    "end": 3.6363636363636362
+   },
+   {
+    "word": "app.",
+    "start": 3.7818181818181817,
+    "end": 4.218181818181818
+   }
+  ]
+ }
+]

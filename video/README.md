@@ -30,7 +30,7 @@ Videos go in **Prep50 · Wounds to Wings / Wounds to Wings Videos** (folder ID `
 Question Time videos go in the **Question Time** subfolder (folder ID `191YqsFYnV_Px8Da5mL-_2yP5FUg0M8d4`): `scripts/drive-upload.sh <file> "<name>" 191YqsFYnV_Px8Da5mL-_2yP5FUg0M8d4`.
 Names sort in watching order, so anyone browsing the folder can follow along without opening anything:
 `00 - JAMB Novel Switch.mp4`, then `Episode NN - <Title>.mp4`. Question Time videos (in their subfolder) are `NN - Question Time (Ep A-B).mp4`,
-recaps are `Recap NN - Chapter N in 60 Seconds.mp4`, and the last video is `Finale - The Whole Book in 90 Seconds.mp4`. The exact name for every post is
+recaps go in the **Recaps** subfolder as `Recap NN - Chapter N in 60 Seconds.mp4`, and the last video is `Finale - The Whole Book in 90 Seconds.mp4`. The exact name for every post is
 in `content/series.json` (`drive_name`).
 
 | Post | Drive name | Source |
@@ -46,7 +46,7 @@ in `content/series.json` (`drive_name`).
 | 09 | Question Time/02 - Question Time (Ep 4-6).mp4 | out/w2w-qt02.mp4 |
 | 10 | Episode 07 - Failure Is Part of the Road.mp4 | out/w2w-ep07.mp4 |
 | 11 | Episode 08 - Ten Blocks, Ten Days.mp4 | out/w2w-ep08.mp4 |
-| 12 | Recap 01 - Chapter 1 in 60 Seconds.mp4 | not built yet |
+| 12 | Recaps/Recap 01 - Chapter 1 in 60 Seconds.mp4 | out/w2w-recap01.mp4 |
 | 13 | Episode 09 - The Doctors Could Not Save Him.mp4 | out/w2w-ep09.mp4 |
 | 14 | Question Time/03 - Question Time (Ep 7-9).mp4 | out/w2w-qt03.mp4 |
 | 15 | Episode 10 - Don't Call Her Yet.mp4 | out/w2w-ep10.mp4 |
@@ -55,7 +55,7 @@ in `content/series.json` (`drive_name`).
 | 18 | Question Time/04 - Question Time (Ep 10-12).mp4 | out/w2w-qt04.mp4 |
 | 19 | Episode 13 - The Drummer Who Couldn't See.mp4 | out/w2w-ep13.mp4 |
 | 20 | Episode 14 - Dad's Promise and the Autopsy.mp4 | out/w2w-ep14.mp4 |
-| 21 | Recap 02 - Chapter 2 in 60 Seconds.mp4 | not built yet |
+| 21 | Recaps/Recap 02 - Chapter 2 in 60 Seconds.mp4 | out/w2w-recap02.mp4 |
 | 22 | Episode 15 - Welcome to Uncle Deji's House.mp4 | out/w2w-ep15.mp4 |
 | 23 | Question Time/05 - Question Time (Ep 13-15).mp4 | out/w2w-qt05.mp4 |
 | 24 | Episode 16 - You Paid Only 30 Percent.mp4 | out/w2w-ep16.mp4 |

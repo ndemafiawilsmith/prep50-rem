@@ -132,6 +132,25 @@ def quiz_scenes(qz, bank, ours, eps_by_num):
     return scenes
 
 
+RC_CTA = "Now test yourself, with every question, on the Prep50 app."
+
+
+def recap_scenes(r):
+    common = {'chapter': r['chapter'], 'chapterTitle': r['chapterTitle']}
+    img = lambda ref: f"ill/{ref}.jpg"
+    scenes = [{'id': 'open', 'visual': 'ep-open', 'line1': 'RECAP', 'title': f"Chapter {r['chapter']} in 60 Seconds",
+               'image': img(r['cover']), 'music': r.get('music'), 'text': r['open'], **common}]
+    for i, b in enumerate(r['beats'], 1):
+        scenes.append({'id': f'b{i}', 'visual': 'ill-beat', 'beat': i - 1, 'image': img(b['image']), 'text': b['text'],
+                       'card': b['card'], 'style': b.get('style', 'card'), 'sfx': b.get('sfx', []), **common})
+    scenes += [
+        {'id': 'next', 'visual': 'ep-next', 'title': r['next']['title'], 'line1': r['next'].get('label'), 'image': img(r['next']['image']),
+         'text': r['next']['text'], **common},
+        {'id': 'cta', 'visual': 'cta', 'line1': 'Every W2W question', 'line2': 'Download Prep50', 'text': RC_CTA},
+    ]
+    return scenes
+
+
 def spoken(text):
     for show, say in PRONOUNCE.items():
         text = re.sub(rf'\b{re.escape(show)}\b', say, text)
@@ -224,6 +243,8 @@ quizzes = json.load(open(os.path.join(root, 'scripts', 'quizzes.json')))['quizze
 ours = load_our_bank()
 eps_by_num = {e['episode']: e for e in episodes}
 videos.update({q['id']: quiz_scenes(q, bank, ours, eps_by_num) for q in quizzes})
+recaps = json.load(open(os.path.join(root, 'scripts', 'recaps.json')))['recaps']
+videos.update({r['id']: recap_scenes(r) for r in recaps})
 only = sys.argv[1:]
 for vid, scenes in videos.items():
     if not only or vid in only:

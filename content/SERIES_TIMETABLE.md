@@ -27,7 +27,7 @@ The series follows the book in order, scene by scene: 78 short episodes across 1
 - **Caption:** "Wounds to Wings, Episode N (Chapter X). Missed the last one? It's on our page. All questions on Prep50." Add the hashtags #WoundsToWings, #W2WEpN, #JAMB2027 and #UTME.
 - **Pinned comment:** link the previous and the next episode.
 - **Playlists:** keep one "Wounds to Wings" playlist on each platform in post order, and pin the trailer.
-- **Drive file name:** "Episode NN - Title.mp4", so files sort in watching order. The trailer is "00 - JAMB Novel Switch.mp4", Question Time videos go in the Question Time subfolder as "NN - Question Time (Ep A-B).mp4", and recaps are "Recap NN - Chapter N in 60 Seconds.mp4".
+- **Drive file name:** "<Title> NN.mp4", where NN is the post number.
 
 ## Timetable
 

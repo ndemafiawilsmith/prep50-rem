@@ -9,7 +9,7 @@ Names must show the order at a glance, with the number at the start, so a viewer
 - Trailer: `00 - JAMB Novel Switch.mp4`
 - Episodes: `Episode NN - <Title>.mp4` (e.g. `Episode 07 - Failure Is Part of the Road.mp4`)
 - Question Time, in the **Question Time** subfolder (`191YqsFYnV_Px8Da5mL-_2yP5FUg0M8d4`): `NN - Question Time (Ep A-B).mp4` (e.g. `02 - Question Time (Ep 4-6).mp4`)
-- Chapter recaps: `Recap NN - Chapter N in 60 Seconds.mp4`. Finale: `Finale - The Whole Book in 90 Seconds.mp4`
+- Chapter recaps, in the **Recaps** subfolder (`13gwcSru0yIVgN0mV_62w2ME_jh-PXw-E`): `Recap NN - Chapter N in 60 Seconds.mp4`. Recaps are built from existing episode art (`video/scripts/recaps.json`), summary only, about 55 s. Finale: `Finale - The Whole Book in 90 Seconds.mp4`
 - Two-digit numbers. Drop `?` and `:` from titles. The exact name for every post is `drive_name` in `content/series.json` (built by `content/series.py`).
 - Upload with `video/scripts/drive-upload.sh <file> "<name>" [folder-id]`. Upload only what the user asks for.
 
