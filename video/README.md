@@ -58,5 +58,11 @@ in `content/series.json` (`drive_name`).
 | 21 | Recap 02 - Chapter 2 in 60 Seconds.mp4 | not built yet |
 | 22 | Episode 15 - Welcome to Uncle Deji's House.mp4 | out/w2w-ep15.mp4 |
 | 23 | Question Time/05 - Question Time (Ep 13-15).mp4 | out/w2w-qt05.mp4 |
+| 24 | Episode 16 - You Paid Only 30 Percent.mp4 | out/w2w-ep16.mp4 |
+| 25 | Episode 17 - Work or Skill.mp4 | out/w2w-ep17.mp4 |
+| 26 | Episode 18 - Amaka's Nursing Books.mp4 | out/w2w-ep18.mp4 |
+| 27 | Question Time/06 - Question Time (Ep 16-18).mp4 | out/w2w-qt06.mp4 |
+| 28 | Episode 19 - Water in a Knitted Basket.mp4 | out/w2w-ep19.mp4 |
+| 29 | Episode 20 - The Night Hustle.mp4 | out/w2w-ep20.mp4 |
 
 Upload with `scripts/drive-upload.sh out/<video>.mp4 "<Title NN>.mp4"`.
